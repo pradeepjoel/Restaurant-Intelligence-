@@ -1,0 +1,12 @@
+feature_name,coefficient,selected,absolute_coefficient,selection_method
+pedestrian_rolling_safe_7d,124.93339829313321,True,124.93339829313321,elastic_net_optuna
+pedestrian_rolling_safe_28d,-73.62350222043753,True,73.62350222043753,elastic_net_optuna
+pedestrian_lag_safe_14d,64.46662320466942,True,64.46662320466942,elastic_net_optuna
+pedestrian_lag_safe_7d,54.11447435208425,True,54.11447435208425,elastic_net_optuna
+is_weekend,-9.703262998889352,True,9.703262998889352,elastic_net_optuna
+year,5.133629238483997,True,5.133629238483997,elastic_net_optuna
+month,-3.0788944855931892,True,3.0788944855931892,elastic_net_optuna
+hour_bucket_order,3.004371234700127,True,3.004371234700127,elastic_net_optuna
+latitude,2.1539269640409726,True,2.1539269640409726,elastic_net_optuna
+day_of_week,1.3438235442435182,True,1.3438235442435182,elastic_net_optuna
+longitude,-1.041475114017361,True,1.041475114017361,elastic_net_optuna

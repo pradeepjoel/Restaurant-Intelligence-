@@ -1,0 +1,25 @@
+column_name,inferred_type,missing_count,missing_percentage,example_value,feature_group
+counter_id,string,0,0.0,YTH18065596,metadata
+counter_name,str,9161,21.0312,Eco-Display Place de Bretagne,metadata
+latitude,float64,9161,21.0312,48.11003,metadata
+longitude,float64,9161,21.0312,-1.68414,metadata
+dt,str,0,0.0,2018-06-18,metadata
+hour_bucket,str,0,0.0,afternoon,metadata
+source_name,str,0,0.0,rennes_ecocounter_local_csv,metadata
+publication_delay_days,int64,0,0.0,1,metadata
+pedestrian_count,float64,0,0.0,0.0,target
+pedestrian_lag_safe_7d,float64,458,1.0514,0.0,lag_feature
+pedestrian_lag_safe_14d,float64,685,1.5726,0.0,lag_feature
+pedestrian_rolling_safe_7d,float64,45,0.1033,0.0,rolling_feature
+pedestrian_rolling_safe_28d,float64,32,0.0735,0.0,rolling_feature
+year,int64,0,0.0,2018,calendar
+month,int64,0,0.0,6,calendar
+day_of_week,int64,0,0.0,1,calendar
+is_weekend,bool,0,0.0,False,calendar
+hour_bucket_order,int64,0,0.0,4,model_feature
+publication_delay_source,str,0,0.0,rennes_live_api_freshness_last7.csv,metadata
+live_estimated_publication_delay_days,int64,0,0.0,0,metadata
+live_complete_day_delay_days,int64,0,0.0,1,metadata
+latest_live_api_date,str,0,0.0,2026-05-20,model_feature
+latest_complete_live_api_date,str,0,0.0,2026-05-19,model_feature
+latest_source_date_available_for_features,str,0,0.0,2018-06-17,metadata

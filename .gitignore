@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Raw or heavy local data
+data_sources/raw/
+*.parquet
+*.shp
+*.shx
+*.dbf
+*.cpg
+*.prj
+*.gpkg
+*.duckdb
+*.sqlite
+*.zip
+
+# Local notebooks/cache artifacts
+.ipynb_checkpoints/
+.cache/

@@ -1,0 +1,19 @@
+target_column: pedestrian_count
+entity_columns:
+  - counter_id
+  - hour_bucket
+date_column: dt
+prediction_time: previous_day_23_59
+forecast_horizon_days: 1
+retraining_frequency: daily
+split_strategy: chronological
+validation_period: 1 year
+evaluation_period: last 20 percent of dates
+walk_forward_folds: 5
+correlation_threshold: 0.95
+metrics:
+  - MAE
+  - RMSE
+  - WAPE
+  - MAPE
+  - Bias

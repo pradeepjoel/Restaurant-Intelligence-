@@ -1,0 +1,3 @@
+restaurant_id,restaurant_name,osm_poi_count_100m,osm_poi_count_500m,osm_poi_count_1000m,osm_food_count_500m,osm_transport_count_500m,osm_leisure_count_500m,osm_retail_count_500m,osm_tourism_count_500m,nearest_osm_transport_m,nearest_osm_park_m,nearest_osm_tourism_m,nearest_osm_food_m,osm_source_regions_used
+R001,Example Bistro,37,1116,3511,479,49,24,380,124,128.49,475.59,44.35,63.25,Ile-de-France
+R002,Example Brasserie,38,982,2772,291,43,27,440,83,91.73,112.3,90.18,19.14,Rhone-Alpes

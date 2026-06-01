@@ -1,0 +1,2001 @@
+restaurant_id,restaurant_name,poi_name,poi_category,latitude,longitude,distance_m,source_region
+R001,Example Bistro,Jaquet Droz,retail,48.8688165,2.3310331,21.01,Ile-de-France
+R001,Example Bistro,Korloff,retail,48.8691411,2.3313496,22.37,Ile-de-France
+R001,Example Bistro,Mellerio dits Meller,retail,48.8690635,2.3307809,28.31,Ile-de-France
+R001,Example Bistro,Cartier,retail,48.8692787,2.3310062,33.9,Ile-de-France
+R001,Example Bistro,Montblanc,retail,48.8689426,2.3306549,36.68,Ile-de-France
+R001,Example Bistro,Hôtel Westminster,tourism,48.8693831,2.3310566,44.35,Ile-de-France
+R001,Example Bistro,Tiffany & Company,retail,48.8686349,2.3308354,45.64,Ile-de-France
+R001,Example Bistro,Park Hyatt Paris-Vendôme,tourism,48.8690233,2.330489,48.64,Ile-de-France
+R001,Example Bistro,Bank Saderat Iran,offices_business,48.8694075,2.331636,58.62,Ile-de-France
+R001,Example Bistro,Théâtre Daunou,leisure,48.8692658,2.3318563,60.26,Ile-de-France
+R001,Example Bistro,Le Pur',restaurant_food,48.8689281,2.3302927,63.25,Ile-de-France
+R001,Example Bistro,Théâtre Daunou,tourism,48.869384,2.331825,66.19,Ile-de-France
+R001,Example Bistro,Alfred Dunhil,retail,48.8696007,2.3312778,68.66,Ile-de-France
+R001,Example Bistro,Earth’K,cafes_bars,48.8692578,2.3320351,71.48,Ile-de-France
+R001,Example Bistro,Le Céladon,restaurant_food,48.8696738,2.3309961,76.98,Ile-de-France
+R001,Example Bistro,Harry's Bar,cafes_bars,48.8692089,2.3321714,78.81,Ile-de-France
+R001,Example Bistro,Poiray,retail,48.8697043,2.3314504,82.53,Ile-de-France
+R001,Example Bistro,Le Comptoir des Cotonniers,retail,48.8697256,2.3313546,83.27,Ile-de-France
+R001,Example Bistro,Suitsupply,retail,48.8695948,2.3318172,83.27,Ile-de-France
+R001,Example Bistro,R2 Training Vendôme CrossFit,leisure,48.8693674,2.3321747,86.14,Ile-de-France
+R001,Example Bistro,Pascade,restaurant_food,48.8697633,2.3312541,86.44,Ile-de-France
+R001,Example Bistro,Fréret Roy,retail,48.8682889,2.3306085,87.4,Ile-de-France
+R001,Example Bistro,DLM Paris,retail,48.8697597,2.3308934,87.74,Ile-de-France
+R001,Example Bistro,Actuels Regards,retail,48.8682617,2.3306743,88.08,Ile-de-France
+R001,Example Bistro,Couvent des Capucines,tourism,48.8684627,2.3302452,88.49,Ile-de-France
+R001,Example Bistro,Daunou Opéra,tourism,48.8693451,2.3322325,88.73,Ile-de-France
+R001,Example Bistro,Gas,retail,48.8682152,2.3308341,89.11,Ile-de-France
+R001,Example Bistro,Royal Vendôme,restaurant_food,48.8682277,2.3307632,89.28,Ile-de-France
+R001,Example Bistro,Bistro Volney,restaurant_food,48.8692412,2.3299818,90.17,Ile-de-France
+R001,Example Bistro,Sylvia Toledano,retail,48.8681803,2.330969,90.9,Ile-de-France
+R001,Example Bistro,B.O.A,cafes_bars,48.8693097,2.3323003,91.61,Ile-de-France
+R001,Example Bistro,La Marché de l'Opéra,retail,48.869785,2.3308247,91.67,Ile-de-France
+R001,Example Bistro,La Pépinière Théâtre,leisure,48.8685956,2.3322485,91.69,Ile-de-France
+R001,Example Bistro,Opera Food,restaurant_food,48.8690983,2.3323918,91.9,Ile-de-France
+R001,Example Bistro,Le Vendome,cafes_bars,48.8681391,2.3311637,94.51,Ile-de-France
+R001,Example Bistro,Gamila - Cantine Marocaine,restaurant_food,48.8692738,2.3323822,95.78,Ile-de-France
+R001,Example Bistro,Hôtel Stendhal Paris Place Vendôme MGallery by Sofitel,tourism,48.8681339,2.3313373,96.08,Ile-de-France
+R001,Example Bistro,Ilang,restaurant_food,48.8692415,2.3324604,100.14,Ile-de-France
+R001,Example Bistro,Bijou,cafes_bars,48.8698417,2.330699,100.42,Ile-de-France
+R001,Example Bistro,Choiseul Opéra,tourism,48.8690552,2.3325247,101.11,Ile-de-France
+R001,Example Bistro,Arty Le Restaurant,restaurant_food,48.8698572,2.3307051,101.91,Ile-de-France
+R001,Example Bistro,Eric Kayser,retail,48.8681181,2.3306876,102.61,Ile-de-France
+R001,Example Bistro,Pharmacie des Capucines,healthcare,48.8687585,2.3297665,104.68,Ile-de-France
+R001,Example Bistro,L'École des Arts Joailliers,education,48.868061,2.3309064,104.73,Ile-de-France
+R001,Example Bistro,Layone,retail,48.8698567,2.3305735,105.35,Ile-de-France
+R001,Example Bistro,Café du Cadran,cafes_bars,48.8690244,2.3325864,105.44,Ile-de-France
+R001,Example Bistro,Charvet,retail,48.8681695,2.3303897,106.84,Ile-de-France
+R001,Example Bistro,Repetto,retail,48.8697924,2.3319679,107.61,Ile-de-France
+R001,Example Bistro,Le Petit Vendôme,cafes_bars,48.8687918,2.3297124,107.71,Ile-de-France
+R001,Example Bistro,Nanaumi,restaurant_food,48.8696545,2.3300733,108.23,Ile-de-France
+R001,Example Bistro,Công cà phê,cafes_bars,48.8698952,2.3305809,109.07,Ile-de-France
+R001,Example Bistro,Hugo Boss,retail,48.8692184,2.3326148,110.44,Ile-de-France
+R001,Example Bistro,Mansart,tourism,48.8684181,2.3299086,111.01,Ile-de-France
+R001,Example Bistro,Apero Square,cafes_bars,48.8699699,2.3307953,112.13,Ile-de-France
+R001,Example Bistro,Frog Hop House,cafes_bars,48.8689003,2.3296085,113.51,Ile-de-France
+R001,Example Bistro,Hando Vendôme,restaurant_food,48.8679698,2.3313409,114.19,Ile-de-France
+R001,Example Bistro,Centre d'Enseignement de Soins Esthétiques (École secondaire professionnelle privée),education,48.8697353,2.3300792,114.27,Ile-de-France
+R001,Example Bistro,SFR,retail,48.8693255,2.3326254,114.52,Ile-de-France
+R001,Example Bistro,École d'Esthétique Catherine Sertin,education,48.8697539,2.3300918,115.15,Ile-de-France
+R001,Example Bistro,Rudy's,retail,48.8685979,2.3296721,116.81,Ile-de-France
+R001,Example Bistro,Levi's,retail,48.8695441,2.3325245,118.22,Ile-de-France
+R001,Example Bistro,BNP Paribas,offices_business,48.868934,2.3327609,118.33,Ile-de-France
+R001,Example Bistro,Café Nuances,cafes_bars,48.8679319,2.3314675,119.83,Ile-de-France
+R001,Example Bistro,Hôtel Volney Opéra,tourism,48.8698383,2.3301356,120.23,Ile-de-France
+R001,Example Bistro,BNP Paribas,offices_business,48.8689537,2.3327977,120.93,Ile-de-France
+R001,Example Bistro,Christofle,retail,48.8698848,2.332091,121.19,Ile-de-France
+R001,Example Bistro,Bakus,restaurant_food,48.8686911,2.329541,122.59,Ile-de-France
+R001,Example Bistro,Public House,restaurant_food,48.869964,2.330318,124.41,Ile-de-France
+R001,Example Bistro,Bulgari,retail,48.8681877,2.32993,126.29,Ile-de-France
+R001,Example Bistro,Au Coin Gourmand,retail,48.8690332,2.329413,127.51,Ile-de-France
+R001,Example Bistro,Opéra - 4 Septembre,transport,48.8696658,2.3325697,128.49,Ile-de-France
+R001,Example Bistro,Immersion,restaurant_food,48.8678727,2.3316533,129.5,Ile-de-France
+R001,Example Bistro,Vendôme,transport,48.8680916,2.3299623,132.47,Ile-de-France
+R001,Example Bistro,Paris Capucines,offices_business,48.8688664,2.3293485,132.85,Ile-de-France
+R001,Example Bistro,Opéra - 4 Septembre,transport,48.8697719,2.3325221,133.08,Ile-de-France
+R001,Example Bistro,Café Alice,restaurant_food,48.8690782,2.3293244,134.29,Ile-de-France
+R001,Example Bistro,Caisse d'Épargne,offices_business,48.869981,2.3322116,135.03,Ile-de-France
+R001,Example Bistro,Boucheron,retail,48.8679217,2.3302174,136.99,Ile-de-France
+R001,Example Bistro,Pegast,restaurant_food,48.8678407,2.3318389,137.32,Ile-de-France
+R001,Example Bistro,Kimpton St Honoré Paris,tourism,48.870169,2.3305893,137.51,Ile-de-France
+R001,Example Bistro,Meermin,retail,48.8702322,2.3310403,138.47,Ile-de-France
+R001,Example Bistro,Ikks,retail,48.8701384,2.3304058,138.98,Ile-de-France
+R001,Example Bistro,Van Cleef & Arpels,retail,48.8678161,2.3304501,140.16,Ile-de-France
+R001,Example Bistro,Calida,retail,48.8702549,2.3311142,140.79,Ile-de-France
+R001,Example Bistro,Opera Mandarin,restaurant_food,48.870262,2.331229,141.67,Ile-de-France
+R001,Example Bistro,Inavoué,restaurant_food,48.8677196,2.3313734,142.1,Ile-de-France
+R001,Example Bistro,Cartier,retail,48.8681422,2.3296936,142.41,Ile-de-France
+R001,Example Bistro,Chef Zhang Qiang,restaurant_food,48.8702706,2.3312786,142.82,Ile-de-France
+R001,Example Bistro,Brentano's,retail,48.8700157,2.3323221,142.92,Ile-de-France
+R001,Example Bistro,Alpine,retail,48.8700837,2.3301092,143.69,Ile-de-France
+R001,Example Bistro,Les Jalles,restaurant_food,48.8691516,2.3291963,144.45,Ile-de-France
+R001,Example Bistro,Hôtel de Mondragon,tourism,48.8679323,2.3323302,145.95,Ile-de-France
+R001,Example Bistro,Baccarat,retail,48.8702022,2.331914,146.08,Ile-de-France
+R001,Example Bistro,Façonnable,retail,48.8700676,2.3300067,146.35,Ile-de-France
+R001,Example Bistro,Dubail,retail,48.8682068,2.3295296,147.29,Ile-de-France
+R001,Example Bistro,Sokcho,restaurant_food,48.8681577,2.3327218,147.78,Ile-de-France
+R001,Example Bistro,kiosk,retail,48.8702181,2.3303382,149.08,Ile-de-France
+R001,Example Bistro,Hoka,retail,48.8700484,2.3298914,149.67,Ile-de-France
+R001,Example Bistro,Le Passage Saint Honoré,restaurant_food,48.8676684,2.331687,152.04,Ile-de-France
+R001,Example Bistro,GrandOptical,retail,48.8691169,2.3332163,152.24,Ile-de-France
+R001,Example Bistro,Hôtel Edouard 7,cafes_bars,48.8683295,2.3329984,154.15,Ile-de-France
+R001,Example Bistro,Hôtel Edouard 7,tourism,48.8683547,2.3330189,154.18,Ile-de-France
+R001,Example Bistro,Camille Enrico,retail,48.8676055,2.3313061,154.27,Ile-de-France
+R001,Example Bistro,Hiko,restaurant_food,48.8692537,2.3290812,154.59,Ile-de-France
+R001,Example Bistro,Manteigaria - Fábrica de Pastéis de Nata Opéra,cafes_bars,48.8690353,2.3332607,154.92,Ile-de-France
+R001,Example Bistro,Blancpain,retail,48.8676491,2.3305706,154.94,Ile-de-France
+R001,Example Bistro,Opéra - 4 Septembre,transport,48.8698639,2.3328021,155.41,Ile-de-France
+R001,Example Bistro,Damiani,retail,48.8682514,2.329347,155.63,Ile-de-France
+R001,Example Bistro,Anthropologie,retail,48.8697531,2.3329276,155.64,Ile-de-France
+R001,Example Bistro,Five Guys Opéra,restaurant_food,48.870349,2.3317039,156.59,Ile-de-France
+R001,Example Bistro,IO&ES,retail,48.8676397,2.3317724,156.83,Ile-de-France
+R001,Example Bistro,Chez Julau,restaurant_food,48.869274,2.3290411,157.91,Ile-de-France
+R001,Example Bistro,Vivienne Diamant,retail,48.8698278,2.3328992,158.63,Ile-de-France
+R001,Example Bistro,Solebox,retail,48.8675531,2.3314889,161.59,Ile-de-France
+R001,Example Bistro,United Colors of Benetton,retail,48.8703369,2.3319765,161.68,Ile-de-France
+R001,Example Bistro,Label Ferme,restaurant_food,48.8693159,2.3289885,162.67,Ile-de-France
+R001,Example Bistro,Lorenz Baumer,retail,48.868241,2.3292203,164.18,Ile-de-France
+R001,Example Bistro,Opéra - Rue de la Paix,transport,48.8704439,2.3315732,164.73,Ile-de-France
+R001,Example Bistro,Optic St-Honoré,retail,48.8677296,2.3323352,164.83,Ile-de-France
+R001,Example Bistro,Lacoste,retail,48.8699699,2.3294559,165.35,Ile-de-France
+R001,Example Bistro,De Fursac,retail,48.8687548,2.333388,166.22,Ile-de-France
+R001,Example Bistro,Librairie Américaine,retail,48.868223,2.3331094,167.08,Ile-de-France
+R001,Example Bistro,Kim,restaurant_food,48.8677318,2.3324052,167.4,Ile-de-France
+R001,Example Bistro,Siena,restaurant_food,48.8675855,2.3320015,168.1,Ile-de-France
+R001,Example Bistro,Anthony Garçon,retail,48.8693476,2.3289093,169.14,Ile-de-France
+R001,Example Bistro,Crédit Agricole,offices_business,48.8688935,2.3334536,169.32,Ile-de-France
+R001,Example Bistro,Kiosque de Paris,retail,48.8704618,2.33175,169.58,Ile-de-France
+R001,Example Bistro,tourist_info,tourism,48.8704313,2.3319438,170.62,Ile-de-France
+R001,Example Bistro,Ilia,restaurant_food,48.867707,2.3324458,171.34,Ile-de-France
+R001,Example Bistro,Brentano's,retail,48.8681494,2.3331115,171.52,Ile-de-France
+R001,Example Bistro,Hackett,retail,48.8699683,2.3293069,173.6,Ile-de-France
+R001,Example Bistro,newsagent,retail,48.8704438,2.3302723,174.11,Ile-de-France
+R001,Example Bistro,Spok,restaurant_food,48.8677101,2.3325386,174.93,Ile-de-France
+R001,Example Bistro,Crédit Agricole,offices_business,48.8689224,2.333535,175.11,Ile-de-France
+R001,Example Bistro,Graff,retail,48.868194,2.3290627,176.8,Ile-de-France
+R001,Example Bistro,BNP Paribas,offices_business,48.8701182,2.3328493,176.93,Ile-de-France
+R001,Example Bistro,Manfield,retail,48.8699325,2.3292013,177.32,Ile-de-France
+R001,Example Bistro,Jacadi,retail,48.8680841,2.3331446,177.58,Ile-de-France
+R001,Example Bistro,Relay,retail,48.87047,2.332069,177.95,Ile-de-France
+R001,Example Bistro,"RER, M, T Paris",tourism,48.8703851,2.3323853,179.75,Ile-de-France
+R001,Example Bistro,yoga village Paris,leisure,48.8699276,2.3291514,179.96,Ile-de-France
+R001,Example Bistro,Les Capucines,cafes_bars,48.8698972,2.329082,182.24,Ile-de-France
+R001,Example Bistro,Plan du quartier,tourism,48.8703976,2.3324223,182.33,Ile-de-France
+R001,Example Bistro,Atelier Du Veau,restaurant_food,48.8676812,2.3326549,182.58,Ile-de-France
+R001,Example Bistro,MAISON SAINT-HONORÉ,cafes_bars,48.8675155,2.3322637,183.09,Ile-de-France
+R001,Example Bistro,Gatt,restaurant_food,48.8692676,2.333613,183.31,Ile-de-France
+R001,Example Bistro,Hôtel États-Unis Opéra,tourism,48.8690342,2.3336525,183.64,Ile-de-France
+R001,Example Bistro,Mister Garden,restaurant_food,48.8677872,2.3328738,183.98,Ile-de-France
+R001,Example Bistro,Lululemon,retail,48.8673414,2.3313827,184.0,Ile-de-France
+R001,Example Bistro,Jour Capucines,restaurant_food,48.8695187,2.3287634,184.71,Ile-de-France
+R001,Example Bistro,Chanel Joaillerie,retail,48.8673903,2.3304522,184.99,Ile-de-France
+R001,Example Bistro,ACE Mart Opera,retail,48.8687751,2.3336516,185.04,Ile-de-France
+R001,Example Bistro,"RER, M, T Paris",tourism,48.8706034,2.3318005,185.75,Ile-de-France
+R001,Example Bistro,apm,retail,48.870662,2.3311569,186.03,Ile-de-France
+R001,Example Bistro,Capucines - Caumartin,transport,48.8702642,2.3294887,186.97,Ile-de-France
+R001,Example Bistro,Capri,restaurant_food,48.8674931,2.3323721,188.96,Ile-de-France
+R001,Example Bistro,Le Quinze Vins,retail,48.8677629,2.332947,189.64,Ile-de-France
+R001,Example Bistro,Gems Secret,retail,48.8676535,2.3327782,190.58,Ile-de-France
+R001,Example Bistro,Buckingham Bar,cafes_bars,48.8689475,2.3337485,190.67,Ile-de-France
+R001,Example Bistro,Bompard,retail,48.8704409,2.3297633,190.82,Ile-de-France
+R001,Example Bistro,Tama Sushi,restaurant_food,48.869343,2.3337095,191.84,Ile-de-France
+R001,Example Bistro,Capucines - Caumartin,transport,48.8699981,2.3290181,192.48,Ile-de-France
+R001,Example Bistro,Pharmacie Opéra Casanova,healthcare,48.8677467,2.3329845,192.85,Ile-de-France
+R001,Example Bistro,LCL,offices_business,48.8682958,2.3335692,193.48,Ile-de-France
+R001,Example Bistro,GANT,retail,48.8698753,2.3288785,193.59,Ile-de-France
+R001,Example Bistro,Petits Champs - Danielle Casanova,transport,48.8682122,2.3335151,193.81,Ile-de-France
+R001,Example Bistro,tourist_info,tourism,48.8706628,2.3318872,193.82,Ile-de-France
+R001,Example Bistro,Le Lumière,restaurant_food,48.8704636,2.3297136,194.91,Ile-de-France
+R001,Example Bistro,Hôtel L'Horset Opéra,tourism,48.8690718,2.3338065,195.09,Ile-de-France
+R001,Example Bistro,Opéra - 4 Septembre,transport,48.8701508,2.3331546,195.74,Ile-de-France
+R001,Example Bistro,Piaget,retail,48.8673074,2.3303463,196.06,Ile-de-France
+R001,Example Bistro,Sista Place,restaurant_food,48.8676347,2.3328697,196.45,Ile-de-France
+R001,Example Bistro,Cédric Grolet Café,cafes_bars,48.8677362,2.3330421,196.65,Ile-de-France
+R001,Example Bistro,Aigle,retail,48.8698614,2.3288011,197.74,Ile-de-France
+R001,Example Bistro,Big Fernand,restaurant_food,48.8674622,2.3325601,198.8,Ile-de-France
+R001,Example Bistro,Le Pastel,restaurant_food,48.8687898,2.3338477,199.13,Ile-de-France
+R001,Example Bistro,LCL,offices_business,48.8682592,2.3336346,199.51,Ile-de-France
+R001,Example Bistro,Paris Miki,retail,48.8678431,2.3332479,199.8,Ile-de-France
+R001,Example Bistro,Brioche Dorée,retail,48.8703842,2.3328924,201.01,Ile-de-France
+R001,Example Bistro,Café de la Paix,restaurant_food,48.8707685,2.3316957,201.88,Ile-de-France
+R001,Example Bistro,InterContinental Paris le Grand,tourism,48.8707271,2.3303365,202.27,Ile-de-France
+R001,Example Bistro,Maje,retail,48.8705661,2.3297547,203.05,Ile-de-France
+R001,Example Bistro,Opéra,transport,48.8706446,2.33233,203.43,Ile-de-France
+R001,Example Bistro,Le Ritz,tourism,48.8679688,2.3288445,203.65,Ile-de-France
+R001,Example Bistro,Bean,restaurant_food,48.8676107,2.3329917,204.31,Ile-de-France
+R001,Example Bistro,Café Kitsuné,cafes_bars,48.8681482,2.3336325,204.71,Ile-de-France
+R001,Example Bistro,Opéra,transport,48.8705068,2.3327469,205.44,Ile-de-France
+R001,Example Bistro,Kook Il Kwan,restaurant_food,48.8674298,2.3326745,206.32,Ile-de-France
+R001,Example Bistro,Hôtel France d'Antin,tourism,48.8692604,2.3339332,206.38,Ile-de-France
+R001,Example Bistro,Martin Du Daffoy,retail,48.8671952,2.3304256,206.42,Ile-de-France
+R001,Example Bistro,Mari Mari,restaurant_food,48.8694757,2.3339043,209.17,Ile-de-France
+R001,Example Bistro,Seoul Opera,restaurant_food,48.8675917,2.3331044,211.41,Ile-de-France
+R001,Example Bistro,Place Vendôme,tourism,48.8674634,2.3294281,211.5,Ile-de-France
+R001,Example Bistro,memorial,tourism,48.867458,2.3294169,212.47,Ile-de-France
+R001,Example Bistro,Espadon,restaurant_food,48.8681448,2.3285389,213.31,Ile-de-France
+R001,Example Bistro,Marc Le Bihan,retail,48.8673202,2.3325848,213.34,Ile-de-France
+R001,Example Bistro,Hôtel France d'Antin,tourism,48.869269,2.3340349,213.9,Ile-de-France
+R001,Example Bistro,Berliner - Saint Honoré,restaurant_food,48.8674015,2.3328036,214.19,Ile-de-France
+R001,Example Bistro,Hôtel Scribe,tourism,48.8706574,2.3296691,214.98,Ile-de-France
+R001,Example Bistro,Maty,retail,48.8705688,2.3328521,215.52,Ile-de-France
+R001,Example Bistro,Tommy Hilfiger,retail,48.8697715,2.3284532,216.12,Ile-de-France
+R001,Example Bistro,Hôtel Indigo Paris - Opéra,tourism,48.8705138,2.3293169,216.4,Ile-de-France
+R001,Example Bistro,Tiger Sugar,cafes_bars,48.8703138,2.3333138,216.55,Ile-de-France
+R001,Example Bistro,Kutjen,retail,48.8707627,2.3298919,217.75,Ile-de-France
+R001,Example Bistro,Charly,restaurant_food,48.8672663,2.332564,217.84,Ile-de-France
+R001,Example Bistro,Midoré,retail,48.8675665,2.3332011,218.31,Ile-de-France
+R001,Example Bistro,Berliner Das Original,restaurant_food,48.8673927,2.3328833,218.34,Ile-de-France
+R001,Example Bistro,Hôtel Gaillon Opéra,tourism,48.8684634,2.3340224,218.66,Ile-de-France
+R001,Example Bistro,Crédit Foncier de France,tourism,48.8697307,2.3283722,219.83,Ile-de-France
+R001,Example Bistro,生地,cafes_bars,48.8683771,2.3340078,220.4,Ile-de-France
+R001,Example Bistro,Pokégo Saint Honoré,restaurant_food,48.8672954,2.3327201,220.75,Ile-de-France
+R001,Example Bistro,Kiji,cafes_bars,48.8681638,2.3338966,221.39,Ile-de-France
+R001,Example Bistro,Banque BCP,offices_business,48.867935,2.3337424,223.39,Ile-de-France
+R001,Example Bistro,Gambino,restaurant_food,48.8673772,2.3329855,224.17,Ile-de-France
+R001,Example Bistro,Kintaro Café,restaurant_food,48.8687813,2.3341923,224.36,Ile-de-France
+R001,Example Bistro,K1ze,cafes_bars,48.8687015,2.3341793,224.51,Ile-de-France
+R001,Example Bistro,Huawei,retail,48.8705831,2.3330284,224.51,Ile-de-France
+R001,Example Bistro,Place Gaillon,tourism,48.8688061,2.3341996,224.63,Ile-de-France
+R001,Example Bistro,Zakuro,restaurant_food,48.8692347,2.3342033,225.64,Ile-de-France
+R001,Example Bistro,Per lei,retail,48.8672775,2.3328072,225.83,Ile-de-France
+R001,Example Bistro,Im Thaï Gourmet,restaurant_food,48.8695167,2.3341348,226.68,Ile-de-France
+R001,Example Bistro,Fabrique de styles,retail,48.8704561,2.3289498,229.48,Ile-de-France
+R001,Example Bistro,Yo !,restaurant_food,48.8696781,2.3341013,229.66,Ile-de-France
+R001,Example Bistro,Jonak,retail,48.867496,2.3333181,229.91,Ile-de-France
+R001,Example Bistro,Le Zinc d'Honoré,cafes_bars,48.8671049,2.3324513,230.23,Ile-de-France
+R001,Example Bistro,La Fontaine Gaillon,restaurant_food,48.8690695,2.3343056,231.66,Ile-de-France
+R001,Example Bistro,Auburn,cafes_bars,48.8707009,2.3293488,231.72,Ile-de-France
+R001,Example Bistro,Kamakiri Hakata  Udon,restaurant_food,48.8697557,2.3340887,231.82,Ile-de-France
+R001,Example Bistro,L'Entracte,restaurant_food,48.871067,2.3314804,232.33,Ile-de-France
+R001,Example Bistro,Le P'tit Breton,restaurant_food,48.8698131,2.3340826,233.83,Ile-de-France
+R001,Example Bistro,Immopret,offices_business,48.8684435,2.3342403,234.67,Ile-de-France
+R001,Example Bistro,Mistinguett,tourism,48.870161,2.3284722,235.73,Ile-de-France
+R001,Example Bistro,La Villa Saint-Honoré,restaurant_food,48.8670401,2.3324272,236.1,Ile-de-France
+R001,Example Bistro,Orange,retail,48.8706288,2.3332142,237.01,Ile-de-France
+R001,Example Bistro,memorial,tourism,48.8669869,2.329972,238.81,Ile-de-France
+R001,Example Bistro,Pharmacie de l'Opéra,healthcare,48.8711342,2.3313636,239.05,Ile-de-France
+R001,Example Bistro,Le Kiosque de Paris,retail,48.870845,2.3328118,239.69,Ile-de-France
+R001,Example Bistro,Loding,retail,48.8708101,2.3293845,240.37,Ile-de-France
+R001,Example Bistro,Chaumet,retail,48.8669558,2.3300112,241.02,Ile-de-France
+R001,Example Bistro,L'ecluse Saint-Honoré,cafes_bars,48.8669595,2.3323778,242.98,Ile-de-France
+R001,Example Bistro,(V)ivre,restaurant_food,48.869235,2.334445,243.25,Ile-de-France
+R001,Example Bistro,Mister Garden,restaurant_food,48.8703277,2.3337987,244.77,Ile-de-France
+R001,Example Bistro,John Baillie,retail,48.8711919,2.3312631,245.09,Ile-de-France
+R001,Example Bistro,Claudie Pierlot,retail,48.8711525,2.3304519,245.96,Ile-de-France
+R001,Example Bistro,Drouant,restaurant_food,48.8687508,2.3345042,247.47,Ile-de-France
+R001,Example Bistro,L'Olympia,leisure,48.8702443,2.3283595,247.76,Ile-de-France
+R001,Example Bistro,Maison Toto,restaurant_food,48.8693124,2.3344927,247.83,Ile-de-France
+R001,Example Bistro,Prêt à Manger,restaurant_food,48.8673717,2.3334765,247.93,Ile-de-France
+R001,Example Bistro,Opéra,transport,48.8712127,2.3314091,248.0,Ile-de-France
+R001,Example Bistro,Cupra,retail,48.8697005,2.3279368,248.63,Ile-de-France
+R001,Example Bistro,CrossFit,leisure,48.8672932,2.3333888,250.06,Ile-de-France
+R001,Example Bistro,Le Gaillon,cafes_bars,48.868971,2.3345642,250.46,Ile-de-France
+R001,Example Bistro,La Toque,restaurant_food,48.8690496,2.3345644,250.56,Ile-de-France
+R001,Example Bistro,Mojo Forgood,cafes_bars,48.8703801,2.3338376,250.59,Ile-de-France
+R001,Example Bistro,BRED,offices_business,48.8712556,2.3311524,252.04,Ile-de-France
+R001,Example Bistro,JP Morgan,offices_business,48.8667224,2.3310167,252.23,Ile-de-France
+R001,Example Bistro,Cantine de Lotus,restaurant_food,48.8693959,2.334537,252.54,Ile-de-France
+R001,Example Bistro,Camper,retail,48.87105,2.3326011,252.69,Ile-de-France
+R001,Example Bistro,Burma,retail,48.8709548,2.3329077,253.78,Ile-de-France
+R001,Example Bistro,Cuir-City.com,retail,48.8699032,2.334322,253.92,Ile-de-France
+R001,Example Bistro,CCF,offices_business,48.8711617,2.3300722,254.2,Ile-de-France
+R001,Example Bistro,Koba,restaurant_food,48.8694389,2.3345571,254.89,Ile-de-France
+R001,Example Bistro,Mon Paris,restaurant_food,48.8710024,2.3294337,256.85,Ile-de-France
+R001,Example Bistro,CIC,offices_business,48.8675433,2.3338818,256.91,Ile-de-France
+R001,Example Bistro,Opéra,transport,48.8708913,2.3331389,256.96,Ile-de-France
+R001,Example Bistro,Centre d’Animation Les Halles-Le Marais,leisure,48.866793,2.3322531,257.25,Ile-de-France
+R001,Example Bistro,L’Emil,restaurant_food,48.8671726,2.3333481,258.45,Ile-de-France
+R001,Example Bistro,Zara,retail,48.8709702,2.3330039,258.9,Ile-de-France
+R001,Example Bistro,Starbucks,cafes_bars,48.8706901,2.3335642,259.12,Ile-de-France
+R001,Example Bistro,Wild & The Moon,cafes_bars,48.8666577,2.3309593,259.61,Ile-de-France
+R001,Example Bistro,Le Relais Paris Opéra,restaurant_food,48.8713229,2.3310353,259.66,Ile-de-France
+R001,Example Bistro,CIC,offices_business,48.8675712,2.3339674,259.94,Ile-de-France
+R001,Example Bistro,Opéra,transport,48.8713361,2.3312078,261.02,Ile-de-France
+R001,Example Bistro,Hôtel de Noailles,tourism,48.8696046,2.3345982,262.04,Ile-de-France
+R001,Example Bistro,Hôtel Île-de-France opéra,tourism,48.8689438,2.3347343,262.98,Ile-de-France
+R001,Example Bistro,Black Sweet,cafes_bars,48.8698376,2.3344997,263.22,Ile-de-France
+R001,Example Bistro,Dentalplan Opéra,healthcare,48.870121,2.3343104,263.8,Ile-de-France
+R001,Example Bistro,Théâtre de la Michodière,leisure,48.8693146,2.3347338,265.37,Ile-de-France
+R001,Example Bistro,pub,cafes_bars,48.8704999,2.3339531,265.53,Ile-de-France
+R001,Example Bistro,Zara,retail,48.8711985,2.3325652,266.72,Ile-de-France
+R001,Example Bistro,J.M. Weston,retail,48.8696694,2.3276608,266.9,Ile-de-France
+R001,Example Bistro,Hublot,retail,48.8667562,2.329808,267.08,Ile-de-France
+R001,Example Bistro,bonboncha,cafes_bars,48.8713946,2.3309784,267.79,Ile-de-France
+R001,Example Bistro,Bar Hemingway,cafes_bars,48.8687856,2.3275106,267.93,Ile-de-France
+R001,Example Bistro,Korner Louvre,tourism,48.8681833,2.3345944,268.09,Ile-de-France
+R001,Example Bistro,Exaltation,retail,48.8713078,2.3301459,268.16,Ile-de-France
+R001,Example Bistro,Maison Sultanim Paris,retail,48.8666162,2.3304191,269.24,Ile-de-France
+R001,Example Bistro,Opéra,transport,48.8714194,2.3313889,270.82,Ile-de-France
+R001,Example Bistro,Nikko,restaurant_food,48.8697452,2.3346741,271.84,Ile-de-France
+R001,Example Bistro,Label Ferme,restaurant_food,48.8688176,2.3348652,273.2,Ile-de-France
+R001,Example Bistro,Le Corner café,restaurant_food,48.869811,2.3346634,273.46,Ile-de-France
+R001,Example Bistro,Le Bàb Opéra,cafes_bars,48.870545,2.3340538,274.43,Ile-de-France
+R001,Example Bistro,Kintaro,restaurant_food,48.8689558,2.334892,274.52,Ile-de-France
+R001,Example Bistro,GST 28,retail,48.8666044,2.3321263,274.66,Ile-de-France
+R001,Example Bistro,memorial,tourism,48.8667467,2.3295754,274.79,Ile-de-France
+R001,Example Bistro,École maternelle,education,48.8667074,2.3326398,276.24,Ile-de-France
+R001,Example Bistro,Mikimoto,retail,48.8667011,2.3296797,276.33,Ile-de-France
+R001,Example Bistro,Café de l'Olympia,cafes_bars,48.8701256,2.3277913,276.9,Ile-de-France
+R001,Example Bistro,Maison Montagut,retail,48.8664955,2.3313378,277.61,Ile-de-France
+R001,Example Bistro,Palais Garnier,tourism,48.8714332,2.3319654,278.29,Ile-de-France
+R001,Example Bistro,Arc'teryx,retail,48.8696377,2.3274821,278.56,Ile-de-France
+R001,Example Bistro,Optique Boticinal Opéra,retail,48.8714782,2.3307189,278.59,Ile-de-France
+R001,Example Bistro,L’Émeraude,retail,48.8705888,2.3340729,278.6,Ile-de-France
+R001,Example Bistro,Mango,retail,48.8710323,2.3333757,279.78,Ile-de-France
+R001,Example Bistro,Hippopotamus,restaurant_food,48.8707437,2.333885,279.86,Ile-de-France
+R001,Example Bistro,the new me,leisure,48.8705537,2.3281548,280.26,Ile-de-France
+R001,Example Bistro,Starbucks,cafes_bars,48.8673169,2.3340149,280.6,Ile-de-France
+R001,Example Bistro,Mephisto,retail,48.8670196,2.3335415,280.6,Ile-de-France
+R001,Example Bistro,memorial,tourism,48.8667578,2.329362,280.64,Ile-de-France
+R001,Example Bistro,Couvent et Club des Jacobins,tourism,48.8664744,2.3315164,280.9,Ile-de-France
+R001,Example Bistro,Bam Karaoke Box,cafes_bars,48.8705527,2.3281188,282.27,Ile-de-France
+R001,Example Bistro,Dior,retail,48.8666798,2.3295323,282.87,Ile-de-France
+R001,Example Bistro,Courbet,retail,48.8673602,2.3281855,283.01,Ile-de-France
+R001,Example Bistro,N°13,retail,48.8664392,2.3312987,283.74,Ile-de-France
+R001,Example Bistro,Daimant Saint-Honoré,restaurant_food,48.8665054,2.3320738,284.36,Ile-de-France
+R001,Example Bistro,Optic Opéra,retail,48.8706411,2.3341271,285.38,Ile-de-France
+R001,Example Bistro,Chez Édouard,restaurant_food,48.871154,2.3290525,285.71,Ile-de-France
+R001,Example Bistro,CIC Iberbanco,offices_business,48.8700983,2.3346705,286.19,Ile-de-France
+R001,Example Bistro,Nomad’s,restaurant_food,48.86642,2.3315235,286.97,Ile-de-France
+R001,Example Bistro,Pomme de Pain,restaurant_food,48.8705276,2.3342911,286.99,Ile-de-France
+R001,Example Bistro,Opéra,transport,48.8714119,2.3325973,289.58,Ile-de-France
+R001,Example Bistro,Hope,retail,48.8663844,2.3312852,289.79,Ile-de-France
+R001,Example Bistro,Le Petit Olympia,restaurant_food,48.8706955,2.3281598,290.04,Ile-de-France
+R001,Example Bistro,Dochilak,restaurant_food,48.8689563,2.3351064,290.25,Ile-de-France
+R001,Example Bistro,Edouard VII,tourism,48.8712586,2.3291888,290.5,Ile-de-France
+R001,Example Bistro,Musée du Parfum Fragonard,tourism,48.8715287,2.330216,290.6,Ile-de-France
+R001,Example Bistro,Hôtel Dress Code,tourism,48.8705332,2.3279176,292.76,Ile-de-France
+R001,Example Bistro,Le Grand Café Capucines,cafes_bars,48.8710589,2.3336208,292.96,Ile-de-France
+R001,Example Bistro,Le Pain Quotidien,cafes_bars,48.8663779,2.3317318,293.46,Ile-de-France
+R001,Example Bistro,Villa Dondelli,restaurant_food,48.8683405,2.3350373,294.14,Ile-de-France
+R001,Example Bistro,Bio C' Bon,retail,48.8688115,2.3351558,294.51,Ile-de-France
+R001,Example Bistro,Kioko,retail,48.8674114,2.3343817,294.92,Ile-de-France
+R001,Example Bistro,Solium Paris,retail,48.8663779,2.3319725,296.55,Ile-de-France
+R001,Example Bistro,Orlebar Brown,retail,48.8695874,2.3272003,297.28,Ile-de-France
+R001,Example Bistro,Pain De Sucre,retail,48.8663119,2.331251,297.78,Ile-de-France
+R001,Example Bistro,Louis Vuitton,retail,48.8667411,2.3289394,297.95,Ile-de-France
+R001,Example Bistro,Café Guitry,restaurant_food,48.8713842,2.329323,298.16,Ile-de-France
+R001,Example Bistro,Allrounder,retail,48.8668882,2.3336763,298.18,Ile-de-France
+R001,Example Bistro,Intimissimi,retail,48.8714688,2.332706,298.43,Ile-de-France
+R001,Example Bistro,Théâtre Édouard VII,leisure,48.8714072,2.3293794,298.62,Ile-de-France
+R001,Example Bistro,Cojean,restaurant_food,48.867097,2.3340641,299.93,Ile-de-France
+R001,Example Bistro,Neoness,leisure,48.8706557,2.3279311,300.17,Ile-de-France
+R001,Example Bistro,Saz,restaurant_food,48.8700082,2.33494,300.23,Ile-de-France
+R001,Example Bistro,Yi Yi traiteur,restaurant_food,48.8700677,2.3349225,301.61,Ile-de-France
+R001,Example Bistro,Bellusci,restaurant_food,48.8662807,2.3314287,301.85,Ile-de-France
+R001,Example Bistro,My Auchan,retail,48.8663061,2.3318256,302.42,Ile-de-France
+R001,Example Bistro,memorial,tourism,48.8685685,2.3352312,303.01,Ile-de-France
+R001,Example Bistro,Paloma,restaurant_food,48.868684,2.3352603,303.42,Ile-de-France
+R001,Example Bistro,Mongoo,restaurant_food,48.8689479,2.3352867,303.49,Ile-de-France
+R001,Example Bistro,Segafredo,cafes_bars,48.8712986,2.3289394,303.73,Ile-de-France
+R001,Example Bistro,GoodNews,cafes_bars,48.8695795,2.3271034,304.02,Ile-de-France
+R001,Example Bistro,The Little Miches,retail,48.8701285,2.3349193,304.15,Ile-de-France
+R001,Example Bistro,atm,offices_business,48.8708812,2.3281477,304.59,Ile-de-France
+R001,Example Bistro,Embassy of Texas,tourism,48.8668176,2.3286084,305.06,Ile-de-France
+R001,Example Bistro,Starbucks,cafes_bars,48.8702211,2.3274318,305.23,Ile-de-France
+R001,Example Bistro,Adda Optic,retail,48.8699856,2.3350413,306.21,Ile-de-France
+R001,Example Bistro,Le Ventadour,cafes_bars,48.8673784,2.3345368,306.27,Ile-de-France
+R001,Example Bistro,Carrefour City,retail,48.8706514,2.3278181,306.44,Ile-de-France
+R001,Example Bistro,Crédit Mutuel,offices_business,48.8709492,2.3282127,306.49,Ile-de-France
+R001,Example Bistro,Bravo,restaurant_food,48.8687966,2.3353198,306.63,Ile-de-France
+R001,Example Bistro,1 Place Vendôme,tourism,48.866832,2.3285416,306.82,Ile-de-France
+R001,Example Bistro,Xavier Pénichot,retail,48.866229,2.3311937,306.92,Ile-de-France
+R001,Example Bistro,Essentiel Antwerp,retail,48.8662313,2.3314036,307.21,Ile-de-France
+R001,Example Bistro,Pyramides,transport,48.8668425,2.3337874,307.25,Ile-de-France
+R001,Example Bistro,Madeleine 7,restaurant_food,48.869567,2.3270488,307.64,Ile-de-France
+R001,Example Bistro,Caroll,retail,48.8715516,2.3327343,307.74,Ile-de-France
+R001,Example Bistro,Pyramides,transport,48.866971,2.3340364,308.52,Ile-de-France
+R001,Example Bistro,Pathé BNP Paribas,leisure,48.8707067,2.3344669,309.33,Ile-de-France
+R001,Example Bistro,École primaire,education,48.8679497,2.3272288,309.99,Ile-de-France
+R001,Example Bistro,Théâtre des Bouffes-Parisiens,tourism,48.8683642,2.3352889,311.46,Ile-de-France
+R001,Example Bistro,McDonald's,restaurant_food,48.8695593,2.3269851,312.03,Ile-de-France
+R001,Example Bistro,Devred,retail,48.8669958,2.3341484,312.25,Ile-de-France
+R001,Example Bistro,Bookoff  Quatre Septembre,retail,48.8689695,2.3354069,312.28,Ile-de-France
+R001,Example Bistro,Mamie,restaurant_food,48.8703029,2.3349132,312.33,Ile-de-France
+R001,Example Bistro,Foujita,restaurant_food,48.8663999,2.3328148,312.73,Ile-de-France
+R001,Example Bistro,Le Rubis,cafes_bars,48.8661799,2.3313738,312.79,Ile-de-France
+R001,Example Bistro,Pharmacie Saint-Honoré,healthcare,48.8661759,2.3311515,312.81,Ile-de-France
+R001,Example Bistro,Pyramides,transport,48.8667884,2.3338087,312.92,Ile-de-France
+R001,Example Bistro,memorial,tourism,48.8683828,2.3353224,313.41,Ile-de-France
+R001,Example Bistro,Kiosque de Paris,retail,48.8708675,2.3343357,313.43,Ile-de-France
+R001,Example Bistro,Moö,restaurant_food,48.8699622,2.3351638,313.69,Ile-de-France
+R001,Example Bistro,Pathé Palace,leisure,48.8713379,2.3335265,314.02,Ile-de-France
+R001,Example Bistro,Ascot Opéra,tourism,48.8682357,2.3352774,314.15,Ile-de-France
+R001,Example Bistro,L'Assagio,restaurant_food,48.8685076,2.326929,314.23,Ile-de-France
+R001,Example Bistro,Paul,retail,48.8667366,2.3337411,314.42,Ile-de-France
+R001,Example Bistro,Chopard,retail,48.8667667,2.3284813,315.26,Ile-de-France
+R001,Example Bistro,Royal,restaurant_food,48.8703752,2.3349089,315.89,Ile-de-France
+R001,Example Bistro,Vision,retail,48.8700203,2.3271349,316.07,Ile-de-France
+R001,Example Bistro,Cojean,restaurant_food,48.8702696,2.3272837,317.35,Ile-de-France
+R001,Example Bistro,Avedis,retail,48.8664644,2.3291305,317.42,Ile-de-France
+R001,Example Bistro,Opéra,transport,48.8716557,2.3327002,317.58,Ile-de-France
+R001,Example Bistro,AO Izakaya,restaurant_food,48.8711019,2.3282297,317.95,Ile-de-France
+R001,Example Bistro,Café Petibon,cafes_bars,48.869946,2.3352382,318.21,Ile-de-France
+R001,Example Bistro,Bistrot Régent Opéra,restaurant_food,48.8702356,2.3350586,318.47,Ile-de-France
+R001,Example Bistro,La Marina,restaurant_food,48.8704412,2.3349062,319.37,Ile-de-France
+R001,Example Bistro,L'Entente,restaurant_food,48.8691222,2.3355031,319.67,Ile-de-France
+R001,Example Bistro,Le Minet Galant,restaurant_food,48.8686582,2.3354876,320.31,Ile-de-France
+R001,Example Bistro,Café Dalayrac,cafes_bars,48.8674631,2.3348663,321.11,Ile-de-France
+R001,Example Bistro,Cotélac,retail,48.8661009,2.3310999,321.17,Ile-de-France
+R001,Example Bistro,Bibliothèque-Musée de l'Opéra,tourism,48.871882,2.331212,321.72,Ile-de-France
+R001,Example Bistro,Pomellato,retail,48.8663296,2.3293951,322.52,Ile-de-France
+R001,Example Bistro,Théâtre des Bouffes Parisiens,leisure,48.8683552,2.3354415,322.6,Ile-de-France
+R001,Example Bistro,On,restaurant_food,48.8662857,2.3327705,323.25,Ile-de-France
+R001,Example Bistro,Il Timo,restaurant_food,48.8692078,2.3355452,323.33,Ile-de-France
+R001,Example Bistro,Pino Non Ama Pinsa,restaurant_food,48.8687712,2.3355475,323.49,Ile-de-France
+R001,Example Bistro,Dary's,retail,48.8669273,2.3280369,323.59,Ile-de-France
+R001,Example Bistro,Takesan Donabe Ramen,restaurant_food,48.8705027,2.3349179,323.61,Ile-de-France
+R001,Example Bistro,Bottazzi,retail,48.8710281,2.3279948,324.01,Ile-de-France
+R001,Example Bistro,Salle Ventadour,tourism,48.8676145,2.3350456,324.08,Ile-de-France
+R001,Example Bistro,Monop',retail,48.8695162,2.3268024,324.27,Ile-de-France
+R001,Example Bistro,Katsu Katsu,restaurant_food,48.8688123,2.3355642,324.41,Ile-de-France
+R001,Example Bistro,The Smile Clinic,restaurant_food,48.869995,2.3269985,324.43,Ile-de-France
+R001,Example Bistro,Soup & Juice,restaurant_food,48.869927,2.3353447,324.9,Ile-de-France
+R001,Example Bistro,Café Maru,cafes_bars,48.8671936,2.3346456,324.98,Ile-de-France
+R001,Example Bistro,Ermenegildo Zegna,retail,48.8669536,2.3279546,325.84,Ile-de-France
+R001,Example Bistro,Au Bistro,restaurant_food,48.8660599,2.3312884,325.86,Ile-de-France
+R001,Example Bistro,optician,retail,48.866046,2.3310787,327.29,Ile-de-France
+R001,Example Bistro,Goodnews,cafes_bars,48.8699208,2.3353856,327.53,Ile-de-France
+R001,Example Bistro,BNP Paribas,offices_business,48.8708529,2.3346161,328.03,Ile-de-France
+R001,Example Bistro,École primaire privée Notre-Dame-Saint-Roch,education,48.8662103,2.3326539,328.09,Ile-de-France
+R001,Example Bistro,La Tour de Jade,restaurant_food,48.8705807,2.3349162,328.1,Ile-de-France
+R001,Example Bistro,Maje,retail,48.8662186,2.3296,328.37,Ile-de-France
+R001,Example Bistro,Sanjo,restaurant_food,48.8663469,2.3331574,328.63,Ile-de-France
+R001,Example Bistro,Castille Paris,tourism,48.8682706,2.3268022,328.79,Ile-de-France
+R001,Example Bistro,Café Caumartin,cafes_bars,48.8710932,2.3279935,329.18,Ile-de-France
+R001,Example Bistro,Saga des Marques,retail,48.8703107,2.3271206,330.1,Ile-de-France
+R001,Example Bistro,Chorok,cafes_bars,48.8670623,2.3345777,330.34,Ile-de-France
+R001,Example Bistro,The alley,cafes_bars,48.8671769,2.3347404,331.62,Ile-de-France
+R001,Example Bistro,Boulangerie Joseph,retail,48.8673108,2.3348895,331.78,Ile-de-France
+R001,Example Bistro,Heschung,retail,48.8660033,2.3312444,332.07,Ile-de-France
+R001,Example Bistro,Zimmerli,retail,48.867062,2.3276689,333.35,Ile-de-France
+R001,Example Bistro,memorial,tourism,48.8664213,2.3287927,333.8,Ile-de-France
+R001,Example Bistro,Golden Comedy Club,leisure,48.8679118,2.3353991,333.92,Ile-de-France
+R001,Example Bistro,Zaza,restaurant_food,48.868092,2.3354968,334.1,Ile-de-France
+R001,Example Bistro,Relais Poste,offices_business,48.8665528,2.3338195,334.27,Ile-de-France
+R001,Example Bistro,Agapi,restaurant_food,48.8680111,2.3354628,334.54,Ile-de-France
+R001,Example Bistro,Maison Albert,retail,48.8679677,2.335443,334.77,Ile-de-France
+R001,Example Bistro,Chimère,restaurant_food,48.8698899,2.3355082,335.03,Ile-de-France
+R001,Example Bistro,Brunhild’s,restaurant_food,48.8681771,2.3355508,335.21,Ile-de-France
+R001,Example Bistro,La Trama,restaurant_food,48.8694289,2.3356761,335.6,Ile-de-France
+R001,Example Bistro,Culottée,cafes_bars,48.8678418,2.3353835,335.74,Ile-de-France
+R001,Example Bistro,Opéra - Rue Halévy,transport,48.8718165,2.3327683,336.07,Ile-de-France
+R001,Example Bistro,Le Roch,tourism,48.8661943,2.332898,336.18,Ile-de-France
+R001,Example Bistro,Hakata Choten,restaurant_food,48.8671614,2.3348035,336.35,Ile-de-France
+R001,Example Bistro,Miki House,retail,48.8670982,2.3275625,336.84,Ile-de-France
+R001,Example Bistro,Wolford,retail,48.866084,2.3298459,336.89,Ile-de-France
+R001,Example Bistro,Holland Bikes,retail,48.8713101,2.334105,337.05,Ile-de-France
+R001,Example Bistro,Graff,retail,48.8666479,2.3282209,337.55,Ile-de-France
+R001,Example Bistro,BNP Paribas,offices_business,48.8694805,2.3266085,337.6,Ile-de-France
+R001,Example Bistro,Little Seoul,restaurant_food,48.8675653,2.3352147,337.6,Ile-de-France
+R001,Example Bistro,Ademi,restaurant_food,48.8695217,2.3356845,337.87,Ile-de-France
+R001,Example Bistro,Baboo Tea,cafes_bars,48.8672908,2.3349723,338.05,Ile-de-France
+R001,Example Bistro,Comptoir des chemises & Accessoires,retail,48.8703377,2.3270163,338.29,Ile-de-France
+R001,Example Bistro,Boggi,retail,48.8711996,2.334319,338.32,Ile-de-France
+R001,Example Bistro,L'Écume Saint-Honoré - Restaurant,restaurant_food,48.8659441,2.3312119,338.61,Ile-de-France
+R001,Example Bistro,Philippe Ferrandis,retail,48.8660605,2.3298836,338.63,Ile-de-France
+R001,Example Bistro,Miller,retail,48.866299,2.3289837,338.71,Ile-de-France
+R001,Example Bistro,Goui,restaurant_food,48.8675186,2.3351949,338.79,Ile-de-France
+R001,Example Bistro,Bistrot d’Edmond,cafes_bars,48.869612,2.3356753,339.11,Ile-de-France
+R001,Example Bistro,Wa Mono,retail,48.8675942,2.3352639,339.31,Ile-de-France
+R001,Example Bistro,Giuseppe Zanotti,retail,48.8662703,2.3290393,339.65,Ile-de-France
+R001,Example Bistro,Bistropolitain,restaurant_food,48.8674654,2.3351646,339.75,Ile-de-France
+R001,Example Bistro,Chanel,retail,48.8681607,2.3266858,340.19,Ile-de-France
+R001,Example Bistro,Burma,retail,48.8660339,2.3299375,340.42,Ile-de-France
+R001,Example Bistro,Lydia Courteille,retail,48.8662309,2.3291215,340.88,Ile-de-France
+R001,Example Bistro,Opéra Garnier,leisure,48.8720289,2.3317851,341.22,Ile-de-France
+R001,Example Bistro,Opéra Garnier,tourism,48.8720289,2.3317851,341.22,Ile-de-France
+R001,Example Bistro,Coco,cafes_bars,48.8671479,2.3348728,341.31,Ile-de-France
+R001,Example Bistro,L’effet Bulles,retail,48.8674304,2.3351647,341.72,Ile-de-France
+R001,Example Bistro,Le Pavillon Haussmann,leisure,48.8707484,2.3349735,341.96,Ile-de-France
+R001,Example Bistro,Seunsep,restaurant_food,48.867966,2.3355534,342.46,Ile-de-France
+R001,Example Bistro,Hyang-Ly,restaurant_food,48.8701492,2.3354774,342.65,Ile-de-France
+R001,Example Bistro,Marni,retail,48.8661795,2.3292298,342.69,Ile-de-France
+R001,Example Bistro,L’Othentique Vietnam,restaurant_food,48.8681691,2.3356554,342.85,Ile-de-France
+R001,Example Bistro,Chez Cathy’s street food,restaurant_food,48.8683056,2.3357092,342.97,Ile-de-France
+R001,Example Bistro,Osè,restaurant_food,48.8682048,2.335673,343.06,Ile-de-France
+R001,Example Bistro,Djula,retail,48.865995,2.3300047,343.36,Ile-de-France
+R001,Example Bistro,Fucking good,restaurant_food,48.8683394,2.3357264,343.39,Ile-de-France
+R001,Example Bistro,Le Fontenoy,cafes_bars,48.8689591,2.3358326,343.51,Ile-de-France
+R001,Example Bistro,BFZ Création,retail,48.8682336,2.3356908,343.53,Ile-de-France
+R001,Example Bistro,Yatai Ramen,restaurant_food,48.8673771,2.3351496,343.82,Ile-de-France
+R001,Example Bistro,Boutique de l'Opéra,retail,48.8719866,2.3323044,343.91,Ile-de-France
+R001,Example Bistro,Giorgio Armani,retail,48.8671697,2.3273564,344.05,Ile-de-France
+R001,Example Bistro,CIC,offices_business,48.8699761,2.3267023,344.23,Ile-de-France
+R001,Example Bistro,Au Bonheur De Choiseul,restaurant_food,48.867733,2.3354427,344.48,Ile-de-France
+R001,Example Bistro,Chez Cathy’s Et Ningnang,restaurant_food,48.8677967,2.3354846,344.51,Ile-de-France
+R001,Example Bistro,Barone,retail,48.8658905,2.331169,344.54,Ile-de-France
+R001,Example Bistro,Meyer Bar,cafes_bars,48.8716898,2.3334554,344.66,Ile-de-France
+R001,Example Bistro,Saint-Honoré Church,retail,48.8661316,2.3293286,344.68,Ile-de-France
+R001,Example Bistro,Gucci,retail,48.8663929,2.3285812,344.74,Ile-de-France
+R001,Example Bistro,Paradox Museum,tourism,48.8712146,2.3344291,345.11,Ile-de-France
+R001,Example Bistro,Monoprix,retail,48.8664526,2.333868,345.4,Ile-de-France
+R001,Example Bistro,Joyeux,cafes_bars,48.8687426,2.3358444,345.45,Ile-de-France
+R001,Example Bistro,Taue Lunetier,retail,48.869861,2.3356705,345.49,Ile-de-France
+R001,Example Bistro,Couvent et Club des Feuillants,tourism,48.8660798,2.3294898,345.66,Ile-de-France
+R001,Example Bistro,Akita,restaurant_food,48.8672681,2.3350781,345.91,Ile-de-France
+R001,Example Bistro,Alexandre de Paris,retail,48.8659613,2.3300676,345.91,Ile-de-France
+R001,Example Bistro,Gallika,restaurant_food,48.8687032,2.3358479,346.08,Ile-de-France
+R001,Example Bistro,Kurry Up,restaurant_food,48.8684015,2.3357877,346.42,Ile-de-France
+R001,Example Bistro,Figue,restaurant_food,48.8703731,2.3269181,346.49,Ile-de-France
+R001,Example Bistro,Maison de la Nouvelle-Calédonie,tourism,48.8667408,2.334426,346.77,Ile-de-France
+R001,Example Bistro,Balenciaga,retail,48.8659227,2.3302763,346.93,Ile-de-France
+R001,Example Bistro,Boisnard,retail,48.8686025,2.3358471,347.23,Ile-de-France
+R001,Example Bistro,Yves Salomon,retail,48.8668356,2.3277167,347.52,Ile-de-France
+R001,Example Bistro,Gérard Darel,retail,48.8660612,2.3294753,347.97,Ile-de-France
+R001,Example Bistro,Doucal's,retail,48.8658582,2.3311447,348.13,Ile-de-France
+R001,Example Bistro,Meeza,restaurant_food,48.8701496,2.3355605,348.32,Ile-de-France
+R001,Example Bistro,Crèche Municipale Saint-Roch,education,48.8660499,2.3328171,348.95,Ile-de-France
+R001,Example Bistro,J.M. Weston,retail,48.8668636,2.3276359,349.73,Ile-de-France
+R001,Example Bistro,Richard Grand,retail,48.8660264,2.3295456,349.82,Ile-de-France
+R001,Example Bistro,Passage choiseul,tourism,48.8672317,2.3351055,349.83,Ile-de-France
+R001,Example Bistro,Paparazzi,restaurant_food,48.8717695,2.3289111,350.09,Ile-de-France
+R001,Example Bistro,Brioni,retail,48.8672402,2.3271811,350.12,Ile-de-France
+R001,Example Bistro,Arche,retail,48.8694646,2.3264306,350.21,Ile-de-France
+R001,Example Bistro,Le Patio Opera,restaurant_food,48.8717877,2.3333518,350.62,Ile-de-France
+R001,Example Bistro,Morganne Bello,retail,48.8658347,2.3309483,351.06,Ile-de-France
+R001,Example Bistro,Shu Yuan,restaurant_food,48.8708975,2.3349691,351.45,Ile-de-France
+R001,Example Bistro,Wooyoungmi,retail,48.865824,2.3311348,351.94,Ile-de-France
+R001,Example Bistro,David Yurman,retail,48.8668968,2.327548,352.06,Ile-de-France
+R001,Example Bistro,Paris-Opéra,transport,48.8721384,2.3306302,352.27,Ile-de-France
+R001,Example Bistro,Quatre Septembre,transport,48.8695929,2.3358665,352.44,Ile-de-France
+R001,Example Bistro,atm,offices_business,48.8715206,2.3340424,352.51,Ile-de-France
+R001,Example Bistro,Pedone,cafes_bars,48.8671098,2.3350285,353.01,Ile-de-France
+R001,Example Bistro,Banque Palatine,offices_business,48.8666014,2.3343426,354.03,Ile-de-France
+R001,Example Bistro,Calzedonia,retail,48.8712455,2.3345665,354.64,Ile-de-France
+R001,Example Bistro,Echizen Soba Togo,restaurant_food,48.86593,2.3325216,354.72,Ile-de-France
+R001,Example Bistro,Entre 2 Rives,restaurant_food,48.8701406,2.3356653,355.11,Ile-de-France
+R001,Example Bistro,Outboxe,retail,48.8658527,2.3320705,355.22,Ile-de-France
+R001,Example Bistro,Hôtel du Triangle d'Or,tourism,48.8704582,2.3268384,355.98,Ile-de-France
+R001,Example Bistro,La Bombe,restaurant_food,48.8698393,2.3358297,356.07,Ile-de-France
+R001,Example Bistro,BCP,offices_business,48.8715356,2.3340932,356.09,Ile-de-France
+R001,Example Bistro,L'Opéra Restaurant,restaurant_food,48.8720949,2.3323339,356.12,Ile-de-France
+R001,Example Bistro,Point Vision Plus,retail,48.8694485,2.3263389,356.6,Ile-de-France
+R001,Example Bistro,Versace,retail,48.866966,2.3273673,357.22,Ile-de-France
+R001,Example Bistro,Paniers,restaurant_food,48.8689442,2.3360306,358.06,Ile-de-France
+R001,Example Bistro,Les Bacchantes,restaurant_food,48.8714714,2.3280397,358.12,Ile-de-France
+R001,Example Bistro,Prazzi,retail,48.8658468,2.3322224,358.15,Ile-de-France
+R001,Example Bistro,Le Beckett,cafes_bars,48.8705739,2.3268992,358.18,Ile-de-France
+R001,Example Bistro,Larry,retail,48.8670901,2.335098,358.42,Ile-de-France
+R001,Example Bistro,Alexandre McQueen,retail,48.8673102,2.326959,359.68,Ile-de-France
+R001,Example Bistro,Paul Smith,retail,48.8658727,2.3298197,360.0,Ile-de-France
+R001,Example Bistro,Sélection opticien,retail,48.8716149,2.3282765,360.12,Ile-de-France
+R001,Example Bistro,MASH SAIN,restaurant_food,48.8692577,2.3360461,360.4,Ile-de-France
+R001,Example Bistro,Cojean,restaurant_food,48.8693463,2.3360371,360.69,Ile-de-France
+R001,Example Bistro,Exemplaire,retail,48.8657624,2.3305222,361.73,Ile-de-France
+R001,Example Bistro,Takumi Pâtisserie - Opéra,retail,48.8662406,2.3337899,361.8,Ile-de-France
+R001,Example Bistro,Mandarin Oriental,tourism,48.8670213,2.3272218,361.82,Ile-de-France
+R001,Example Bistro,Riz Thaï,restaurant_food,48.8670024,2.3350628,362.2,Ile-de-France
+R001,Example Bistro,Lauren Vidal,retail,48.8721083,2.3297173,362.43,Ile-de-France
+R001,Example Bistro,Moulin à Café,cafes_bars,48.8716624,2.3282815,364.21,Ile-de-France
+R001,Example Bistro,Pocha!,restaurant_food,48.868815,2.3361103,364.38,Ile-de-France
+R001,Example Bistro,Ryo,restaurant_food,48.8669477,2.3350387,364.55,Ile-de-France
+R001,Example Bistro,Maison Athénée,tourism,48.8714205,2.3278073,365.0,Ile-de-France
+R001,Example Bistro,"Le Bon, le Beurre et le Truand",restaurant_food,48.8689422,2.33613,365.35,Ile-de-France
+R001,Example Bistro,Théâtre de l'Athénée - Louis-Jouvet,leisure,48.8719199,2.3288943,365.5,Ile-de-France
+R001,Example Bistro,La Crêperie (des Artistes),restaurant_food,48.871567,2.3280513,365.85,Ile-de-France
+R001,Example Bistro,Crêperie Traditionnelle,restaurant_food,48.8702287,2.3357764,366.3,Ile-de-France
+R001,Example Bistro,Comme Un Bouillon,restaurant_food,48.8701369,2.3358445,367.26,Ile-de-France
+R001,Example Bistro,Ports 1961,retail,48.8670835,2.3270536,367.69,Ile-de-France
+R001,Example Bistro,Noura,restaurant_food,48.8709531,2.3351898,368.12,Ile-de-France
+R001,Example Bistro,Monte Paschi Banque,offices_business,48.8694197,2.3261709,368.37,Ile-de-France
+R001,Example Bistro,Valérie Danenberg,retail,48.8656817,2.3308468,368.43,Ile-de-France
+R001,Example Bistro,Barrie,retail,48.8678548,2.3264279,368.64,Ile-de-France
+R001,Example Bistro,La Taverne De L'olympia,cafes_bars,48.8716018,2.3280558,368.68,Ile-de-France
+R001,Example Bistro,Marie Akaneya,restaurant_food,48.8708054,2.3269421,368.88,Ile-de-France
+R001,Example Bistro,Birkenstock,retail,48.8664375,2.3343776,369.53,Ile-de-France
+R001,Example Bistro,Finsbury,retail,48.870477,2.3266447,369.59,Ile-de-France
+R001,Example Bistro,Cucina da Mario,restaurant_food,48.8689438,2.3361996,370.45,Ile-de-France
+R001,Example Bistro,CoCo Fresh Tea & Juice,cafes_bars,48.872245,2.3322491,370.92,Ile-de-France
+R001,Example Bistro,Madeleine,transport,48.8695795,2.3261701,371.16,Ile-de-France
+R001,Example Bistro,Saint-Roch,tourism,48.8657497,2.3323796,371.32,Ile-de-France
+R001,Example Bistro,Madeleine,transport,48.8704096,2.3265686,371.35,Ile-de-France
+R001,Example Bistro,Crep’s Crew,restaurant_food,48.8713799,2.3347061,372.46,Ile-de-France
+R001,Example Bistro,Balmain,retail,48.8673859,2.3266873,372.76,Ile-de-France
+R001,Example Bistro,Le Bar du Bouillon,cafes_bars,48.8702384,2.3358711,373.15,Ile-de-France
+R001,Example Bistro,Auber,transport,48.8722245,2.3297877,373.4,Ile-de-France
+R001,Example Bistro,Resto du Cœur Saint-Roch,restaurant_food,48.865776,2.3326459,373.75,Ile-de-France
+R001,Example Bistro,Mario Dessuti,retail,48.8663922,2.3343889,373.94,Ile-de-France
+R001,Example Bistro,La Clef Des Champs,restaurant_food,48.8670437,2.3353133,374.25,Ile-de-France
+R001,Example Bistro,Chloé,retail,48.8671527,2.3268743,374.26,Ile-de-France
+R001,Example Bistro,Opéra Garnier,transport,48.8723472,2.3307377,374.64,Ile-de-France
+R001,Example Bistro,Gallika,restaurant_food,48.8706678,2.326718,374.89,Ile-de-France
+R001,Example Bistro,Shodai Matcha,cafes_bars,48.868816,2.3362566,375.1,Ile-de-France
+R001,Example Bistro,Firenze,restaurant_food,48.8717901,2.3283005,375.11,Ile-de-France
+R001,Example Bistro,Murphy's House,cafes_bars,48.8718111,2.3339604,375.47,Ile-de-France
+R001,Example Bistro,La Coupe d'Or,cafes_bars,48.8656212,2.3307716,375.51,Ile-de-France
+R001,Example Bistro,Sugo,restaurant_food,48.8689435,2.3362744,375.94,Ile-de-France
+R001,Example Bistro,Chez Xala,cafes_bars,48.8703154,2.3358656,376.05,Ile-de-France
+R001,Example Bistro,SG,offices_business,48.8656453,2.3303694,376.19,Ile-de-France
+R001,Example Bistro,Hôtel Royal Saint-Honoré,tourism,48.8656979,2.3299557,376.3,Ile-de-France
+R001,Example Bistro,PHO 7,restaurant_food,48.8707085,2.3267311,376.34,Ile-de-France
+R001,Example Bistro,Burger King,restaurant_food,48.8712861,2.3349203,376.48,Ile-de-France
+R001,Example Bistro,SG,offices_business,48.8656465,2.3302994,376.87,Ile-de-France
+R001,Example Bistro,Comédie Caumartin,leisure,48.8716302,2.3279234,377.19,Ile-de-France
+R001,Example Bistro,Sur Mesure,restaurant_food,48.8669487,2.3270396,377.35,Ile-de-France
+R001,Example Bistro,Linea Piu,retail,48.8671767,2.3267961,377.65,Ile-de-France
+R001,Example Bistro,Auber,transport,48.8722798,2.329874,377.71,Ile-de-France
+R001,Example Bistro,Xing Fu Tang,cafes_bars,48.8669032,2.3352293,378.61,Ile-de-France
+R001,Example Bistro,Cafe Neuf,cafes_bars,48.8707684,2.3267465,378.8,Ile-de-France
+R001,Example Bistro,Hôtel Costes,tourism,48.8662827,2.3280089,379.02,Ile-de-France
+R001,Example Bistro,Quick,restaurant_food,48.8709807,2.3353503,379.45,Ile-de-France
+R001,Example Bistro,L’Italien de la Belle Époque,cafes_bars,48.8671818,2.3355382,379.48,Ile-de-France
+R001,Example Bistro,Au Vase de Delft,retail,48.8655773,2.3309728,379.59,Ile-de-France
+R001,Example Bistro,Paris Story,leisure,48.8723789,2.3305091,379.87,Ile-de-France
+R001,Example Bistro,Paris Story,tourism,48.8723789,2.3305091,379.87,Ile-de-France
+R001,Example Bistro,Pharmacie Caumartin,healthcare,48.8718551,2.3283293,379.98,Ile-de-France
+R001,Example Bistro,Madame Piment,restaurant_food,48.8708157,2.3267713,380.04,Ile-de-France
+R001,Example Bistro,Doriimu,cafes_bars,48.8718802,2.3339249,380.51,Ile-de-France
+R001,Example Bistro,Jimmy Choo,retail,48.8674292,2.3265326,380.54,Ile-de-France
+R001,Example Bistro,TeaYammi,cafes_bars,48.8668388,2.3351866,380.59,Ile-de-France
+R001,Example Bistro,Yaki Kobe,restaurant_food,48.8705197,2.3264997,381.23,Ile-de-France
+R001,Example Bistro,Pierre Hardy,retail,48.8655872,2.3304216,382.02,Ile-de-France
+R001,Example Bistro,Moschino,retail,48.867215,2.3266766,382.88,Ile-de-France
+R001,Example Bistro,Flav Joaillerie Paris,retail,48.8687964,2.3363701,383.53,Ile-de-France
+R001,Example Bistro,Auber,transport,48.8723228,2.3297986,383.73,Ile-de-France
+R001,Example Bistro,DOMA Restaurant Paris,restaurant_food,48.8709365,2.3268209,384.37,Ile-de-France
+R001,Example Bistro,La Taverne de Zhao - Louvre,restaurant_food,48.8689423,2.3363894,384.38,Ile-de-France
+R001,Example Bistro,Pharmacie Choiseul,healthcare,48.8705363,2.3358361,384.4,Ile-de-France
+R001,Example Bistro,Palm Angels,retail,48.8655526,2.3305107,384.98,Ile-de-France
+R001,Example Bistro,Prêt pour Partir,retail,48.8656071,2.3322982,385.37,Ile-de-France
+R001,Example Bistro,Opera Vision,retail,48.8719606,2.3338737,386.14,Ile-de-France
+R001,Example Bistro,Florence Lefebvre,healthcare,48.8667222,2.3351393,386.23,Ile-de-France
+R001,Example Bistro,La Corte,restaurant_food,48.8655196,2.3314498,386.41,Ile-de-France
+R001,Example Bistro,Salomon,retail,48.8698872,2.32606,386.51,Ile-de-France
+R001,Example Bistro,Hôtel Caumartin Opéra,tourism,48.8717109,2.3278632,386.96,Ile-de-France
+R001,Example Bistro,McDonald's,restaurant_food,48.8713129,2.3350843,387.38,Ile-de-France
+R001,Example Bistro,Burberry,retail,48.8674704,2.3263916,387.76,Ile-de-France
+R001,Example Bistro,Dita,retail,48.8672489,2.3265635,388.12,Ile-de-France
+R001,Example Bistro,Ace Mart,retail,48.8681933,2.3363065,388.47,Ile-de-France
+R001,Example Bistro,Maison de la Nouvelle Aquitaine,tourism,48.8658274,2.3334086,388.65,Ile-de-France
+R001,Example Bistro,Auber,transport,48.8723052,2.3294662,388.89,Ile-de-France
+R001,Example Bistro,Baudelaire,tourism,48.8679824,2.3362288,389.02,Ile-de-France
+R001,Example Bistro,Bottles,retail,48.8678883,2.3361907,389.5,Ile-de-France
+R001,Example Bistro,Le Royal Opéra,restaurant_food,48.8660278,2.3340077,390.34,Ile-de-France
+R001,Example Bistro,Hôtel de Sèze,tourism,48.8705622,2.3263811,391.12,Ile-de-France
+R001,Example Bistro,Ba&sh,retail,48.8654873,2.3306089,391.39,Ile-de-France
+R001,Example Bistro,Crudus,restaurant_food,48.8655426,2.3322561,391.72,Ile-de-France
+R001,Example Bistro,Herno,retail,48.8672725,2.326485,391.84,Ile-de-France
+R001,Example Bistro,Shinko,restaurant_food,48.871011,2.3355272,391.98,Ile-de-France
+R001,Example Bistro,Zadig & Voltaire,retail,48.8654627,2.3310648,392.16,Ile-de-France
+R001,Example Bistro,Hôtel London,tourism,48.8713271,2.3351551,392.31,Ile-de-France
+R001,Example Bistro,Billie,restaurant_food,48.867104,2.3356715,392.36,Ile-de-France
+R001,Example Bistro,Wild & The Moon,cafes_bars,48.8714879,2.3349276,392.43,Ile-de-France
+R001,Example Bistro,Monsieur Helder,tourism,48.8714827,2.3349456,392.95,Ile-de-France
+R001,Example Bistro,Paris Louvre Opéra,tourism,48.8665727,2.3350729,393.71,Ile-de-France
+R001,Example Bistro,Theory,retail,48.8654512,2.3306831,394.88,Ile-de-France
+R001,Example Bistro,Chonqing,restaurant_food,48.8685999,2.3365061,395.28,Ile-de-France
+R001,Example Bistro,Dream Café,restaurant_food,48.871149,2.3268702,395.28,Ile-de-France
+R001,Example Bistro,Messika,retail,48.8672955,2.3264078,395.57,Ile-de-France
+R001,Example Bistro,Hôtel Astra Opéra,tourism,48.8718277,2.3278857,396.19,Ile-de-France
+R001,Example Bistro,Madeleine,transport,48.8694376,2.3257833,396.83,Ile-de-France
+R001,Example Bistro,Dynamo- Spinning,leisure,48.8689539,2.3365607,396.93,Ile-de-France
+R001,Example Bistro,Aki Café,restaurant_food,48.8687275,2.3365482,397.06,Ile-de-France
+R001,Example Bistro,Matsuda,restaurant_food,48.8654876,2.3322185,397.15,Ile-de-France
+R001,Example Bistro,Pret A Manger,restaurant_food,48.8704252,2.3261909,397.29,Ile-de-France
+R001,Example Bistro,Hôtel du Lion d'Or,tourism,48.8654372,2.3317664,397.53,Ile-de-France
+R001,Example Bistro,Maison de la radiesthésie,retail,48.8714642,2.3272158,398.8,Ile-de-France
+R001,Example Bistro,Optic 2000,retail,48.8671177,2.3357939,399.19,Ile-de-France
+R001,Example Bistro,Paris Opera,offices_business,48.872446,2.3296815,399.21,Ile-de-France
+R001,Example Bistro,Moghol,restaurant_food,48.872048,2.3282979,399.34,Ile-de-France
+R001,Example Bistro,Pop Mart,retail,48.865958,2.3340754,399.56,Ile-de-France
+R001,Example Bistro,Choiseul,transport,48.8711343,2.3355308,400.22,Ile-de-France
+R001,Example Bistro,Maison Teissedre,cafes_bars,48.8653899,2.3312169,400.24,Ile-de-France
+R001,Example Bistro,Opéra - Scribe,transport,48.8725913,2.3308628,401.12,Ile-de-France
+R001,Example Bistro,Koss,restaurant_food,48.871322,2.3269758,401.32,Ile-de-France
+R001,Example Bistro,La Brigade,restaurant_food,48.8710389,2.3356546,401.43,Ile-de-France
+R001,Example Bistro,Outlet Store,retail,48.8724614,2.329649,401.51,Ile-de-France
+R001,Example Bistro,Pascale Monvoisin,retail,48.8657061,2.3288641,401.72,Ile-de-France
+R001,Example Bistro,You,restaurant_food,48.8679378,2.3363962,402.21,Ile-de-France
+R001,Example Bistro,Pho 11,restaurant_food,48.8677837,2.3363205,402.28,Ile-de-France
+R001,Example Bistro,Stand Tora,cafes_bars,48.8654052,2.3319024,402.31,Ile-de-France
+R001,Example Bistro,Michi,restaurant_food,48.8681903,2.3364995,402.35,Ile-de-France
+R001,Example Bistro,Fuji Sushi,restaurant_food,48.8682398,2.3365168,402.41,Ile-de-France
+R001,Example Bistro,Noodle,restaurant_food,48.8678945,2.3363793,402.45,Ile-de-France
+R001,Example Bistro,Ace Boucherie & Traiteur,restaurant_food,48.8680701,2.3364648,403.04,Ile-de-France
+R001,Example Bistro,Alfred,restaurant_food,48.8656431,2.3290367,403.06,Ile-de-France
+R001,Example Bistro,Dior,retail,48.8673352,2.3262608,403.06,Ile-de-France
+R001,Example Bistro,Hana,tourism,48.8694234,2.3366051,403.07,Ile-de-France
+R001,Example Bistro,Pieds Nus,retail,48.867739,2.3363081,403.11,Ile-de-France
+R001,Example Bistro,Balagan,restaurant_food,48.8654743,2.3297867,403.41,Ile-de-France
+R001,Example Bistro,Pharmacie LeClerc,healthcare,48.8706039,2.3262245,403.47,Ile-de-France
+R001,Example Bistro,Bistrot Pyramide,restaurant_food,48.8658228,2.3338395,403.58,Ile-de-France
+R001,Example Bistro,Miliboo,retail,48.8697959,2.3257857,403.6,Ile-de-France
+R001,Example Bistro,Chanel,retail,48.8675712,2.3260827,403.77,Ile-de-France
+R001,Example Bistro,E B Meyrowitz,retail,48.8661121,2.3277883,403.92,Ile-de-France
+R001,Example Bistro,The Chess Hotel,tourism,48.8715807,2.3350107,404.05,Ile-de-France
+R001,Example Bistro,UGC Opéra,leisure,48.8713746,2.3353089,404.28,Ile-de-France
+R001,Example Bistro,Le Y,restaurant_food,48.8715853,2.3272917,404.29,Ile-de-France
+R001,Example Bistro,Voyageurs du monde,retail,48.8676013,2.3362456,404.4,Ile-de-France
+R001,Example Bistro,Bowly Wood,restaurant_food,48.8700411,2.3258592,405.36,Ile-de-France
+R001,Example Bistro,Renaissance Paris Vendôme Hotel,tourism,48.8654715,2.3296865,405.6,Ile-de-France
+R001,Example Bistro,Juji Ya,restaurant_food,48.8675148,2.3362104,405.8,Ile-de-France
+R001,Example Bistro,Restaurant de la Cordonnerie,restaurant_food,48.8654287,2.3323794,406.03,Ile-de-France
+R001,Example Bistro,Tenten Udon,restaurant_food,48.8674519,2.3361712,406.07,Ile-de-France
+R001,Example Bistro,Saint Laurent,retail,48.86534,2.3308795,406.24,Ile-de-France
+R001,Example Bistro,Ebis,restaurant_food,48.8653963,2.3321572,406.27,Ile-de-France
+R001,Example Bistro,La légende du canard artisan,restaurant_food,48.8701023,2.3258724,406.45,Ile-de-France
+R001,Example Bistro,Burgundy Paris,tourism,48.8679659,2.3258303,406.48,Ile-de-France
+R001,Example Bistro,V12,retail,48.8658907,2.3340959,406.69,Ile-de-France
+R001,Example Bistro,gift_shop,retail,48.8724104,2.32919,406.71,Ile-de-France
+R001,Example Bistro,Hanabi,restaurant_food,48.8694388,2.3366573,407.08,Ile-de-France
+R001,Example Bistro,On the Bab,restaurant_food,48.8664135,2.3350978,407.29,Ile-de-France
+R001,Example Bistro,Caepus,restaurant_food,48.8683026,2.3256832,408.23,Ile-de-France
+R001,Example Bistro,Happa Teï,restaurant_food,48.8685831,2.3366834,408.41,Ile-de-France
+R001,Example Bistro,Pyramides,transport,48.8660284,2.3344541,408.81,Ile-de-France
+R001,Example Bistro,Jin,restaurant_food,48.8653406,2.3318567,408.99,Ile-de-France
+R001,Example Bistro,Tunisian Foreign Bank,offices_business,48.8655865,2.3332706,409.08,Ile-de-France
+R001,Example Bistro,Panzanella,restaurant_food,48.8725146,2.3295568,409.08,Ile-de-France
+R001,Example Bistro,Alfred de Musset,tourism,48.8655114,2.3293278,409.15,Ile-de-France
+R001,Example Bistro,Manoukian,retail,48.8724307,2.3331289,409.31,Ile-de-France
+R001,Example Bistro,Opéra,transport,48.8725893,2.3323122,409.32,Ile-de-France
+R001,Example Bistro,Le Vénitien,cafes_bars,48.8710586,2.3357647,409.33,Ile-de-France
+R001,Example Bistro,Mom Poke,restaurant_food,48.8707496,2.3262494,409.34,Ile-de-France
+R001,Example Bistro,Maison Albar - Le Vendome,tourism,48.8717636,2.3348191,409.42,Ile-de-France
+R001,Example Bistro,Golden Goose,retail,48.8653236,2.330608,409.51,Ile-de-France
+R001,Example Bistro,Nam Nam,restaurant_food,48.8686478,2.3367089,409.54,Ile-de-France
+R001,Example Bistro,Hôtel London,tourism,48.8714509,2.3353028,409.56,Ile-de-France
+R001,Example Bistro,Blend,restaurant_food,48.8685373,2.3256073,409.68,Ile-de-France
+R001,Example Bistro,Hôtel Lulli,tourism,48.866956,2.3358091,409.78,Ile-de-France
+R001,Example Bistro,Guibine,restaurant_food,48.8672836,2.3361054,410.01,Ile-de-France
+R001,Example Bistro,Bistrot Vignon,restaurant_food,48.870225,2.3258823,410.13,Ile-de-France
+R001,Example Bistro,Auber,transport,48.8724801,2.3293409,410.25,Ile-de-France
+R001,Example Bistro,Oliver Peoples,retail,48.8653001,2.3313859,410.56,Ile-de-France
+R001,Example Bistro,Le 37m²,restaurant_food,48.8686913,2.3367287,410.57,Ile-de-France
+R001,Example Bistro,Sainte-Anne - Petits Champs,transport,48.8671308,2.3359975,411.27,Ile-de-France
+R001,Example Bistro,Thessalia,restaurant_food,48.868672,2.3255625,411.39,Ile-de-France
+R001,Example Bistro,Les Petits Choux,retail,48.8680361,2.336577,411.97,Ile-de-France
+R001,Example Bistro,Les Nouilles Dansantes,restaurant_food,48.8708233,2.3262672,412.18,Ile-de-France
+R001,Example Bistro,Hôtel de Noailles,tourism,48.8652823,2.33108,412.2,Ile-de-France
+R001,Example Bistro,Home,retail,48.8657077,2.3337737,412.52,Ile-de-France
+R001,Example Bistro,Meilleur Moment,retail,48.8652799,2.331004,412.58,Ile-de-France
+R001,Example Bistro,Koetsu,restaurant_food,48.8671652,2.3360497,412.7,Ile-de-France
+R001,Example Bistro,Jōyō,cafes_bars,48.87138,2.3354623,413.22,Ile-de-France
+R001,Example Bistro,Apriati,retail,48.865286,2.3316755,413.56,Ile-de-France
+R001,Example Bistro,Mama Curry,restaurant_food,48.8679164,2.3365493,413.64,Ile-de-France
+R001,Example Bistro,Paris Auber,restaurant_food,48.8722134,2.3283316,413.88,Ile-de-France
+R001,Example Bistro,Noodle inn,restaurant_food,48.8710696,2.33583,413.98,Ile-de-France
+R001,Example Bistro,Camille,retail,48.8670965,2.3360111,414.06,Ile-de-France
+R001,Example Bistro,Mar'co,cafes_bars,48.8652903,2.3318155,414.17,Ile-de-France
+R001,Example Bistro,Kibo no Ki,restaurant_food,48.8709175,2.3263077,414.92,Ile-de-France
+R001,Example Bistro,Mister Garden,restaurant_food,48.8688367,2.3368051,415.18,Ile-de-France
+R001,Example Bistro,Dosanko Larmen,restaurant_food,48.867052,2.3359949,415.58,Ile-de-France
+R001,Example Bistro,Saint-Pétersbourg,tourism,48.8721186,2.3280405,416.09,Ile-de-France
+R001,Example Bistro,Hangari,restaurant_food,48.8683105,2.3367286,416.12,Ile-de-France
+R001,Example Bistro,Église Saint-Roch,tourism,48.865378,2.3326508,416.35,Ile-de-France
+R001,Example Bistro,Le Basile,tourism,48.8715859,2.327053,416.78,Ile-de-France
+R001,Example Bistro,Lyric Opéra,tourism,48.8689684,2.3368356,417.08,Ile-de-France
+R001,Example Bistro,newsagent,retail,48.8696279,2.3255453,417.23,Ile-de-France
+R001,Example Bistro,Jean-Philippe Fourrures,retail,48.870958,2.326307,417.31,Ile-de-France
+R001,Example Bistro,Kinugawa Vendôme,restaurant_food,48.8655217,2.3289587,417.72,Ile-de-France
+R001,Example Bistro,Tonton Ramen,restaurant_food,48.8678446,2.3365826,418.34,Ile-de-France
+R001,Example Bistro,L'Ingénieur Chevallier,retail,48.8654748,2.333186,418.34,Ile-de-France
+R001,Example Bistro,memorial,tourism,48.8652321,2.3314684,418.4,Ile-de-France
+R001,Example Bistro,Keyaki,restaurant_food,48.8666523,2.335622,418.49,Ile-de-France
+R001,Example Bistro,Les cafés San José,cafes_bars,48.86701,2.3360061,418.72,Ile-de-France
+R001,Example Bistro,S·Deer,retail,48.8657783,2.3341612,419.83,Ile-de-France
+R001,Example Bistro,Hôtel Square Louvois,tourism,48.8684376,2.3368167,420.19,Ile-de-France
+R001,Example Bistro,Le Cosy,restaurant_food,48.8662729,2.3271672,420.21,Ile-de-France
+R001,Example Bistro,Les Petites Pépites,restaurant_food,48.8718081,2.3273342,420.25,Ile-de-France
+R001,Example Bistro,Optique de la Madeleine,retail,48.8697526,2.3255383,420.32,Ile-de-France
+R001,Example Bistro,Kimchi,restaurant_food,48.8682975,2.3367866,420.57,Ile-de-France
+R001,Example Bistro,Oysho,retail,48.8704866,2.3258813,420.84,Ile-de-France
+R001,Example Bistro,Hôtel Duminy-Vendome,tourism,48.865381,2.3294084,421.05,Ile-de-France
+R001,Example Bistro,Iovine's,restaurant_food,48.8723367,2.3284606,421.3,Ile-de-France
+R001,Example Bistro,Au Petit Bar,restaurant_food,48.8654471,2.3290996,421.59,Ile-de-France
+R001,Example Bistro,Uniqlo Parduotuve,retail,48.8727804,2.3308851,422.04,Ile-de-France
+R001,Example Bistro,Le Paradis Du Fruit,restaurant_food,48.8714095,2.3355863,422.31,Ile-de-France
+R001,Example Bistro,Caepus,restaurant_food,48.8684095,2.325457,422.56,Ile-de-France
+R001,Example Bistro,Gourmand Duphot,restaurant_food,48.8683489,2.3254707,422.65,Ile-de-France
+R001,Example Bistro,Le Relais Saint-Honoré,tourism,48.8651985,2.3316002,422.78,Ile-de-France
+R001,Example Bistro,Cuizines,restaurant_food,48.8684636,2.3254367,423.16,Ile-de-France
+R001,Example Bistro,Poke Bento,restaurant_food,48.8711103,2.3263509,423.76,Ile-de-France
+R001,Example Bistro,Zapi,restaurant_food,48.8651991,2.3305308,423.86,Ile-de-France
+R001,Example Bistro,Nelly,restaurant_food,48.8685365,2.3254094,424.11,Ile-de-France
+R001,Example Bistro,Exki,restaurant_food,48.87243,2.3336488,424.27,Ile-de-France
+R001,Example Bistro,Go-Oun,restaurant_food,48.8663515,2.3353302,424.32,Ile-de-France
+R001,Example Bistro,L'Ardoise,restaurant_food,48.8663174,2.327018,424.42,Ile-de-France
+R001,Example Bistro,Saint Laurent Café,cafes_bars,48.8651792,2.3307572,424.61,Ile-de-France
+R001,Example Bistro,Majestic Filatures,retail,48.8651703,2.331234,424.67,Ile-de-France
+R001,Example Bistro,Fuwa Fuwa,restaurant_food,48.8656074,2.3338407,424.68,Ile-de-France
+R001,Example Bistro,Nouille 2,restaurant_food,48.8718738,2.3273548,424.74,Ile-de-France
+R001,Example Bistro,Menkicchi,restaurant_food,48.8664953,2.335544,425.19,Ile-de-France
+R001,Example Bistro,Carr's Irish Pub,cafes_bars,48.8653117,2.3295596,425.22,Ile-de-France
+R001,Example Bistro,Chez Miki,restaurant_food,48.8682861,2.3368525,425.56,Ile-de-France
+R001,Example Bistro,Goumard,restaurant_food,48.8679841,2.3255481,425.86,Ile-de-France
+R001,Example Bistro,Celine,retail,48.8676799,2.325693,425.96,Ile-de-France
+R001,Example Bistro,Librairie Japonaise Junku,retail,48.8655159,2.3336054,426.14,Ile-de-France
+R001,Example Bistro,Tom Ford,retail,48.8671223,2.3260714,426.48,Ile-de-France
+R001,Example Bistro,Off-white,retail,48.8657712,2.3279853,426.52,Ile-de-France
+R001,Example Bistro,Opéra Maintenon,tourism,48.8667958,2.3359208,426.57,Ile-de-France
+R001,Example Bistro,Relais Poste,offices_business,48.8668589,2.3359933,427.01,Ile-de-France
+R001,Example Bistro,LCL,offices_business,48.870289,2.3256694,427.23,Ile-de-France
+R001,Example Bistro,Udon Jubey,restaurant_food,48.8664432,2.3355148,427.39,Ile-de-France
+R001,Example Bistro,Atelier Poké - Hawaï Paris,restaurant_food,48.8711906,2.3263695,427.67,Ile-de-France
+R001,Example Bistro,Carrefour City,retail,48.8693514,2.3369547,427.71,Ile-de-France
+R001,Example Bistro,Mongoo,restaurant_food,48.871927,2.3273858,427.75,Ile-de-France
+R001,Example Bistro,Hôtel Moreau,tourism,48.8724758,2.3336134,427.76,Ile-de-France
+R001,Example Bistro,Haussmann - Opéra - Visitor Centre,transport,48.8725748,2.3290345,427.86,Ile-de-France
+R001,Example Bistro,Chouchou Bar Guinguette,restaurant_food,48.8720647,2.3346707,428.56,Ile-de-France
+R001,Example Bistro,Figaret,retail,48.8701382,2.3255675,428.98,Ile-de-France
+R001,Example Bistro,Biu Biu,restaurant_food,48.8666572,2.3358118,429.16,Ile-de-France
+R001,Example Bistro,CCF,offices_business,48.872665,2.3293531,429.48,Ile-de-France
+R001,Example Bistro,Café Mademoiselle,cafes_bars,48.8687717,2.3252969,430.04,Ile-de-France
+R001,Example Bistro,Hôtel du Continent,tourism,48.8663343,2.3268847,430.16,Ile-de-France
+R001,Example Bistro,Madeleine - Vignon,transport,48.8706707,2.3258669,430.3,Ile-de-France
+R001,Example Bistro,Marella,retail,48.8700407,2.3255038,430.37,Ile-de-France
+R001,Example Bistro,Caixa Geral de Depósitos,offices_business,48.8722908,2.3280789,430.75,Ile-de-France
+R001,Example Bistro,kiosk,retail,48.8713538,2.3358039,430.92,Ile-de-France
+R001,Example Bistro,Lafont,retail,48.8709469,2.3260803,430.93,Ile-de-France
+R001,Example Bistro,Label Ferme,restaurant_food,48.8718295,2.3271472,431.25,Ile-de-France
+R001,Example Bistro,Higuma,restaurant_food,48.866598,2.3357796,431.31,Ile-de-France
+R001,Example Bistro,Sapporo,restaurant_food,48.8663406,2.3354494,431.51,Ile-de-France
+R001,Example Bistro,Bibim House,restaurant_food,48.8676983,2.3366997,431.67,Ile-de-France
+R001,Example Bistro,Minato,cafes_bars,48.8682675,2.3369338,431.8,Ile-de-France
+R001,Example Bistro,Hôtel 10 Opéra,tourism,48.8718954,2.3350541,431.81,Ile-de-France
+R001,Example Bistro,Agent Provocateur,retail,48.8670665,2.326034,431.91,Ile-de-France
+R001,Example Bistro,Maisie café,cafes_bars,48.8663787,2.326789,431.96,Ile-de-France
+R001,Example Bistro,Paris London,restaurant_food,48.8699565,2.3254453,432.08,Ile-de-France
+R001,Example Bistro,Lumen,restaurant_food,48.8653109,2.333051,432.11,Ile-de-France
+R001,Example Bistro,Sushi Gan,restaurant_food,48.8668671,2.3360852,432.13,Ile-de-France
+R001,Example Bistro,Stam,restaurant_food,48.8719863,2.3273997,432.16,Ile-de-France
+R001,Example Bistro,La maison du Limousin,tourism,48.8724053,2.3283402,432.19,Ile-de-France
+R001,Example Bistro,Gluck - Haussmann,transport,48.8728489,2.3318466,432.24,Ile-de-France
+R001,Example Bistro,Ferdi,restaurant_food,48.86638,2.3267812,432.29,Ile-de-France
+R001,Example Bistro,Chris Von Martial,retail,48.8651258,2.3304839,432.34,Ile-de-France
+R001,Example Bistro,L'hôtel du Crédit Lyonnais,tourism,48.8711377,2.3360635,432.43,Ile-de-France
+R001,Example Bistro,Touch'in Paris,restaurant_food,48.8712816,2.3263808,432.87,Ile-de-France
+R001,Example Bistro,Moshi Moshi,retail,48.86554,2.333888,432.93,Ile-de-France
+R001,Example Bistro,Hanoi Cà Phê Opéra,cafes_bars,48.8714582,2.3357136,432.96,Ile-de-France
+R001,Example Bistro,Isse,retail,48.8688164,2.3370502,433.24,Ile-de-France
+R001,Example Bistro,Le Select Vignon,cafes_bars,48.8709989,2.3260878,433.41,Ile-de-France
+R001,Example Bistro,Etam,retail,48.872638,2.3332492,433.99,Ile-de-France
+R001,Example Bistro,Paraboot,retail,48.8710368,2.326108,434.33,Ile-de-France
+R001,Example Bistro,"Issé ""Bis""",restaurant_food,48.8689434,2.3370747,434.64,Ile-de-France
+R001,Example Bistro,Paraboot,retail,48.865099,2.3317909,435.1,Ile-de-France
+R001,Example Bistro,Magdalena,restaurant_food,48.8698046,2.3253485,435.13,Ile-de-France
+R001,Example Bistro,Pyramides,transport,48.8657452,2.3344687,435.17,Ile-de-France
+R001,Example Bistro,BIM'S,restaurant_food,48.8720361,2.3274213,435.45,Ile-de-France
+R001,Example Bistro,Victoire Opéra,healthcare,48.8669671,2.3362355,435.57,Ile-de-France
+R001,Example Bistro,Lumen,tourism,48.8652647,2.3329955,435.7,Ile-de-France
+R001,Example Bistro,Hôtel Opera Richepanse,tourism,48.8686996,2.3252245,435.86,Ile-de-France
+R001,Example Bistro,Europa Expérience,tourism,48.8707339,2.3258194,436.52,Ile-de-France
+R001,Example Bistro,Gyoza Hohei,restaurant_food,48.8662137,2.3353607,436.63,Ile-de-France
+R001,Example Bistro,Londres Saint-Honoré,tourism,48.865096,2.3319535,436.88,Ile-de-France
+R001,Example Bistro,Tasty Burger,restaurant_food,48.871357,2.3263935,437.12,Ile-de-France
+R001,Example Bistro,GuLi,restaurant_food,48.8664308,2.3266224,437.3,Ile-de-France
+R001,Example Bistro,Acaba,retail,48.8668505,2.3361537,437.35,Ile-de-France
+R001,Example Bistro,Louvre Saint-Anne,tourism,48.8664704,2.3357313,437.47,Ile-de-France
+R001,Example Bistro,Ecco,retail,48.8656177,2.3342247,437.5,Ile-de-France
+R001,Example Bistro,Dominique Denaive,retail,48.8650774,2.3304547,437.94,Ile-de-France
+R001,Example Bistro,Carrefour Express,retail,48.865056,2.331471,437.97,Ile-de-France
+R001,Example Bistro,Église Notre-Dame de l'Assomption,tourism,48.8675609,2.3255816,438.26,Ile-de-France
+R001,Example Bistro,Art & Fashion,retail,48.8720798,2.3274346,438.63,Ile-de-France
+R001,Example Bistro,Yannick Martin,retail,48.865069,2.3318365,438.79,Ile-de-France
+R001,Example Bistro,Optic'Avenue,retail,48.8726205,2.3288076,438.85,Ile-de-France
+R001,Example Bistro,NÜTI,restaurant_food,48.8719534,2.3271992,438.91,Ile-de-France
+R001,Example Bistro,Léopol,retail,48.8714067,2.3264157,439.18,Ile-de-France
+R001,Example Bistro,Madeleine,transport,48.8700872,2.3253991,439.18,Ile-de-France
+R001,Example Bistro,Le Soufflé,restaurant_food,48.8664813,2.3265209,439.4,Ile-de-France
+R001,Example Bistro,memorial,tourism,48.8650457,2.331537,439.4,Ile-de-France
+R001,Example Bistro,Pret A Manger,restaurant_food,48.8690272,2.3251599,439.43,Ile-de-France
+R001,Example Bistro,Société Générale,offices_business,48.8727906,2.332795,439.61,Ile-de-France
+R001,Example Bistro,Aki,restaurant_food,48.8661465,2.3353287,440.31,Ile-de-France
+R001,Example Bistro,Hervé Chapelier,retail,48.8677512,2.3254443,440.6,Ile-de-France
+R001,Example Bistro,Chez Papy,restaurant_food,48.8724179,2.3281232,441.22,Ile-de-France
+R001,Example Bistro,Gaidoz Sylvie,healthcare,48.8686079,2.3251595,441.48,Ile-de-France
+R001,Example Bistro,Midi Bowl,restaurant_food,48.8711724,2.3261203,441.67,Ile-de-France
+R001,Example Bistro,San Giorgio,restaurant_food,48.8725187,2.3283618,442.58,Ile-de-France
+R001,Example Bistro,Centre Dentaire Opéra Pyramides,healthcare,48.8654558,2.3339329,442.75,Ile-de-France
+R001,Example Bistro,Salia gold gallery,retail,48.8714772,2.3264337,442.99,Ile-de-France
+R001,Example Bistro,Degrif des Stocks,retail,48.8668328,2.3362299,443.12,Ile-de-France
+R001,Example Bistro,Espace et Mobilier,retail,48.8721506,2.3274689,443.29,Ile-de-France
+R001,Example Bistro,LCL,offices_business,48.8709866,2.336395,444.26,Ile-de-France
+R001,Example Bistro,CIC,offices_business,48.8650255,2.3319235,444.36,Ile-de-France
+R001,Example Bistro,Madeleine,transport,48.8698616,2.3252371,444.47,Ile-de-France
+R001,Example Bistro,Bolo Bolo,restaurant_food,48.868944,2.3372101,444.57,Ile-de-France
+R001,Example Bistro,La Petite Bleue,restaurant_food,48.8726586,2.3287423,444.63,Ile-de-France
+R001,Example Bistro,Pierre Sang Express,restaurant_food,48.8729741,2.3306521,444.63,Ile-de-France
+R001,Example Bistro,58 Facettes,retail,48.8712477,2.3261474,444.68,Ile-de-France
+R001,Example Bistro,Naniwa-ya,restaurant_food,48.8660452,2.3352669,445.38,Ile-de-France
+R001,Example Bistro,Kadoya,restaurant_food,48.866262,2.3356061,445.88,Ile-de-France
+R001,Example Bistro,Joe & The Juice,cafes_bars,48.8688448,2.3250747,445.95,Ile-de-France
+R001,Example Bistro,Au Coin des Gourmets Indochine,restaurant_food,48.8665279,2.3263451,446.24,Ile-de-France
+R001,Example Bistro,Orion Paris Haussmann,tourism,48.872989,2.3306457,446.32,Ile-de-France
+R001,Example Bistro,Toritori Ramen,restaurant_food,48.8677625,2.3369474,446.61,Ile-de-France
+R001,Example Bistro,Autour du Yangtse (食尚煮意),restaurant_food,48.8720517,2.3351032,447.29,Ile-de-France
+R001,Example Bistro,Pâtisserie Tomo,retail,48.8676406,2.336896,447.38,Ile-de-France
+R001,Example Bistro,Sam Chic,restaurant_food,48.8678067,2.336986,447.84,Ile-de-France
+R001,Example Bistro,Degrif des Stocks,retail,48.8669264,2.3364083,448.77,Ile-de-France
+R001,Example Bistro,atm,offices_business,48.8729858,2.3320073,448.86,Ile-de-France
+R001,Example Bistro,Mak Thaï,restaurant_food,48.8713581,2.3261876,449.34,Ile-de-France
+R001,Example Bistro,Machi machi,cafes_bars,48.8672433,2.3366866,450.16,Ile-de-France
+R001,Example Bistro,Matcha Social Club,cafes_bars,48.86681,2.3363239,450.29,Ile-de-France
+R001,Example Bistro,Le Clos Bourguignon,restaurant_food,48.8725161,2.3281305,450.42,Ile-de-France
+R001,Example Bistro,The Westin Paris,tourism,48.8657785,2.3274056,450.44,Ile-de-France
+R001,Example Bistro,Wolbe,retail,48.8671797,2.3366545,451.14,Ile-de-France
+R001,Example Bistro,Chez Monsieur,restaurant_food,48.8687535,2.325009,451.24,Ile-de-France
+R001,Example Bistro,Come Prima,restaurant_food,48.8721377,2.3272664,451.38,Ile-de-France
+R001,Example Bistro,やすべえ,restaurant_food,48.8659274,2.3351935,451.54,Ile-de-France
+R001,Example Bistro,SEB café,restaurant_food,48.8728111,2.3290684,451.6,Ile-de-France
+R001,Example Bistro,La Crypte Polska,restaurant_food,48.8672925,2.3255509,451.99,Ile-de-France
+R001,Example Bistro,Kenzo,retail,48.8692013,2.3249862,452.77,Ile-de-France
+R001,Example Bistro,Bagelstein,restaurant_food,48.8650826,2.3328934,452.81,Ile-de-France
+R001,Example Bistro,Oggi,retail,48.8684242,2.3250361,452.87,Ile-de-France
+R001,Example Bistro,Yora,restaurant_food,48.8730091,2.3301472,453.03,Ile-de-France
+R001,Example Bistro,Opéra Café,cafes_bars,48.872721,2.328658,453.46,Ile-de-France
+R001,Example Bistro,Rani Mahal,restaurant_food,48.8687993,2.3373273,453.64,Ile-de-France
+R001,Example Bistro,Aki Boulangerie,retail,48.8661247,2.3355594,453.95,Ile-de-France
+R001,Example Bistro,Jonathan,retail,48.871429,2.3261857,454.12,Ile-de-France
+R001,Example Bistro,Madeleine,transport,48.8702348,2.3252544,454.12,Ile-de-France
+R001,Example Bistro,Novettino,restaurant_food,48.8722926,2.3275063,454.29,Ile-de-France
+R001,Example Bistro,Imuka Timukat,retail,48.8683934,2.3250213,454.43,Ile-de-France
+R001,Example Bistro,Bar Le Vendôme,cafes_bars,48.8668365,2.3258739,455.07,Ile-de-France
+R001,Example Bistro,Choiseul,transport,48.8714182,2.3361457,455.25,Ile-de-France
+R001,Example Bistro,Don't Yell at Me,cafes_bars,48.8667953,2.3363902,455.27,Ile-de-France
+R001,Example Bistro,Belle Fleur,retail,48.8716848,2.3264732,455.58,Ile-de-France
+R001,Example Bistro,Rose Cottage,retail,48.870252,2.3252416,455.6,Ile-de-France
+R001,Example Bistro,Toyotomi,restaurant_food,48.8669021,2.3365053,456.27,Ile-de-France
+R001,Example Bistro,E.J. Delécluze et E.N. Viollet le duc,tourism,48.8670031,2.3365949,456.4,Ile-de-France
+R001,Example Bistro,Edith Daras,retail,48.871482,2.3262047,456.55,Ile-de-France
+R001,Example Bistro,Jourdan,retail,48.8686386,2.3249435,456.95,Ile-de-France
+R001,Example Bistro,Eugène Viollet Le Duc,tourism,48.8669744,2.3365797,456.98,Ile-de-France
+R001,Example Bistro,Le Kiosque de Paris,retail,48.8692925,2.3249332,457.29,Ile-de-France
+R001,Example Bistro,Anne Fontaine,retail,48.8678497,2.3251578,457.46,Ile-de-France
+R001,Example Bistro,Atelier de Luca,retail,48.8650317,2.3328566,457.5,Ile-de-France
+R001,Example Bistro,Les Jardins de la Madeleine,retail,48.8701094,2.3251379,458.28,Ile-de-France
+R001,Example Bistro,Hector Fabre,tourism,48.8673428,2.3368898,459.13,Ile-de-France
+R001,Example Bistro,Casablanca,restaurant_food,48.8723637,2.3275412,459.23,Ile-de-France
+R001,Example Bistro,Chikoja,restaurant_food,48.8660147,2.3354946,459.3,Ile-de-France
+R001,Example Bistro,Meliã Vendôme,tourism,48.8667891,2.3258372,460.14,Ile-de-France
+R001,Example Bistro,Hokkaido,restaurant_food,48.8676561,2.3370904,460.29,Ile-de-France
+R001,Example Bistro,Nouille Vivante,restaurant_food,48.8675328,2.3370273,460.55,Ile-de-France
+R001,Example Bistro,Girls & Roses,retail,48.8700021,2.3250585,460.82,Ile-de-France
+R001,Example Bistro,Le Mondial,restaurant_food,48.8728746,2.3289534,461.13,Ile-de-France
+R001,Example Bistro,Laï-laï Ken,restaurant_food,48.8657884,2.3351488,461.21,Ile-de-France
+R001,Example Bistro,Relais Madeleine,cafes_bars,48.8685557,2.3248899,461.74,Ile-de-France
+R001,Example Bistro,Mavrommatis,restaurant_food,48.8731149,2.3303725,462.32,Ile-de-France
+R001,Example Bistro,Toto’,restaurant_food,48.8722987,2.3273326,462.45,Ile-de-France
+R001,Example Bistro,Yamamoto,restaurant_food,48.8672772,2.3368959,462.49,Ile-de-France
+R001,Example Bistro,The Crossing,restaurant_food,48.8730792,2.330001,462.56,Ile-de-France
+R001,Example Bistro,Edenly,retail,48.8650679,2.3332582,462.63,Ile-de-France
+R001,Example Bistro,Tityaravy,retail,48.8672215,2.3368594,462.65,Ile-de-France
+R001,Example Bistro,Noodle Thérapie,restaurant_food,48.8688392,2.3374541,462.75,Ile-de-France
+R001,Example Bistro,Pharmacie Haussmann-Opéra,healthcare,48.8726025,2.334294,463.29,Ile-de-France
+R001,Example Bistro,Quartier Français,restaurant_food,48.869286,2.3374518,463.45,Ile-de-France
+R001,Example Bistro,Les Fleurs de Marie-Antoinette,retail,48.8698919,2.3249789,463.69,Ile-de-France
+R001,Example Bistro,Mosugo,restaurant_food,48.8731251,2.3303363,463.78,Ile-de-France
+R001,Example Bistro,Starving Club Galeries Lafayette Gourmet,cafes_bars,48.8731154,2.3302054,464.04,Ile-de-France
+R001,Example Bistro,playground,leisure,48.8679384,2.3372724,464.07,Ile-de-France
+R001,Example Bistro,Gioelli,retail,48.8653694,2.3343015,464.16,Ile-de-France
+R001,Example Bistro,Shinko,restaurant_food,48.8715946,2.3262057,464.21,Ile-de-France
+R001,Example Bistro,La Champmeslé,cafes_bars,48.8671076,2.3368,464.28,Ile-de-France
+R001,Example Bistro,Gramont,tourism,48.8705631,2.3370171,464.61,Ile-de-France
+R001,Example Bistro,Nest,cafes_bars,48.8663227,2.3360282,464.72,Ile-de-France
+R001,Example Bistro,Più Più,restaurant_food,48.8724389,2.3275673,465.0,Ile-de-France
+R001,Example Bistro,Yummyso,cafes_bars,48.8670479,2.3367709,465.41,Ile-de-France
+R001,Example Bistro,Le Meurice,tourism,48.8652754,2.3282212,465.49,Ile-de-France
+R001,Example Bistro,Christian Louboutin,retail,48.8678926,2.3250227,465.72,Ile-de-France
+R001,Example Bistro,Ferona,restaurant_food,48.8684825,2.3248349,466.67,Ile-de-France
+R001,Example Bistro,Galeries Lafayette Gourmet,retail,48.8730999,2.3298644,466.74,Ile-de-France
+R001,Example Bistro,Mahatna,restaurant_food,48.8716728,2.3262544,466.93,Ile-de-France
+R001,Example Bistro,Aux délices de Manon,retail,48.8679291,2.3249888,467.08,Ile-de-France
+R001,Example Bistro,The Rice Bar,restaurant_food,48.8723584,2.3273444,467.23,Ile-de-France
+R001,Example Bistro,Sae Cham,restaurant_food,48.8727027,2.3281628,467.49,Ile-de-France
+R001,Example Bistro,Destree,retail,48.8648214,2.3302921,467.67,Ile-de-France
+R001,Example Bistro,Les Bargettes,cafes_bars,48.8692883,2.3375125,467.91,Ile-de-France
+R001,Example Bistro,Bagnard,restaurant_food,48.8688397,2.3375262,468.03,Ile-de-France
+R001,Example Bistro,Caffé Concerto,restaurant_food,48.8706604,2.3370065,468.08,Ile-de-France
+R001,Example Bistro,Mex'iik,cafes_bars,48.8704283,2.3371521,468.47,Ile-de-France
+R001,Example Bistro,Dokkebi,restaurant_food,48.8667547,2.3365642,468.48,Ile-de-France
+R001,Example Bistro,Nicolas,retail,48.8668658,2.3366693,468.69,Ile-de-France
+R001,Example Bistro,Armand Thiery,retail,48.8728014,2.3284233,468.74,Ile-de-France
+R001,Example Bistro,Pierre Sang Express,restaurant_food,48.8731655,2.330257,469.01,Ile-de-France
+R001,Example Bistro,Côme Pyramides,restaurant_food,48.8649948,2.3332053,469.03,Ile-de-France
+R001,Example Bistro,Luca Faloni,retail,48.8690434,2.3247562,469.06,Ile-de-France
+R001,Example Bistro,Izac,retail,48.8729275,2.3288365,469.68,Ile-de-France
+R001,Example Bistro,Kome Kome,restaurant_food,48.8727412,2.3282085,469.72,Ile-de-France
+R001,Example Bistro,Église Saint-Roch,tourism,48.8648351,2.3323167,469.76,Ile-de-France
+R001,Example Bistro,kiosk,retail,48.8648344,2.3323598,470.42,Ile-de-France
+R001,Example Bistro,Joaillerie Zeina,retail,48.8689337,2.3247313,470.89,Ile-de-France
+R001,Example Bistro,From Future,retail,48.8708558,2.3253869,470.97,Ile-de-France
+R001,Example Bistro,Tourisme Excursions OpenTour,tourism,48.8697183,2.3248251,471.0,Ile-de-France
+R001,Example Bistro,Hôtel Le Vignon,tourism,48.8717324,2.3262562,471.09,Ile-de-France
+R001,Example Bistro,Yi Yun,cafes_bars,48.8660378,2.3357655,471.52,Ile-de-France
+R001,Example Bistro,Brasserie Le Royal Bourse Opéra,cafes_bars,48.8692781,2.3375676,471.87,Ile-de-France
+R001,Example Bistro,Poketea,restaurant_food,48.8725364,2.3276135,472.12,Ile-de-France
+R001,Example Bistro,Elena Mirò,retail,48.86478,2.331996,472.12,Ile-de-France
+R001,Example Bistro,École primaire,education,48.8683139,2.3375123,472.72,Ile-de-France
+R001,Example Bistro,Bolo Rice Pot,restaurant_food,48.8688222,2.3375925,472.96,Ile-de-France
+R001,Example Bistro,playground,leisure,48.8681009,2.337458,473.16,Ile-de-France
+R001,Example Bistro,Le Castiglione,cafes_bars,48.868976,2.3246971,473.36,Ile-de-France
+R001,Example Bistro,Thierry Marx Boulanger,restaurant_food,48.8725746,2.3346405,473.84,Ile-de-France
+R001,Example Bistro,BRED,offices_business,48.8648502,2.3327319,474.62,Ile-de-France
+R001,Example Bistro,Pierre Cuvex,retail,48.8710282,2.3254565,475.23,Ile-de-France
+R001,Example Bistro,Eres,retail,48.8709126,2.3253602,475.53,Ile-de-France
+R001,Example Bistro,Tafa,restaurant_food,48.8668443,2.3367589,475.57,Ile-de-France
+R001,Example Bistro,grass,parks_green,48.867969,2.3374461,475.59,Ile-de-France
+R001,Example Bistro,Chaussée d'Antin - La Fayette,transport,48.8730441,2.3332127,475.62,Ile-de-France
+R001,Example Bistro,Chaussée d'Antin,transport,48.8729107,2.3337434,475.77,Ile-de-France
+R001,Example Bistro,Carel,retail,48.8711168,2.3255219,475.84,Ile-de-France
+R002,Example Brasserie,France Canapé,retail,45.7586289,4.8319535,14.8,Rhone-Alpes
+R002,Example Brasserie,Côté optique Bellecour,retail,45.7587361,4.8316143,15.04,Rhone-Alpes
+R002,Example Brasserie,Laankee,cafes_bars,45.7586125,4.8320057,19.14,Rhone-Alpes
+R002,Example Brasserie,Étoile Céleste,restaurant_food,45.7587908,4.8313368,36.75,Rhone-Alpes
+R002,Example Brasserie,Louvre Banque Privée,offices_business,45.7585038,4.8323854,50.88,Rhone-Alpes
+R002,Example Brasserie,Sessùn,retail,45.758595,4.8324521,53.71,Rhone-Alpes
+R002,Example Brasserie,Sandro,retail,45.758804,4.8325161,60.7,Rhone-Alpes
+R002,Example Brasserie,Café Terroir,restaurant_food,45.7592017,4.8317494,61.06,Rhone-Alpes
+R002,Example Brasserie,High,retail,45.758893,4.8325389,65.77,Rhone-Alpes
+R002,Example Brasserie,Kls Lunettes,retail,45.7584558,4.8325831,67.15,Rhone-Alpes
+R002,Example Brasserie,Xavanne,retail,45.7589377,4.8325616,69.51,Rhone-Alpes
+R002,Example Brasserie,PoliGone,cafes_bars,45.7592695,4.8315857,69.99,Rhone-Alpes
+R002,Example Brasserie,La Cave Café Terroir,restaurant_food,45.7592683,4.8319754,70.35,Rhone-Alpes
+R002,Example Brasserie,In cuisine,cafes_bars,45.7589064,4.830923,71.36,Rhone-Alpes
+R002,Example Brasserie,In cuisine,retail,45.7589064,4.830923,71.36,Rhone-Alpes
+R002,Example Brasserie,Zadig & Voltaire,retail,45.7589759,4.8325668,71.89,Rhone-Alpes
+R002,Example Brasserie,Feeka,retail,45.7588408,4.8326956,75.24,Rhone-Alpes
+R002,Example Brasserie,Maison Chantelot,retail,45.7584201,4.8326768,75.34,Rhone-Alpes
+R002,Example Brasserie,Loulou,retail,45.7593157,4.832,75.92,Rhone-Alpes
+R002,Example Brasserie,Coton Doux,retail,45.7590587,4.8325935,78.6,Rhone-Alpes
+R002,Example Brasserie,Nagabbo,retail,45.758911,4.8327207,79.59,Rhone-Alpes
+R002,Example Brasserie,L'atelier d'Amaya,retail,45.7590857,4.8325997,80.74,Rhone-Alpes
+R002,Example Brasserie,Artémis,retail,45.7589495,4.8327435,82.85,Rhone-Alpes
+R002,Example Brasserie,Kaolin,retail,45.7589491,4.8307744,83.84,Rhone-Alpes
+R002,Example Brasserie,Dr Ajzenberg,healthcare,45.7584906,4.8328224,84.05,Rhone-Alpes
+R002,Example Brasserie,Majestic Filatures,retail,45.7591276,4.8326089,84.16,Rhone-Alpes
+R002,Example Brasserie,doctors,healthcare,45.759413,4.8320599,87.54,Rhone-Alpes
+R002,Example Brasserie,Fabien Ajzenberg,retail,45.759038,4.8327508,87.74,Rhone-Alpes
+R002,Example Brasserie,Chambonnet,tourism,45.7588152,4.8306295,90.18,Rhone-Alpes
+R002,Example Brasserie,Zapa,retail,45.7590813,4.8327617,90.9,Rhone-Alpes
+R002,Example Brasserie,Gérard Darel,retail,45.7592112,4.8326332,91.65,Rhone-Alpes
+R002,Example Brasserie,Bellecour - Saint-Exupéry,transport,45.7582997,4.8306986,91.73,Rhone-Alpes
+R002,Example Brasserie,Pharmacie Bellecour,healthcare,45.7587868,4.8305957,92.19,Rhone-Alpes
+R002,Example Brasserie,Monsieur P,restaurant_food,45.7594957,4.831666,94.02,Rhone-Alpes
+R002,Example Brasserie,La Procure,retail,45.7583588,4.8329041,94.27,Rhone-Alpes
+R002,Example Brasserie,Statue équestre de Louis XIV,tourism,45.7578371,4.8321925,96.38,Rhone-Alpes
+R002,Example Brasserie,Cinna,retail,45.7588144,4.8305299,97.76,Rhone-Alpes
+R002,Example Brasserie,American Vintage,retail,45.7591885,4.8327897,99.41,Rhone-Alpes
+R002,Example Brasserie,Maje,retail,45.7593187,4.832669,102.02,Rhone-Alpes
+R002,Example Brasserie,Oh My Gone !,retail,45.7590142,4.8305231,104.65,Rhone-Alpes
+R002,Example Brasserie,Gerphagnon,retail,45.7585237,4.8331206,106.26,Rhone-Alpes
+R002,Example Brasserie,Tabac Les Célestins,retail,45.759549,4.8322538,106.59,Rhone-Alpes
+R002,Example Brasserie,By Johanne,retail,45.7595615,4.8322113,106.77,Rhone-Alpes
+R002,Example Brasserie,ysé,retail,45.7595364,4.8323226,107.32,Rhone-Alpes
+R002,Example Brasserie,Delubac & cie,offices_business,45.7584174,4.8331059,107.36,Rhone-Alpes
+R002,Example Brasserie,Les garçons,retail,45.7587202,4.8331494,107.8,Rhone-Alpes
+R002,Example Brasserie,Transit,retail,45.7592822,4.8328233,107.95,Rhone-Alpes
+R002,Example Brasserie,Cotélac,retail,45.7583186,4.8330815,108.75,Rhone-Alpes
+R002,Example Brasserie,Antoine et Lili,retail,45.759528,4.8323974,108.96,Rhone-Alpes
+R002,Example Brasserie,Brasserie des Célestins,restaurant_food,45.759607,4.8314182,109.45,Rhone-Alpes
+R002,Example Brasserie,Grungemama Store,retail,45.7593949,4.8326934,109.56,Rhone-Alpes
+R002,Example Brasserie,Simon Maupin,transport,45.7583956,4.8331293,109.73,Rhone-Alpes
+R002,Example Brasserie,Hôtel des Célestins,tourism,45.7595202,4.8324412,109.77,Rhone-Alpes
+R002,Example Brasserie,Momoni,retail,45.7587974,4.8331648,109.92,Rhone-Alpes
+R002,Example Brasserie,Malleval,retail,45.7593207,4.8328329,111.32,Rhone-Alpes
+R002,Example Brasserie,Repetto,retail,45.7595136,4.8324988,111.35,Rhone-Alpes
+R002,Example Brasserie,scrub,parks_green,45.7596502,4.8319971,112.3,Rhone-Alpes
+R002,Example Brasserie,Honoré,retail,45.758913,4.8331709,112.99,Rhone-Alpes
+R002,Example Brasserie,Why Not,retail,45.7596311,4.8313357,113.76,Rhone-Alpes
+R002,Example Brasserie,scrub,parks_green,45.7596938,4.8316693,115.94,Rhone-Alpes
+R002,Example Brasserie,Odaje,retail,45.7593989,4.8328585,118.71,Rhone-Alpes
+R002,Example Brasserie,Marina Rinaldi,retail,45.7590402,4.8331995,119.48,Rhone-Alpes
+R002,Example Brasserie,Hôtel des Artistes,tourism,45.759675,4.8312512,120.45,Rhone-Alpes
+R002,Example Brasserie,Upper Shoes,retail,45.7591057,4.8332048,122.67,Rhone-Alpes
+R002,Example Brasserie,Sugar,retail,45.758611,4.8333472,122.99,Rhone-Alpes
+R002,Example Brasserie,Laurence Bras,retail,45.7585663,4.8333453,123.13,Rhone-Alpes
+R002,Example Brasserie,bobbies,retail,45.759672,4.8324146,123.99,Rhone-Alpes
+R002,Example Brasserie,Vue sous-terraine du Parking des Célestins,tourism,45.7597666,4.8318664,124.02,Rhone-Alpes
+R002,Example Brasserie,Tartine et chocolat,retail,45.7597014,4.832326,124.4,Rhone-Alpes
+R002,Example Brasserie,Claudie Pierlot,retail,45.7594568,4.8328871,124.83,Rhone-Alpes
+R002,Example Brasserie,J.M. Weston,retail,45.7587475,4.8333694,125.09,Rhone-Alpes
+R002,Example Brasserie,Veilleur de pierre,tourism,45.7582517,4.8332712,125.16,Rhone-Alpes
+R002,Example Brasserie,Casalucia,retail,45.7582884,4.8332929,125.37,Rhone-Alpes
+R002,Example Brasserie,scrub,parks_green,45.7597694,4.8320902,126.62,Rhone-Alpes
+R002,Example Brasserie,Victoire,retail,45.7596438,4.8326098,128.19,Rhone-Alpes
+R002,Example Brasserie,Le comptoir Cecil,restaurant_food,45.7589158,4.8333938,129.88,Rhone-Alpes
+R002,Example Brasserie,Poliform,retail,45.7591118,4.830227,130.07,Rhone-Alpes
+R002,Example Brasserie,INDIES,retail,45.7592348,4.8332209,130.3,Rhone-Alpes
+R002,Example Brasserie,Iro,retail,45.7594475,4.8330018,130.51,Rhone-Alpes
+R002,Example Brasserie,ba&sh,retail,45.7596294,4.8327336,132.05,Rhone-Alpes
+R002,Example Brasserie,Globe et Cecil hôtel,tourism,45.7588903,4.8334514,133.66,Rhone-Alpes
+R002,Example Brasserie,Haute Lunetterie,retail,45.7592784,4.833235,133.71,Rhone-Alpes
+R002,Example Brasserie,Zaga,retail,45.7587484,4.8334953,134.85,Rhone-Alpes
+R002,Example Brasserie,Le Rectangle,tourism,45.7576176,4.8308407,135.54,Rhone-Alpes
+R002,Example Brasserie,Biocoop,retail,45.7582168,4.8334103,136.65,Rhone-Alpes
+R002,Example Brasserie,Ianji,retail,45.7594283,4.8304011,136.71,Rhone-Alpes
+R002,Example Brasserie,Le Kabuki,cafes_bars,45.7597714,4.8310044,137.69,Rhone-Alpes
+R002,Example Brasserie,Héroïnes,retail,45.7598223,4.8323816,138.49,Rhone-Alpes
+R002,Example Brasserie,Pas de printemps pour marnie,retail,45.7593537,4.8332446,138.86,Rhone-Alpes
+R002,Example Brasserie,memorial,tourism,45.7589856,4.8300425,139.0,Rhone-Alpes
+R002,Example Brasserie,Manfield,retail,45.7596092,4.8329379,139.99,Rhone-Alpes
+R002,Example Brasserie,Des Petits Hauts,retail,45.7591381,4.8334313,140.25,Rhone-Alpes
+R002,Example Brasserie,United Colors of Benetton,retail,45.7587316,4.8335757,140.95,Rhone-Alpes
+R002,Example Brasserie,scrub,parks_green,45.7599304,4.8318627,142.17,Rhone-Alpes
+R002,Example Brasserie,Lauren,retail,45.7588627,4.8299604,142.29,Rhone-Alpes
+R002,Example Brasserie,Tellor,retail,45.7588479,4.8336081,144.83,Rhone-Alpes
+R002,Example Brasserie,Bouchon Léa,restaurant_food,45.7595481,4.8303984,145.61,Rhone-Alpes
+R002,Example Brasserie,Soeur,retail,45.7592258,4.8334506,145.63,Rhone-Alpes
+R002,Example Brasserie,Bonpoint,retail,45.7596908,4.8329552,147.83,Rhone-Alpes
+R002,Example Brasserie,Gas Bijoux,retail,45.7595688,4.8331472,147.96,Rhone-Alpes
+R002,Example Brasserie,La petite étoile,retail,45.7597741,4.8328021,148.37,Rhone-Alpes
+R002,Example Brasserie,sacrécoeur,retail,45.7599022,4.8324407,148.41,Rhone-Alpes
+R002,Example Brasserie,Théâtre des Célestins,leisure,45.759954,4.8313037,148.99,Rhone-Alpes
+R002,Example Brasserie,Perceval,retail,45.7599653,4.8322605,150.82,Rhone-Alpes
+R002,Example Brasserie,Garbis Devar,retail,45.7598434,4.8308153,151.55,Rhone-Alpes
+R002,Example Brasserie,Tikka,restaurant_food,45.7586545,4.8298149,151.66,Rhone-Alpes
+R002,Example Brasserie,Place Antonin Gourju,parks_green,45.7593717,4.8300862,153.1,Rhone-Alpes
+R002,Example Brasserie,Le Petit Casino,retail,45.7589866,4.8298542,153.18,Rhone-Alpes
+R002,Example Brasserie,Café Bellecour,cafes_bars,45.7579165,4.8300858,154.04,Rhone-Alpes
+R002,Example Brasserie,Gemmyo,retail,45.760024,4.8320777,154.28,Rhone-Alpes
+R002,Example Brasserie,Aux Grimoires Romantiques,retail,45.7585946,4.82978,154.51,Rhone-Alpes
+R002,Example Brasserie,Lyon Presqu'île Pharmacie,healthcare,45.759565,4.8332721,154.87,Rhone-Alpes
+R002,Example Brasserie,bus_stop,transport,45.7577057,4.8303007,154.97,Rhone-Alpes
+R002,Example Brasserie,grass,parks_green,45.7593687,4.8300548,155.0,Rhone-Alpes
+R002,Example Brasserie,Maison Stella & Suzie,retail,45.7597713,4.8329794,156.03,Rhone-Alpes
+R002,Example Brasserie,Jonak,retail,45.75985,4.8328215,156.3,Rhone-Alpes
+R002,Example Brasserie,Tara Jarmon,retail,45.7593543,4.8335116,156.51,Rhone-Alpes
+R002,Example Brasserie,Acanthe,retail,45.7585581,4.8297492,157.12,Rhone-Alpes
+R002,Example Brasserie,La Scène,restaurant_food,45.7600698,4.8319546,158.13,Rhone-Alpes
+R002,Example Brasserie,Beaumont & Finet,retail,45.7588319,4.8337843,158.15,Rhone-Alpes
+R002,Example Brasserie,Messika,retail,45.7584556,4.8337891,158.77,Rhone-Alpes
+R002,Example Brasserie,Maison Léa,restaurant_food,45.7596344,4.8302762,159.1,Rhone-Alpes
+R002,Example Brasserie,grass,parks_green,45.7572208,4.8315808,159.58,Rhone-Alpes
+R002,Example Brasserie,JB Roddle,retail,45.7587733,4.8297156,159.95,Rhone-Alpes
+R002,Example Brasserie,Agatha,retail,45.7589203,4.8337882,159.99,Rhone-Alpes
+R002,Example Brasserie,Volfoni,restaurant_food,45.7581665,4.833707,160.22,Rhone-Alpes
+R002,Example Brasserie,Max et Moi,retail,45.7589679,4.8337882,161.06,Rhone-Alpes
+R002,Example Brasserie,Les Perles de Jouvence,retail,45.7587434,4.8296969,161.16,Rhone-Alpes
+R002,Example Brasserie,Oska,retail,45.7599026,4.8328249,161.44,Rhone-Alpes
+R002,Example Brasserie,Officiel Boutique Bellecour,retail,45.7584767,4.8296955,162.12,Rhone-Alpes
+R002,Example Brasserie,Petit Bateau,retail,45.7590345,4.8337958,163.4,Rhone-Alpes
+R002,Example Brasserie,Philippe Model Paris,retail,45.7598457,4.8330009,163.67,Rhone-Alpes
+R002,Example Brasserie,Célestine,education,45.7601271,4.8318203,163.87,Rhone-Alpes
+R002,Example Brasserie,Barbour,retail,45.7579225,4.8299229,164.59,Rhone-Alpes
+R002,Example Brasserie,Mellow Yellow,retail,45.7599348,4.8328392,165.08,Rhone-Alpes
+R002,Example Brasserie,Circuit équilibre 2-8ans,leisure,45.7573419,4.830743,165.8,Rhone-Alpes
+R002,Example Brasserie,grass,parks_green,45.7573683,4.8306702,166.07,Rhone-Alpes
+R002,Example Brasserie,Figaret,retail,45.7591119,4.8338035,166.41,Rhone-Alpes
+R002,Example Brasserie,Liu Jo,retail,45.759544,4.8335078,167.76,Rhone-Alpes
+R002,Example Brasserie,The Coffee,cafes_bars,45.7600443,4.8326126,168.04,Rhone-Alpes
+R002,Example Brasserie,Fusalp,retail,45.7597279,4.8333148,169.62,Rhone-Alpes
+R002,Example Brasserie,playground,leisure,45.7573043,4.8307354,169.76,Rhone-Alpes
+R002,Example Brasserie,structure de grimpe 6-12ans,leisure,45.7574121,4.8304822,170.05,Rhone-Alpes
+R002,Example Brasserie,Zag Bijoux,retail,45.7599133,4.8330164,170.49,Rhone-Alpes
+R002,Example Brasserie,La Loge,cafes_bars,45.7601861,4.8316488,170.61,Rhone-Alpes
+R002,Example Brasserie,Marc le Bihan,retail,45.7599893,4.8328543,170.91,Rhone-Alpes
+R002,Example Brasserie,ressort 2ans,leisure,45.7572736,4.830782,171.12,Rhone-Alpes
+R002,Example Brasserie,circuit équilibre 4-12ans,leisure,45.7573697,4.8305312,171.73,Rhone-Alpes
+R002,Example Brasserie,Bellecour - Saint-Exupéry,transport,45.7575431,4.8302191,172.11,Rhone-Alpes
+R002,Example Brasserie,Aire de jeux de 2 à 12 ans,leisure,45.7573718,4.8305133,172.31,Rhone-Alpes
+R002,Example Brasserie,Bellecour,transport,45.7573623,4.8330089,172.76,Rhone-Alpes
+R002,Example Brasserie,Vins Nature Lyon 2ème - Bellecour,retail,45.7585441,4.829548,172.83,Rhone-Alpes
+R002,Example Brasserie,Aire de jeux de 2 à 8 ans,leisure,45.7572703,4.8307324,173.21,Rhone-Alpes
+R002,Example Brasserie,balance duo,leisure,45.7572446,4.8307659,174.56,Rhone-Alpes
+R002,Example Brasserie,Muraato,retail,45.7602202,4.831571,174.81,Rhone-Alpes
+R002,Example Brasserie,Hôtel du Théâtre,tourism,45.7602333,4.8318219,175.66,Rhone-Alpes
+R002,Example Brasserie,La Mie Câline,retail,45.7578728,4.8337335,175.72,Rhone-Alpes
+R002,Example Brasserie,A.p.c,retail,45.7598025,4.8333221,175.94,Rhone-Alpes
+R002,Example Brasserie,Zadig & Voltaire,retail,45.7582943,4.8295607,175.97,Rhone-Alpes
+R002,Example Brasserie,Simon Maupin,transport,45.7588983,4.8340038,176.09,Rhone-Alpes
+R002,Example Brasserie,Maier Joailler,retail,45.7584856,4.8340241,176.5,Rhone-Alpes
+R002,Example Brasserie,Cartier,retail,45.7584266,4.8340174,176.79,Rhone-Alpes
+R002,Example Brasserie,Saphire,retail,45.7586347,4.8340427,176.98,Rhone-Alpes
+R002,Example Brasserie,Rêve de Jade,retail,45.7600953,4.8327382,177.2,Rhone-Alpes
+R002,Example Brasserie,JOTT,retail,45.7596815,4.8335105,177.37,Rhone-Alpes
+R002,Example Brasserie,ressort,leisure,45.7572482,4.8306731,177.54,Rhone-Alpes
+R002,Example Brasserie,Saône,restaurant_food,45.760248,4.8314789,178.64,Rhone-Alpes
+R002,Example Brasserie,The New Me,leisure,45.760082,4.8307074,178.86,Rhone-Alpes
+R002,Example Brasserie,L'Atelier Joaillier,retail,45.7599988,4.8330385,179.31,Rhone-Alpes
+R002,Example Brasserie,Garel,retail,45.7589104,4.8340456,179.51,Rhone-Alpes
+R002,Example Brasserie,Structure de cordage 2-12ans,leisure,45.7573085,4.8304767,179.73,Rhone-Alpes
+R002,Example Brasserie,Nicolas Fafiotte Couture,retail,45.7584477,4.8294702,179.89,Rhone-Alpes
+R002,Example Brasserie,Aire de jeux de 2 à 8 ans,tourism,45.7572374,4.8306311,180.17,Rhone-Alpes
+R002,Example Brasserie,Plein Sud,retail,45.7602649,4.8314497,180.79,Rhone-Alpes
+R002,Example Brasserie,Pont Bonaparte,transport,45.759769,4.8300701,181.01,Rhone-Alpes
+R002,Example Brasserie,Aire de jeux de 2 à 12 ans,tourism,45.757248,4.8305744,181.35,Rhone-Alpes
+R002,Example Brasserie,Christofle,retail,45.7590077,4.8340441,181.43,Rhone-Alpes
+R002,Example Brasserie,Cour de l'école Lamartine,leisure,45.7601797,4.8325951,181.49,Rhone-Alpes
+R002,Example Brasserie,grass,parks_green,45.7570659,4.831133,182.88,Rhone-Alpes
+R002,Example Brasserie,Laudate,retail,45.7600334,4.8330481,182.94,Rhone-Alpes
+R002,Example Brasserie,Heschung 1934,retail,45.7597577,4.8335308,184.11,Rhone-Alpes
+R002,Example Brasserie,Groupe scolaire Lamartine,education,45.7602348,4.8324795,184.31,Rhone-Alpes
+R002,Example Brasserie,Pomellato,retail,45.7591127,4.8340507,184.82,Rhone-Alpes
+R002,Example Brasserie,Paul & Nany,retail,45.7601345,4.8328729,185.76,Rhone-Alpes
+R002,Example Brasserie,Petite Mendigote,retail,45.7600621,4.8330516,185.76,Rhone-Alpes
+R002,Example Brasserie,grass,parks_green,45.7571509,4.8306925,186.42,Rhone-Alpes
+R002,Example Brasserie,Clothe2Me & Régine,retail,45.7580455,4.8295212,187.04,Rhone-Alpes
+R002,Example Brasserie,Mauboussin,retail,45.7591692,4.8340601,187.35,Rhone-Alpes
+R002,Example Brasserie,Pain des Célestins,retail,45.7602214,4.8308573,188.05,Rhone-Alpes
+R002,Example Brasserie,Buvette Bonaparte,cafes_bars,45.7597107,4.8298707,188.48,Rhone-Alpes
+R002,Example Brasserie,Hylas,retail,45.7583077,4.829381,189.29,Rhone-Alpes
+R002,Example Brasserie,La statue de Louis XIV,tourism,45.7571223,4.8328486,189.58,Rhone-Alpes
+R002,Example Brasserie,O'Quai Wine,cafes_bars,45.760245,4.830884,189.72,Rhone-Alpes
+R002,Example Brasserie,grass,parks_green,45.7569965,4.8324037,190.42,Rhone-Alpes
+R002,Example Brasserie,Wolford,retail,45.7601095,4.8330655,190.79,Rhone-Alpes
+R002,Example Brasserie,Trattoria Célestins,restaurant_food,45.7603336,4.831249,191.02,Rhone-Alpes
+R002,Example Brasserie,grass,parks_green,45.7569289,4.8318445,191.45,Rhone-Alpes
+R002,Example Brasserie,Hartford,retail,45.759856,4.8335316,191.61,Rhone-Alpes
+R002,Example Brasserie,Zadig & Voltaire,retail,45.7580884,4.8294172,193.01,Rhone-Alpes
+R002,Example Brasserie,La Chapelle Café,cafes_bars,45.760294,4.8309169,193.92,Rhone-Alpes
+R002,Example Brasserie,Swarovski,retail,45.7596611,4.8338557,197.34,Rhone-Alpes
+R002,Example Brasserie,Le Petit Prince et Saint-Exupéry,tourism,45.7574332,4.8299141,197.59,Rhone-Alpes
+R002,Example Brasserie,McDonald's,restaurant_food,45.7581985,4.8342288,197.95,Rhone-Alpes
+R002,Example Brasserie,Élysée Hôtel,tourism,45.7596779,4.8338503,198.06,Rhone-Alpes
+R002,Example Brasserie,Medsoins,healthcare,45.7587454,4.8292075,199.15,Rhone-Alpes
+R002,Example Brasserie,Fontanel,retail,45.7601525,4.833171,199.23,Rhone-Alpes
+R002,Example Brasserie,Lacoste,retail,45.7594587,4.8340807,200.99,Rhone-Alpes
+R002,Example Brasserie,SFR,retail,45.7584072,4.8343451,202.31,Rhone-Alpes
+R002,Example Brasserie,Only Lyon Tourisme et Congrès,tourism,45.7570433,4.832992,202.48,Rhone-Alpes
+R002,Example Brasserie,Bellecour - A. Poncet,transport,45.7574963,4.8337882,202.93,Rhone-Alpes
+R002,Example Brasserie,grass,parks_green,45.7568521,4.8322235,203.02,Rhone-Alpes
+R002,Example Brasserie,samson sur mesure,retail,45.7581432,4.8292563,203.1,Rhone-Alpes
+R002,Example Brasserie,Bellecour,transport,45.7599243,4.8298853,203.31,Rhone-Alpes
+R002,Example Brasserie,Sergent Major,retail,45.7603511,4.8328098,205.39,Rhone-Alpes
+R002,Example Brasserie,Bistrot des Célestins,restaurant_food,45.7604338,4.8310366,205.83,Rhone-Alpes
+R002,Example Brasserie,Mariées du Rhône,retail,45.7601396,4.8333584,206.43,Rhone-Alpes
+R002,Example Brasserie,Fred,retail,45.7595608,4.8340871,206.73,Rhone-Alpes
+R002,Example Brasserie,Place Bellecour,transport,45.7568341,4.8311773,207.0,Rhone-Alpes
+R002,Example Brasserie,doctors,healthcare,45.76037,4.8328801,209.52,Rhone-Alpes
+R002,Example Brasserie,Fontaine,tourism,45.7601588,4.8333996,210.06,Rhone-Alpes
+R002,Example Brasserie,Jacobins,tourism,45.7601588,4.8333999,210.07,Rhone-Alpes
+R002,Example Brasserie,Dr Nelson Nique,healthcare,45.7603851,4.8328704,210.74,Rhone-Alpes
+R002,Example Brasserie,grass,parks_green,45.7568894,4.8327747,210.86,Rhone-Alpes
+R002,Example Brasserie,Le Jardin Célestin,retail,45.7604937,4.8310999,210.97,Rhone-Alpes
+R002,Example Brasserie,Dr Frédéric Dupont,healthcare,45.7603979,4.832863,211.81,Rhone-Alpes
+R002,Example Brasserie,Fix&Move,retail,45.7569403,4.8330072,213.17,Rhone-Alpes
+R002,Example Brasserie,atm,offices_business,45.7567451,4.8313674,214.02,Rhone-Alpes
+R002,Example Brasserie,L'Espace Brasserie,restaurant_food,45.7568082,4.8309549,214.24,Rhone-Alpes
+R002,Example Brasserie,Art Book,retail,45.7567925,4.8310232,214.42,Rhone-Alpes
+R002,Example Brasserie,Doré Doré,retail,45.7603957,4.8329528,214.49,Rhone-Alpes
+R002,Example Brasserie,CIC,offices_business,45.7567467,4.8312936,214.75,Rhone-Alpes
+R002,Example Brasserie,atm,offices_business,45.7567267,4.8313855,215.84,Rhone-Alpes
+R002,Example Brasserie,Promod,retail,45.7601106,4.8336046,216.01,Rhone-Alpes
+R002,Example Brasserie,Kujten,retail,45.7599384,4.8338753,217.46,Rhone-Alpes
+R002,Example Brasserie,memorial,tourism,45.7568636,4.8306156,217.81,Rhone-Alpes
+R002,Example Brasserie,Bellecour Saint Exupéry,transport,45.7570077,4.8302357,217.93,Rhone-Alpes
+R002,Example Brasserie,Douce,retail,45.7578418,4.8292094,218.15,Rhone-Alpes
+R002,Example Brasserie,Bocage,retail,45.7566819,4.8315596,219.37,Rhone-Alpes
+R002,Example Brasserie,atm,offices_business,45.7577665,4.8342937,219.72,Rhone-Alpes
+R002,Example Brasserie,atm,offices_business,45.7577365,4.8342765,220.04,Rhone-Alpes
+R002,Example Brasserie,Dolce,retail,45.7604323,4.8330182,220.37,Rhone-Alpes
+R002,Example Brasserie,Materr.,restaurant_food,45.7578137,4.8291887,220.91,Rhone-Alpes
+R002,Example Brasserie,Bleuforêt,retail,45.7566836,4.8313415,221.07,Rhone-Alpes
+R002,Example Brasserie,Aux Fleurs du Sud,retail,45.7569188,4.8331777,221.56,Rhone-Alpes
+R002,Example Brasserie,1 2 3,retail,45.757568,4.8341833,223.16,Rhone-Alpes
+R002,Example Brasserie,A DomiMod,retail,45.7576585,4.834266,223.47,Rhone-Alpes
+R002,Example Brasserie,Stocks Bellecour,retail,45.7566346,4.8318762,224.2,Rhone-Alpes
+R002,Example Brasserie,Arthus-Bertrand,retail,45.7594072,4.8344446,224.47,Rhone-Alpes
+R002,Example Brasserie,kiosk,retail,45.7573044,4.8339208,224.61,Rhone-Alpes
+R002,Example Brasserie,memorial,tourism,45.7573318,4.8295755,224.69,Rhone-Alpes
+R002,Example Brasserie,Max Mara,retail,45.7598457,4.834102,224.82,Rhone-Alpes
+R002,Example Brasserie,Brioche Dorée,retail,45.7581663,4.834574,224.84,Rhone-Alpes
+R002,Example Brasserie,Kiosque Le Viste,retail,45.7580059,4.834509,224.97,Rhone-Alpes
+R002,Example Brasserie,Bellecour - A. Poncet,transport,45.7572372,4.8338439,225.33,Rhone-Alpes
+R002,Example Brasserie,Crédit Mutuel,offices_business,45.7576947,4.8343232,225.42,Rhone-Alpes
+R002,Example Brasserie,atm,offices_business,45.7574439,4.8341015,225.74,Rhone-Alpes
+R002,Example Brasserie,grass,parks_green,45.7568174,4.8330363,226.4,Rhone-Alpes
+R002,Example Brasserie,Rue de la Barre,transport,45.7579302,4.8344951,226.78,Rhone-Alpes
+R002,Example Brasserie,Pomme de Pain,restaurant_food,45.7582463,4.8346308,227.2,Rhone-Alpes
+R002,Example Brasserie,Hugo Boss,retail,45.7600859,4.8338554,227.45,Rhone-Alpes
+R002,Example Brasserie,clothes,retail,45.7575551,4.8342466,228.08,Rhone-Alpes
+R002,Example Brasserie,Camper,retail,45.7589881,4.8346687,228.7,Rhone-Alpes
+R002,Example Brasserie,grass,parks_green,45.7567323,4.8328662,229.7,Rhone-Alpes
+R002,Example Brasserie,Ginette NY,retail,45.7594062,4.8345254,230.27,Rhone-Alpes
+R002,Example Brasserie,Etam,retail,45.7583803,4.8347039,230.36,Rhone-Alpes
+R002,Example Brasserie,Fondation Bullukian,tourism,45.7566217,4.8311317,230.79,Rhone-Alpes
+R002,Example Brasserie,dinh van,retail,45.7599524,4.8341059,232.24,Rhone-Alpes
+R002,Example Brasserie,No Bad Day,retail,45.7605861,4.8329448,233.51,Rhone-Alpes
+R002,Example Brasserie,Banque Populaire,offices_business,45.7565676,4.8321827,233.73,Rhone-Alpes
+R002,Example Brasserie,American Sandwich,restaurant_food,45.7577456,4.8344847,234.08,Rhone-Alpes
+R002,Example Brasserie,Souk Souk,restaurant_food,45.7607059,4.8325008,235.13,Rhone-Alpes
+R002,Example Brasserie,Decitre,retail,45.7570165,4.8298327,235.74,Rhone-Alpes
+R002,Example Brasserie,Herzo,retail,45.7600012,4.8341139,236.13,Rhone-Alpes
+R002,Example Brasserie,L'Appart Fitness,leisure,45.7585482,4.834803,236.35,Rhone-Alpes
+R002,Example Brasserie,Undiz,retail,45.7585831,4.8348142,237.07,Rhone-Alpes
+R002,Example Brasserie,La bulle yoga,leisure,45.7570354,4.8297714,237.21,Rhone-Alpes
+R002,Example Brasserie,Le Temple,cafes_bars,45.7607611,4.8322856,237.67,Rhone-Alpes
+R002,Example Brasserie,Pronovias,retail,45.7592323,4.8347195,238.45,Rhone-Alpes
+R002,Example Brasserie,Dinh Van,retail,45.7605964,4.8330732,238.64,Rhone-Alpes
+R002,Example Brasserie,atm,offices_business,45.7579315,4.8346874,240.77,Rhone-Alpes
+R002,Example Brasserie,grass,parks_green,45.7603352,4.8337184,240.77,Rhone-Alpes
+R002,Example Brasserie,CCF,offices_business,45.7570804,4.8339148,241.58,Rhone-Alpes
+R002,Example Brasserie,Penjabi-Grill,restaurant_food,45.7608116,4.8321615,241.79,Rhone-Alpes
+R002,Example Brasserie,Pathé Bellecour,leisure,45.7586907,4.83488,242.1,Rhone-Alpes
+R002,Example Brasserie,BNP Paribas,offices_business,45.7579656,4.8347228,242.15,Rhone-Alpes
+R002,Example Brasserie,CJB,retail,45.7565166,4.8324326,242.73,Rhone-Alpes
+R002,Example Brasserie,De Long en Large,retail,45.7564916,4.8312275,243.54,Rhone-Alpes
+R002,Example Brasserie,atm,offices_business,45.7570018,4.8338353,243.84,Rhone-Alpes
+R002,Example Brasserie,Musée des Hospices Civils de Lyon,tourism,45.7608407,4.8315116,243.86,Rhone-Alpes
+R002,Example Brasserie,Bocage,retail,45.7592094,4.8348092,244.52,Rhone-Alpes
+R002,Example Brasserie,Mei Shi,restaurant_food,45.7598774,4.8344031,246.04,Rhone-Alpes
+R002,Example Brasserie,Yulan,restaurant_food,45.759819,4.834505,249.25,Rhone-Alpes
+R002,Example Brasserie,Jimmy Fairly,retail,45.758879,4.8349757,250.77,Rhone-Alpes
+R002,Example Brasserie,grass,parks_green,45.7603464,4.8339121,251.46,Rhone-Alpes
+R002,Example Brasserie,Resto' Kebab Confort,restaurant_food,45.7597685,4.8345986,252.69,Rhone-Alpes
+R002,Example Brasserie,Falbala,retail,45.7564197,4.8311247,252.86,Rhone-Alpes
+R002,Example Brasserie,Monop',retail,45.7568602,4.8337829,253.33,Rhone-Alpes
+R002,Example Brasserie,Karsk Spirits,retail,45.7600777,4.8343206,253.96,Rhone-Alpes
+R002,Example Brasserie,Casino,retail,45.7597036,4.8346813,254.93,Rhone-Alpes
+R002,Example Brasserie,Falconeri,retail,45.7601826,4.8342169,255.32,Rhone-Alpes
+R002,Example Brasserie,Courbettes et Galipettes,retail,45.7600414,4.8343854,255.47,Rhone-Alpes
+R002,Example Brasserie,Celio Lyon République,retail,45.7593592,4.8348936,255.48,Rhone-Alpes
+R002,Example Brasserie,Cyclable,retail,45.7576089,4.8288278,256.09,Rhone-Alpes
+R002,Example Brasserie,Ré-Confort,restaurant_food,45.7599421,4.8344982,256.18,Rhone-Alpes
+R002,Example Brasserie,Café des Jacobins,cafes_bars,45.7607682,4.8331245,257.64,Rhone-Alpes
+R002,Example Brasserie,G.O.S.S.Y.P,retail,45.7596675,4.8347629,258.81,Rhone-Alpes
+R002,Example Brasserie,Docteur Alexandre Mertens,healthcare,45.7564711,4.8305486,260.02,Rhone-Alpes
+R002,Example Brasserie,Maker of Stories,cafes_bars,45.757637,4.834794,260.97,Rhone-Alpes
+R002,Example Brasserie,atm,offices_business,45.7578414,4.8349234,261.42,Rhone-Alpes
+R002,Example Brasserie,Starbucks,cafes_bars,45.7563398,4.831089,262.11,Rhone-Alpes
+R002,Example Brasserie,Garel,retail,45.760188,4.8343345,262.6,Rhone-Alpes
+R002,Example Brasserie,Le Big,cafes_bars,45.7609797,4.8323809,262.87,Rhone-Alpes
+R002,Example Brasserie,Le Petit Casino de l'Ancienne Préfecture,retail,45.7609545,4.8325528,262.91,Rhone-Alpes
+R002,Example Brasserie,La manufacture,retail,45.7609293,4.8326924,262.95,Rhone-Alpes
+R002,Example Brasserie,Les Fringantes,retail,45.7562904,4.8320254,263.03,Rhone-Alpes
+R002,Example Brasserie,La Fée Maraboutée,retail,45.7608809,4.8329162,263.17,Rhone-Alpes
+R002,Example Brasserie,Nicolas,retail,45.7608196,4.8331356,263.21,Rhone-Alpes
+R002,Example Brasserie,Les affranchis,retail,45.7609093,4.8328052,263.37,Rhone-Alpes
+R002,Example Brasserie,Les Affranchis,retail,45.7608648,4.8329855,263.38,Rhone-Alpes
+R002,Example Brasserie,Chez Tipote,restaurant_food,45.7575479,4.834769,263.67,Rhone-Alpes
+R002,Example Brasserie,Zara,retail,45.7590922,4.8351039,264.03,Rhone-Alpes
+R002,Example Brasserie,G.O.S.S.Y.P Chaussures,retail,45.7598063,4.834751,265.08,Rhone-Alpes
+R002,Example Brasserie,grass,parks_green,45.7605176,4.8339133,266.05,Rhone-Alpes
+R002,Example Brasserie,Les Bateaux Lyonnais,tourism,45.7609435,4.8307512,266.42,Rhone-Alpes
+R002,Example Brasserie,Fashion Gallery,retail,45.7578402,4.8350195,268.49,Rhone-Alpes
+R002,Example Brasserie,Minelli,retail,45.7595346,4.8349886,268.99,Rhone-Alpes
+R002,Example Brasserie,Pizza Capri,restaurant_food,45.7591785,4.8351456,269.13,Rhone-Alpes
+R002,Example Brasserie,Chez_lisounette,retail,45.7610692,4.8320482,269.33,Rhone-Alpes
+R002,Example Brasserie,Chez M'man,restaurant_food,45.7574122,4.8347446,269.38,Rhone-Alpes
+R002,Example Brasserie,tourist_info,tourism,45.7610703,4.8314419,269.73,Rhone-Alpes
+R002,Example Brasserie,Saint-Antoine,tourism,45.7610834,4.8319573,270.42,Rhone-Alpes
+R002,Example Brasserie,Funky Monky,restaurant_food,45.7610886,4.8317449,270.59,Rhone-Alpes
+R002,Example Brasserie,Nachos,restaurant_food,45.7573666,4.8347314,271.13,Rhone-Alpes
+R002,Example Brasserie,Bexley,retail,45.7601876,4.8344882,271.76,Rhone-Alpes
+R002,Example Brasserie,Hôtel Bayard,tourism,45.7562506,4.8324467,271.88,Rhone-Alpes
+R002,Example Brasserie,Le Royal,tourism,45.7563868,4.8330934,271.89,Rhone-Alpes
+R002,Example Brasserie,Fit by So,leisure,45.757687,4.8285475,272.17,Rhone-Alpes
+R002,Example Brasserie,Dupont Dupont,retail,45.756205,4.8319741,272.22,Rhone-Alpes
+R002,Example Brasserie,grass,parks_green,45.7606414,4.833825,272.81,Rhone-Alpes
+R002,Example Brasserie,Le Sheffield,cafes_bars,45.7578244,4.8350793,273.46,Rhone-Alpes
+R002,Example Brasserie,Cigoire,retail,45.7610422,4.8326323,273.84,Rhone-Alpes
+R002,Example Brasserie,Optique des créateurs,retail,45.7609686,4.8329809,274.05,Rhone-Alpes
+R002,Example Brasserie,Slake,cafes_bars,45.7610089,4.8328114,274.06,Rhone-Alpes
+R002,Example Brasserie,Pablo,retail,45.7604743,4.8341517,274.48,Rhone-Alpes
+R002,Example Brasserie,Jacobins,transport,45.7605121,4.834093,274.57,Rhone-Alpes
+R002,Example Brasserie,Tramps,retail,45.7610751,4.8324733,274.65,Rhone-Alpes
+R002,Example Brasserie,Gibert Joseph,retail,45.7575885,4.8349645,275.25,Rhone-Alpes
+R002,Example Brasserie,Tournaire,retail,45.7601868,4.8345492,275.42,Rhone-Alpes
+R002,Example Brasserie,Le pain des jacobins,retail,45.7610944,4.8324021,275.7,Rhone-Alpes
+R002,Example Brasserie,Passerelle - Palais de Justice,transport,45.7611041,4.8312116,275.7,Rhone-Alpes
+R002,Example Brasserie,Ugo Cesare,retail,45.7603476,4.8343629,276.05,Rhone-Alpes
+R002,Example Brasserie,Vu du ciel,retail,45.7611067,4.8323307,276.11,Rhone-Alpes
+R002,Example Brasserie,Initiales,retail,45.7611165,4.8322762,276.54,Rhone-Alpes
+R002,Example Brasserie,L'Institut Lyfe,restaurant_food,45.756366,4.8331986,277.21,Rhone-Alpes
+R002,Example Brasserie,Atelier d'Yvonne,restaurant_food,45.7572243,4.8346935,277.35,Rhone-Alpes
+R002,Example Brasserie,Tabac Presse de la Passerelle,retail,45.7611288,4.8322336,277.44,Rhone-Alpes
+R002,Example Brasserie,Place des Jacobins,transport,45.7607933,4.8336351,278.66,Rhone-Alpes
+R002,Example Brasserie,tourist_info,tourism,45.760914,4.8333249,278.9,Rhone-Alpes
+R002,Example Brasserie,Edgard,retail,45.7609703,4.8331651,279.48,Rhone-Alpes
+R002,Example Brasserie,Willy Tea,cafes_bars,45.7561841,4.8310182,280.16,Rhone-Alpes
+R002,Example Brasserie,Explosif,retail,45.7601811,4.8346331,280.18,Rhone-Alpes
+R002,Example Brasserie,Rieker,retail,45.7561556,4.8312441,280.18,Rhone-Alpes
+R002,Example Brasserie,Chez Mounier,restaurant_food,45.757427,4.8349238,280.64,Rhone-Alpes
+R002,Example Brasserie,Orange,retail,45.7596516,4.8350849,280.85,Rhone-Alpes
+R002,Example Brasserie,L'Écho des Galets,restaurant_food,45.7600124,4.8348356,282.41,Rhone-Alpes
+R002,Example Brasserie,Eric Kayser,retail,45.7575767,4.8350638,282.8,Rhone-Alpes
+R002,Example Brasserie,Chez Louloutte,restaurant_food,45.7573369,4.8348864,283.13,Rhone-Alpes
+R002,Example Brasserie,Aubade,retail,45.7603432,4.8345003,283.63,Rhone-Alpes
+R002,Example Brasserie,Mobirep,retail,45.7577909,4.8352045,283.88,Rhone-Alpes
+R002,Example Brasserie,Frey Wille,retail,45.760182,4.8346957,284.13,Rhone-Alpes
+R002,Example Brasserie,Mephisto Lyon Bellecour,retail,45.7574236,4.8285596,284.13,Rhone-Alpes
+R002,Example Brasserie,Chez Fyfy Marronniers,restaurant_food,45.7570658,4.8346396,284.47,Rhone-Alpes
+R002,Example Brasserie,Marius Gonin,tourism,45.7577187,4.8283551,284.68,Rhone-Alpes
+R002,Example Brasserie,La Mère Jean,restaurant_food,45.7572802,4.8348649,285.02,Rhone-Alpes
+R002,Example Brasserie,École primaire privée Sacré-Coeur Centre Saint-Marc,education,45.7564532,4.8298627,285.5,Rhone-Alpes
+R002,Example Brasserie,Etam,retail,45.7593931,4.8352853,285.67,Rhone-Alpes
+R002,Example Brasserie,Templier,retail,45.7560778,4.8319071,286.08,Rhone-Alpes
+R002,Example Brasserie,Armand Thiery,retail,45.7608696,4.8336445,286.3,Rhone-Alpes
+R002,Example Brasserie,Timberland,retail,45.7603318,4.8345766,287.28,Rhone-Alpes
+R002,Example Brasserie,Cosy Coffee,cafes_bars,45.7560925,4.8312091,287.51,Rhone-Alpes
+R002,Example Brasserie,Université Catholique de Lyon,education,45.7569127,4.8290262,287.52,Rhone-Alpes
+R002,Example Brasserie,Peppe,restaurant_food,45.7572105,4.8348523,288.41,Rhone-Alpes
+R002,Example Brasserie,Comptoir des Marronniers,restaurant_food,45.7569848,4.8346121,288.49,Rhone-Alpes
+R002,Example Brasserie,CoCo Fresh Tea & Juice,cafes_bars,45.7577728,4.8352621,288.77,Rhone-Alpes
+R002,Example Brasserie,Buvette Saint-Antoine,cafes_bars,45.7611917,4.8309655,288.81,Rhone-Alpes
+R002,Example Brasserie,Le Lion,cafes_bars,45.7612542,4.8317246,288.99,Rhone-Alpes
+R002,Example Brasserie,APM Monaco,retail,45.7606461,4.834162,289.35,Rhone-Alpes
+R002,Example Brasserie,Quai Tilsitt,transport,45.7580385,4.8281463,289.5,Rhone-Alpes
+R002,Example Brasserie,Théâtre des Marronniers,leisure,45.7571453,4.8348148,290.11,Rhone-Alpes
+R002,Example Brasserie,Librairie Chrétienne CLC,retail,45.7577793,4.8282472,290.19,Rhone-Alpes
+R002,Example Brasserie,Caroll,retail,45.7575543,4.835163,290.84,Rhone-Alpes
+R002,Example Brasserie,Café Français,restaurant_food,45.7567112,4.8342789,290.88,Rhone-Alpes
+R002,Example Brasserie,Elisabetta Franchi,retail,45.7601831,4.8348236,292.23,Rhone-Alpes
+R002,Example Brasserie,Christine Laure,retail,45.7560796,4.830949,292.64,Rhone-Alpes
+R002,Example Brasserie,Le Monopol,cafes_bars,45.7577889,4.8353255,292.82,Rhone-Alpes
+R002,Example Brasserie,Noucademie,restaurant_food,45.757083,4.8347998,293.21,Rhone-Alpes
+R002,Example Brasserie,Lissac,retail,45.7611011,4.8331782,293.29,Rhone-Alpes
+R002,Example Brasserie,Marc Gérard,retail,45.7610034,4.8335112,294.26,Rhone-Alpes
+R002,Example Brasserie,Rossignol,retail,45.7603374,4.8346892,294.38,Rhone-Alpes
+R002,Example Brasserie,Cerise et Potiron,retail,45.7613036,4.8315874,294.79,Rhone-Alpes
+R002,Example Brasserie,Shinzo,restaurant_food,45.7613079,4.8318429,295.0,Rhone-Alpes
+R002,Example Brasserie,Nishiki Ramen,restaurant_food,45.7570242,4.8347708,295.35,Rhone-Alpes
+R002,Example Brasserie,Columbus Café & Co,cafes_bars,45.7580279,4.8354606,295.44,Rhone-Alpes
+R002,Example Brasserie,Le Bouchon des Carnivores,restaurant_food,45.7568599,4.8345751,295.45,Rhone-Alpes
+R002,Example Brasserie,Isabel Marant,retail,45.7559922,4.8318761,295.5,Rhone-Alpes
+R002,Example Brasserie,Le Petit Lunetier,retail,45.7571362,4.8286365,295.83,Rhone-Alpes
+R002,Example Brasserie,memorial,tourism,45.7565295,4.8340672,295.9,Rhone-Alpes
+R002,Example Brasserie,L'Ange Di Vin,cafes_bars,45.7613189,4.832046,296.96,Rhone-Alpes
+R002,Example Brasserie,Bellecour Charité,transport,45.7561672,4.8331897,297.31,Rhone-Alpes
+R002,Example Brasserie,Starbucks,cafes_bars,45.7595147,4.8353877,297.38,Rhone-Alpes
+R002,Example Brasserie,Noucademie,restaurant_food,45.7569836,4.834761,297.54,Rhone-Alpes
+R002,Example Brasserie,L'apérothèque,cafes_bars,45.7582788,4.8355588,297.72,Rhone-Alpes
+R002,Example Brasserie,Le Paradis du Fruit,restaurant_food,45.759859,4.835197,298.49,Rhone-Alpes
+R002,Example Brasserie,Joaillerie Zeina,retail,45.7559639,4.831661,298.63,Rhone-Alpes
+R002,Example Brasserie,Dix Huit Mètres Carré,cafes_bars,45.761342,4.8318992,298.91,Rhone-Alpes
+R002,Example Brasserie,Camif,retail,45.7606539,4.8343367,298.92,Rhone-Alpes
+R002,Example Brasserie,École technologique privée Supdemod,education,45.7567478,4.8345027,299.95,Rhone-Alpes
+R002,Example Brasserie,Pizza Cosy Bellecour,restaurant_food,45.7567767,4.8345509,300.39,Rhone-Alpes
+R002,Example Brasserie,Pitaya,restaurant_food,45.7569251,4.8347444,300.63,Rhone-Alpes
+R002,Example Brasserie,Zaki,restaurant_food,45.7571978,4.8284986,300.98,Rhone-Alpes
+R002,Example Brasserie,Adonys,restaurant_food,45.7583535,4.8356149,301.02,Rhone-Alpes
+R002,Example Brasserie,Bosle,retail,45.7603278,4.8348202,301.65,Rhone-Alpes
+R002,Example Brasserie,Mémorial Lyonnais du Génocide Arménien,tourism,45.7564328,4.8340044,301.68,Rhone-Alpes
+R002,Example Brasserie,Républik Hôtel,tourism,45.758409,4.8356413,302.44,Rhone-Alpes
+R002,Example Brasserie,grass,parks_green,45.7613199,4.8309453,303.06,Rhone-Alpes
+R002,Example Brasserie,Oakberry Açai,restaurant_food,45.7559897,4.8308891,303.41,Rhone-Alpes
+R002,Example Brasserie,Le Clocher de la Charité,tourism,45.7563368,4.83385,303.89,Rhone-Alpes
+R002,Example Brasserie,La Cour,retail,45.7611044,4.8335065,304.09,Rhone-Alpes
+R002,Example Brasserie,Nyack Boutique,retail,45.7559062,4.8318194,304.95,Rhone-Alpes
+R002,Example Brasserie,Globo de LaetiZia,retail,45.7571614,4.8284596,305.71,Rhone-Alpes
+R002,Example Brasserie,Five Guys,restaurant_food,45.7596664,4.8354223,305.72,Rhone-Alpes
+R002,Example Brasserie,Eden Park,retail,45.7606427,4.8344842,305.8,Rhone-Alpes
+R002,Example Brasserie,Café de la Cloche,cafes_bars,45.756044,4.8330463,306.24,Rhone-Alpes
+R002,Example Brasserie,Calzedonia,retail,45.7559286,4.8311018,306.81,Rhone-Alpes
+R002,Example Brasserie,Dorner Frères,cafes_bars,45.7609602,4.8339372,306.9,Rhone-Alpes
+R002,Example Brasserie,Cesare Pompanon,retail,45.7603203,4.8349218,307.4,Rhone-Alpes
+R002,Example Brasserie,Café Court,cafes_bars,45.7614165,4.8320304,307.69,Rhone-Alpes
+R002,Example Brasserie,Armand Thiery,retail,45.760828,4.8342204,307.88,Rhone-Alpes
+R002,Example Brasserie,Tony's,restaurant_food,45.7566528,4.834512,307.98,Rhone-Alpes
+R002,Example Brasserie,Bensimon,retail,45.7558767,4.831608,308.44,Rhone-Alpes
+R002,Example Brasserie,Comptoir Chabert et Fils,restaurant_food,45.7567673,4.8347036,309.76,Rhone-Alpes
+R002,Example Brasserie,mãe,restaurant_food,45.7592222,4.8356671,309.78,Rhone-Alpes
+R002,Example Brasserie,Colmar,retail,45.7606374,4.8345664,309.83,Rhone-Alpes
+R002,Example Brasserie,Hôtel du Dauphin,tourism,45.7558895,4.8311284,310.76,Rhone-Alpes
+R002,Example Brasserie,Free,retail,45.7574861,4.8354063,311.19,Rhone-Alpes
+R002,Example Brasserie,Bellecour Charité,transport,45.756075,4.8333481,311.48,Rhone-Alpes
+R002,Example Brasserie,Victorinox,retail,45.7579371,4.8356408,311.49,Rhone-Alpes
+R002,Example Brasserie,World Of Pop,retail,45.7578715,4.835616,311.57,Rhone-Alpes
+R002,Example Brasserie,Koumal,retail,45.760006,4.8352795,311.77,Rhone-Alpes
+R002,Example Brasserie,Alchimie,retail,45.7558524,4.8313374,312.68,Rhone-Alpes
+R002,Example Brasserie,Warm-up F1.com,retail,45.76032,4.8350075,312.73,Rhone-Alpes
+R002,Example Brasserie,Nicolas,retail,45.7558708,4.8310611,313.68,Rhone-Alpes
+R002,Example Brasserie,Weekend Max Mara,retail,45.7606424,4.8346412,314.33,Rhone-Alpes
+R002,Example Brasserie,Tendance Boulange,retail,45.7570784,4.8283968,314.85,Rhone-Alpes
+R002,Example Brasserie,Le Dressing,retail,45.7607988,4.8344134,314.93,Rhone-Alpes
+R002,Example Brasserie,Franprix,retail,45.7614924,4.8316695,315.52,Rhone-Alpes
+R002,Example Brasserie,Mercure Lyon Centre Beaux Arts,tourism,45.7609285,4.8341997,315.75,Rhone-Alpes
+R002,Example Brasserie,Flap Store,retail,45.7558857,4.8308113,316.04,Rhone-Alpes
+R002,Example Brasserie,Louise Labé,tourism,45.759207,4.8357547,316.12,Rhone-Alpes
+R002,Example Brasserie,grass,parks_green,45.7562475,4.8339663,317.11,Rhone-Alpes
+R002,Example Brasserie,Le B'ARTISTE,cafes_bars,45.7609215,4.83425,317.49,Rhone-Alpes
+R002,Example Brasserie,Le 12 showroom,retail,45.7615068,4.8321505,318.43,Rhone-Alpes
+R002,Example Brasserie,Menthe Poivrée,cafes_bars,45.7557873,4.8314872,318.86,Rhone-Alpes
+R002,Example Brasserie,Jacobins,transport,45.7613075,4.8333391,319.24,Rhone-Alpes
+R002,Example Brasserie,Clément V. Lunetier,retail,45.7574664,4.8355169,319.92,Rhone-Alpes
+R002,Example Brasserie,Antonelle,retail,45.7609808,4.8341961,320.25,Rhone-Alpes
+R002,Example Brasserie,Upper Shoes,retail,45.7606375,4.8347546,320.29,Rhone-Alpes
+R002,Example Brasserie,Le F2,cafes_bars,45.7591654,4.835823,320.47,Rhone-Alpes
+R002,Example Brasserie,basket4ballers,retail,45.7584683,4.8358829,320.67,Rhone-Alpes
+R002,Example Brasserie,Koumal,retail,45.7558432,4.8307881,321.05,Rhone-Alpes
+R002,Example Brasserie,Citadium,retail,45.7577082,4.8356706,321.1,Rhone-Alpes
+R002,Example Brasserie,American Vintage,retail,45.7607907,4.8345588,321.77,Rhone-Alpes
+R002,Example Brasserie,NewTree,restaurant_food,45.7558689,4.8329602,322.71,Rhone-Alpes
+R002,Example Brasserie,address for a different need,retail,45.7557492,4.8315597,322.76,Rhone-Alpes
+R002,Example Brasserie,Bistrot de la passerelle,cafes_bars,45.7615587,4.8317046,322.83,Rhone-Alpes
+R002,Example Brasserie,Mango,retail,45.7601727,4.8353114,323.21,Rhone-Alpes
+R002,Example Brasserie,copains,cafes_bars,45.7611287,4.8339584,323.56,Rhone-Alpes
+R002,Example Brasserie,Laurent-St-Michel,retail,45.7557838,4.8310097,323.9,Rhone-Alpes
+R002,Example Brasserie,Héritage,retail,45.7606332,4.8348297,324.22,Rhone-Alpes
+R002,Example Brasserie,Café Hôtel Dieu,cafes_bars,45.7591394,4.8358796,324.31,Rhone-Alpes
+R002,Example Brasserie,Le Petit Casino de la rue du Plat,retail,45.7569869,4.8283384,324.32,Rhone-Alpes
+R002,Example Brasserie,The Kooples,retail,45.7613102,4.8334954,324.36,Rhone-Alpes
+R002,Example Brasserie,Ed's Eat & Drinks,restaurant_food,45.7565982,4.8347374,324.61,Rhone-Alpes
+R002,Example Brasserie,Le LAB,retail,45.7557252,4.8319036,325.2,Rhone-Alpes
+R002,Example Brasserie,Vieux Lyon,transport,45.7594733,4.8277454,325.57,Rhone-Alpes
+R002,Example Brasserie,Welsh Beer Bar,cafes_bars,45.7615703,4.8322061,325.88,Rhone-Alpes
+R002,Example Brasserie,Wallace,cafes_bars,45.7615606,4.8324186,326.96,Rhone-Alpes
+R002,Example Brasserie,Relais Poste,offices_business,45.7570267,4.8282546,327.23,Rhone-Alpes
+R002,Example Brasserie,Bellecour Charité,transport,45.7558897,4.8332473,327.66,Rhone-Alpes
+R002,Example Brasserie,Le République,cafes_bars,45.7593521,4.8358619,327.74,Rhone-Alpes
+R002,Example Brasserie,Lumière Bellecour,leisure,45.757431,4.8356065,327.88,Rhone-Alpes
+R002,Example Brasserie,Citadines Presqu'île,tourism,45.7615438,4.8326339,328.15,Rhone-Alpes
+R002,Example Brasserie,Obbo Design,retail,45.7578007,4.835809,328.19,Rhone-Alpes
+R002,Example Brasserie,Prêt à Manger,restaurant_food,45.7603573,4.835216,328.3,Rhone-Alpes
+R002,Example Brasserie,Hast,retail,45.7606302,4.8349047,328.3,Rhone-Alpes
+R002,Example Brasserie,Mr. Panda,cafes_bars,45.7557764,4.8307454,329.05,Rhone-Alpes
+R002,Example Brasserie,Casa Nobile,restaurant_food,45.7591043,4.8359505,329.13,Rhone-Alpes
+R002,Example Brasserie,L'Empousa,restaurant_food,45.761491,4.8329891,329.3,Rhone-Alpes
+R002,Example Brasserie,Offshoes,retail,45.755736,4.8309788,329.56,Rhone-Alpes
+R002,Example Brasserie,Artic Juice & Cafe,restaurant_food,45.7587242,4.8360064,329.71,Rhone-Alpes
+R002,Example Brasserie,Les Jacobines,retail,45.7613645,4.8334939,329.81,Rhone-Alpes
+R002,Example Brasserie,K-Way,retail,45.7611061,4.8341771,330.75,Rhone-Alpes
+R002,Example Brasserie,Faiparla,restaurant_food,45.7587639,4.8360208,330.97,Rhone-Alpes
+R002,Example Brasserie,grass,parks_green,45.7597443,4.8278032,331.06,Rhone-Alpes
+R002,Example Brasserie,Testimonio,retail,45.7577409,4.8358263,331.44,Rhone-Alpes
+R002,Example Brasserie,Greekia,restaurant_food,45.7557682,4.8329082,332.33,Rhone-Alpes
+R002,Example Brasserie,Gus,restaurant_food,45.7597407,4.8357507,332.5,Rhone-Alpes
+R002,Example Brasserie,Serge Blanco,retail,45.7606242,4.8349974,333.25,Rhone-Alpes
+R002,Example Brasserie,Pharmacie Victor Hugo,healthcare,45.7557398,4.8307224,333.42,Rhone-Alpes
+R002,Example Brasserie,King Arthur,cafes_bars,45.7616364,4.8322627,333.66,Rhone-Alpes
+R002,Example Brasserie,La bonne tenue,retail,45.7556549,4.8320748,333.7,Rhone-Alpes
+R002,Example Brasserie,Livy,retail,45.7612343,4.8339655,333.86,Rhone-Alpes
+R002,Example Brasserie,Les Petits Chaperons Rouges,education,45.7569029,4.8282606,334.63,Rhone-Alpes
+R002,Example Brasserie,GrandOptical,retail,45.7599544,4.8356506,334.81,Rhone-Alpes
+R002,Example Brasserie,Bellecour Optique,retail,45.7557395,4.832897,335.17,Rhone-Alpes
+R002,Example Brasserie,Bellecour - A. Poncet,transport,45.7560794,4.8340396,335.94,Rhone-Alpes
+R002,Example Brasserie,Potentiel Vision,retail,45.7556293,4.8314989,336.31,Rhone-Alpes
+R002,Example Brasserie,Cerise et Potiron,retail,45.75957,4.8276416,336.41,Rhone-Alpes
+R002,Example Brasserie,Un Jour Ailleurs,retail,45.7614354,4.833487,336.81,Rhone-Alpes
+R002,Example Brasserie,Ffa - Federation Française De L'aperitif - Lyon,cafes_bars,45.7616895,4.831789,337.32,Rhone-Alpes
+R002,Example Brasserie,Mokxa,cafes_bars,45.7588821,4.8360942,337.41,Rhone-Alpes
+R002,Example Brasserie,park,parks_green,45.7563164,4.8345791,339.25,Rhone-Alpes
+R002,Example Brasserie,park,parks_green,45.7563164,4.8345791,339.25,Rhone-Alpes
+R002,Example Brasserie,Justin,cafes_bars,45.7581758,4.8360855,339.91,Rhone-Alpes
+R002,Example Brasserie,Café de la Bibliothèque,cafes_bars,45.7595876,4.8276018,339.96,Rhone-Alpes
+R002,Example Brasserie,1783 Premier navire à vapeur,tourism,45.760363,4.828138,340.05,Rhone-Alpes
+R002,Example Brasserie,Café Coton,retail,45.7611126,4.8343728,340.18,Rhone-Alpes
+R002,Example Brasserie,Moneda,cafes_bars,45.7617005,4.8323102,341.17,Rhone-Alpes
+R002,Example Brasserie,Musée de l'Illusion,tourism,45.7590059,4.8361266,341.23,Rhone-Alpes
+R002,Example Brasserie,L'Encart,cafes_bars,45.7568378,4.8282159,341.68,Rhone-Alpes
+R002,Example Brasserie,Romane Shoes,retail,45.7556701,4.8328523,341.74,Rhone-Alpes
+R002,Example Brasserie,Paraboot,retail,45.7555769,4.8314684,342.28,Rhone-Alpes
+R002,Example Brasserie,Offshoes,retail,45.7615495,4.8332762,342.51,Rhone-Alpes
+R002,Example Brasserie,Collège privé Chevreul,education,45.7561982,4.829094,342.63,Rhone-Alpes
+R002,Example Brasserie,Bellecour Charité,transport,45.7557175,4.8331627,343.49,Rhone-Alpes
+R002,Example Brasserie,Le Bonaparte,cafes_bars,45.7593749,4.8274691,343.52,Rhone-Alpes
+R002,Example Brasserie,Expérience,retail,45.7565056,4.8349565,343.98,Rhone-Alpes
+R002,Example Brasserie,New Balance,retail,45.7605883,4.835223,344.16,Rhone-Alpes
+R002,Example Brasserie,Grand Hôtel-Dieu,tourism,45.7594045,4.8360621,344.24,Rhone-Alpes
+R002,Example Brasserie,La Banque Postale,offices_business,45.7559855,4.8340298,344.46,Rhone-Alpes
+R002,Example Brasserie,Jojo's Dough,restaurant_food,45.7556393,4.8328341,344.71,Rhone-Alpes
+R002,Example Brasserie,COS,retail,45.7595343,4.8360363,346.1,Rhone-Alpes
+R002,Example Brasserie,Lyon Bellecour,offices_business,45.7559244,4.8339202,346.11,Rhone-Alpes
+R002,Example Brasserie,Le Grand Réfectoire,restaurant_food,45.7587171,4.8362217,346.43,Rhone-Alpes
+R002,Example Brasserie,L'Hôtel Dieu,tourism,45.7593275,4.8361177,346.48,Rhone-Alpes
+R002,Example Brasserie,Rakwé,cafes_bars,45.7577604,4.8360408,346.73,Rhone-Alpes
+R002,Example Brasserie,Vicomte,retail,45.7555296,4.8314505,347.61,Rhone-Alpes
+R002,Example Brasserie,Cartier,retail,45.7611888,4.8343943,348.0,Rhone-Alpes
+R002,Example Brasserie,Librairie Chardiny,retail,45.7593318,4.8273934,348.17,Rhone-Alpes
+R002,Example Brasserie,Tinsels,retail,45.7555114,4.8316206,348.95,Rhone-Alpes
+R002,Example Brasserie,Palais archiépiscopal,tourism,45.7602092,4.8278653,349.05,Rhone-Alpes
+R002,Example Brasserie,Shiyo,restaurant_food,45.7583404,4.8362347,349.08,Rhone-Alpes
+R002,Example Brasserie,Le Père Penard,retail,45.7592771,4.8273564,349.73,Rhone-Alpes
+R002,Example Brasserie,Justin,cafes_bars,45.7581508,4.8362178,350.49,Rhone-Alpes
+R002,Example Brasserie,Vival,retail,45.7573482,4.8358756,350.73,Rhone-Alpes
+R002,Example Brasserie,The Kooples,retail,45.7614228,4.8339588,351.75,Rhone-Alpes
+R002,Example Brasserie,Silvera,retail,45.7578984,4.8361635,351.93,Rhone-Alpes
+R002,Example Brasserie,The North Face,retail,45.7613382,4.8341921,352.91,Rhone-Alpes
+R002,Example Brasserie,G star raw,retail,45.7616743,4.8331971,353.58,Rhone-Alpes
+R002,Example Brasserie,La Banque Postale,offices_business,45.7559011,4.8340596,353.71,Rhone-Alpes
+R002,Example Brasserie,Brioche Dorée,retail,45.7555265,4.8308606,354.15,Rhone-Alpes
+R002,Example Brasserie,Kabestan,cafes_bars,45.758533,4.8363211,354.33,Rhone-Alpes
+R002,Example Brasserie,Bellecour - A. Poncet,transport,45.7560064,4.8343187,354.53,Rhone-Alpes
+R002,Example Brasserie,Restaurant Le DipÔle,restaurant_food,45.7564828,4.8351237,355.18,Rhone-Alpes
+R002,Example Brasserie,Second Cup,cafes_bars,45.7586404,4.8363547,356.69,Rhone-Alpes
+R002,Example Brasserie,Pléthore et Balthazar,restaurant_food,45.7617697,4.8328941,357.15,Rhone-Alpes
+R002,Example Brasserie,Minéral Création,retail,45.7610997,4.8347466,357.16,Rhone-Alpes
+R002,Example Brasserie,Pharmacie de la Grande poste,healthcare,45.7555079,4.832766,357.7,Rhone-Alpes
+R002,Example Brasserie,Gang Nam,restaurant_food,45.761581,4.833704,358.46,Rhone-Alpes
+R002,Example Brasserie,Remy Challier,retail,45.7610899,4.8347893,358.5,Rhone-Alpes
+R002,Example Brasserie,Eric Kayser,retail,45.7596622,4.8273778,359.08,Rhone-Alpes
+R002,Example Brasserie,La Pharmacie,healthcare,45.757321,4.8359766,359.13,Rhone-Alpes
+R002,Example Brasserie,Le Mozzato,restaurant_food,45.7617528,4.8330834,359.25,Rhone-Alpes
+R002,Example Brasserie,Pharmacie Hôtel Dieu,healthcare,45.7600922,4.8359074,359.46,Rhone-Alpes
+R002,Example Brasserie,Dreams Donuts,restaurant_food,45.7554793,4.8308258,359.83,Rhone-Alpes
+R002,Example Brasserie,Sandro,retail,45.7615015,4.8339702,359.85,Rhone-Alpes
+R002,Example Brasserie,Les Zam Soeurs,cafes_bars,45.7591113,4.8271809,360.04,Rhone-Alpes
+R002,Example Brasserie,Bellecour Charité,transport,45.7555372,4.8330722,360.5,Rhone-Alpes
+R002,Example Brasserie,Bibliothèque du 5e Saint-Jean,leisure,45.7602208,4.8276981,361.02,Rhone-Alpes
+R002,Example Brasserie,Guyot Lyon St Antoine,retail,45.7619061,4.8319088,361.54,Rhone-Alpes
+R002,Example Brasserie,Cavavin,retail,45.7590044,4.8271376,361.9,Rhone-Alpes
+R002,Example Brasserie,Maison Fauci,retail,45.759523,4.827279,361.95,Rhone-Alpes
+R002,Example Brasserie,Café Anne,restaurant_food,45.756226,4.8286535,362.1,Rhone-Alpes
+R002,Example Brasserie,Armand Thiery,retail,45.7555026,4.830553,362.23,Rhone-Alpes
+R002,Example Brasserie,Am Pm,retail,45.7577367,4.8362416,362.45,Rhone-Alpes
+R002,Example Brasserie,Ikks,retail,45.7614476,4.8342009,363.6,Rhone-Alpes
+R002,Example Brasserie,Cabinet Dentaire EH,healthcare,45.7615472,4.8339719,364.38,Rhone-Alpes
+R002,Example Brasserie,Cité Internationale de la Gastronomie de Lyon,tourism,45.7596898,4.8362144,364.48,Rhone-Alpes
+R002,Example Brasserie,Le Palais de Saint-Jean,tourism,45.7599931,4.8274835,364.68,Rhone-Alpes
+R002,Example Brasserie,Soho Café,restaurant_food,45.7618996,4.8324722,364.8,Rhone-Alpes
+R002,Example Brasserie,Indigo,retail,45.7617182,4.8334728,365.44,Rhone-Alpes
+R002,Example Brasserie,Kwisin' du Bonheur,restaurant_food,45.7562521,4.8285415,365.86,Rhone-Alpes
+R002,Example Brasserie,grass,parks_green,45.7598436,4.8273731,366.21,Rhone-Alpes
+R002,Example Brasserie,Le Poelon,restaurant_food,45.7618208,4.8330703,366.21,Rhone-Alpes
+R002,Example Brasserie,Sézam & Co,restaurant_food,45.7619252,4.8323766,366.58,Rhone-Alpes
+R002,Example Brasserie,L’Officine,cafes_bars,45.7588461,4.8364893,367.78,Rhone-Alpes
+R002,Example Brasserie,Claudie Pierlot,retail,45.7615809,4.8339752,367.8,Rhone-Alpes
+R002,Example Brasserie,Le Comptoir des Indes,restaurant_food,45.7619467,4.832278,368.04,Rhone-Alpes
+R002,Example Brasserie,Hones Tea,cafes_bars,45.7566075,4.828037,368.2,Rhone-Alpes
+R002,Example Brasserie,Bellecour École,education,45.7553422,4.8322696,369.63,Rhone-Alpes
+R002,Example Brasserie,Officine Générale Paris 6,retail,45.7553368,4.8313375,369.66,Rhone-Alpes
+R002,Example Brasserie,La crêperie de Dédé,restaurant_food,45.7619696,4.8321824,369.84,Rhone-Alpes
+R002,Example Brasserie,France d'abord,tourism,45.7554292,4.8305479,370.21,Rhone-Alpes
+R002,Example Brasserie,Planète jeunes,retail,45.7616943,4.8337154,370.27,Rhone-Alpes
+R002,Example Brasserie,Fleur de Peau,retail,45.7612008,4.8348453,370.68,Rhone-Alpes
+R002,Example Brasserie,park,parks_green,45.7561992,4.8350037,370.86,Rhone-Alpes
+R002,Example Brasserie,park,parks_green,45.7561992,4.8350037,370.86,Rhone-Alpes
+R002,Example Brasserie,bus_stop,transport,45.7573204,4.8273863,371.18,Rhone-Alpes
+R002,Example Brasserie,atm,offices_business,45.7620005,4.8319238,372.06,Rhone-Alpes
+R002,Example Brasserie,Jacqueline Riu,retail,45.7553723,4.830767,372.4,Rhone-Alpes
+R002,Example Brasserie,Jérôme B. Fleuriste,retail,45.7608087,4.835451,373.37,Rhone-Alpes
+R002,Example Brasserie,Izipizi,retail,45.7615515,4.8342035,373.6,Rhone-Alpes
+R002,Example Brasserie,Café 203,cafes_bars,45.7588962,4.8269707,373.73,Rhone-Alpes
+R002,Example Brasserie,Bureau de poste Saint-Antoine,offices_business,45.7620189,4.8319692,374.23,Rhone-Alpes
+R002,Example Brasserie,Babouchka,retail,45.7618071,4.8334612,374.33,Rhone-Alpes
+R002,Example Brasserie,Montres And Co,retail,45.761205,4.8349259,375.11,Rhone-Alpes
+R002,Example Brasserie,Maison de la Presse,retail,45.7597199,4.827187,375.17,Rhone-Alpes
+R002,Example Brasserie,Chez Moss,restaurant_food,45.7619008,4.8330965,375.31,Rhone-Alpes
+R002,Example Brasserie,Centre lasers dermatologiques et d’esthétique médicale,healthcare,45.7600689,4.8361503,375.37,Rhone-Alpes
+R002,Example Brasserie,Terrasses Presqu'île,transport,45.7620123,4.8311871,375.87,Rhone-Alpes
+R002,Example Brasserie,Théâtre des ateliers,leisure,45.7620007,4.8324826,376.03,Rhone-Alpes
+R002,Example Brasserie,atm,offices_business,45.7583401,4.8365888,376.49,Rhone-Alpes
+R002,Example Brasserie,Terrasses Presquîle,transport,45.7620143,4.8311362,376.58,Rhone-Alpes
+R002,Example Brasserie,Grand Hôtel-Dieu,retail,45.7586965,4.8366141,376.88,Rhone-Alpes
+R002,Example Brasserie,Maison Franc,retail,45.7552742,4.8312958,376.88,Rhone-Alpes
+R002,Example Brasserie,PNY,restaurant_food,45.7619281,4.8330391,377.03,Rhone-Alpes
+R002,Example Brasserie,Devred,retail,45.7603466,4.8359742,377.38,Rhone-Alpes
+R002,Example Brasserie,Franprix,retail,45.7554753,4.8300028,378.47,Rhone-Alpes
+R002,Example Brasserie,Elena Miro,retail,45.7616029,4.8342042,378.56,Rhone-Alpes
+R002,Example Brasserie,Pain de Sucre,retail,45.7619047,4.8332476,379.13,Rhone-Alpes
+R002,Example Brasserie,Pharmacie de la Passerelle,healthcare,45.7565078,4.8279687,379.25,Rhone-Alpes
+R002,Example Brasserie,Le Penjab,restaurant_food,45.7611263,4.8283996,379.44,Rhone-Alpes
+R002,Example Brasserie,tourist_info,tourism,45.7619628,4.8329834,379.65,Rhone-Alpes
+R002,Example Brasserie,Relais Poste,offices_business,45.7596906,4.827108,380.0,Rhone-Alpes
+R002,Example Brasserie,L'atelier,retail,45.7552433,4.8312884,380.36,Rhone-Alpes
+R002,Example Brasserie,Inside,retail,45.7552699,4.8309704,380.64,Rhone-Alpes
+R002,Example Brasserie,kiosk,retail,45.7609112,4.8354609,381.35,Rhone-Alpes
+R002,Example Brasserie,Crédit Agricole,offices_business,45.7579515,4.8365706,381.49,Rhone-Alpes
+R002,Example Brasserie,Kave Home,retail,45.7576307,4.8364657,382.52,Rhone-Alpes
+R002,Example Brasserie,Brasserie des Deux Rives,restaurant_food,45.762011,4.8328621,382.63,Rhone-Alpes
+R002,Example Brasserie,Maison Sainte Blandine,leisure,45.756138,4.8283935,382.97,Rhone-Alpes
+R002,Example Brasserie,Gibert Joseph,retail,45.7569472,4.8360506,383.1,Rhone-Alpes
+R002,Example Brasserie,Chapellerie Weiss,retail,45.7612072,4.8350782,383.15,Rhone-Alpes
+R002,Example Brasserie,Fancy,retail,45.7619449,4.8332394,383.19,Rhone-Alpes
+R002,Example Brasserie,Tamaris,retail,45.7553201,4.8304686,383.51,Rhone-Alpes
+R002,Example Brasserie,"La Poste Pro, espace clients",offices_business,45.7558386,4.834635,383.86,Rhone-Alpes
+R002,Example Brasserie,De Fursac,retail,45.761744,4.8339737,383.86,Rhone-Alpes
+R002,Example Brasserie,Bellecour - A. Poncet,transport,45.755897,4.8347519,384.03,Rhone-Alpes
+R002,Example Brasserie,Hype Center,retail,45.7567708,4.8359207,384.64,Rhone-Alpes
+R002,Example Brasserie,L'Épicerie de Ginette,restaurant_food,45.7620531,4.8327376,385.17,Rhone-Alpes
+R002,Example Brasserie,Église Saint-François,tourism,45.7551866,4.8315283,385.28,Rhone-Alpes
+R002,Example Brasserie,Caisse d'Épargne,offices_business,45.7597692,4.827055,386.64,Rhone-Alpes
+R002,Example Brasserie,Le Roi Lyon,cafes_bars,45.762129,4.8320294,386.67,Rhone-Alpes
+R002,Example Brasserie,Ikks,retail,45.7619359,4.8334539,387.56,Rhone-Alpes
+R002,Example Brasserie,Monseigneur Lavarenne,tourism,45.7587781,4.8267828,387.61,Rhone-Alpes
+R002,Example Brasserie,SG,offices_business,45.7552497,4.8306418,387.8,Rhone-Alpes
+R002,Example Brasserie,Charles-Marie Widor,tourism,45.7551601,4.8316258,387.93,Rhone-Alpes
+R002,Example Brasserie,Brasserie Le Sud - Bocuse,restaurant_food,45.7563639,4.8355419,388.22,Rhone-Alpes
+R002,Example Brasserie,Jimmy Fairly,retail,45.761793,4.8339736,388.73,Rhone-Alpes
+R002,Example Brasserie,acoté,retail,45.7551618,4.8312469,389.68,Rhone-Alpes
+R002,Example Brasserie,Le Bistrot de Lyon,restaurant_food,45.7620876,4.8328125,390.1,Rhone-Alpes
+R002,Example Brasserie,La Résidence,tourism,45.7552617,4.8304349,390.46,Rhone-Alpes
+R002,Example Brasserie,Caisse d'Épargne,offices_business,45.759772,4.8269954,391.13,Rhone-Alpes
+R002,Example Brasserie,Société Générale Lyon Victor Hugo,offices_business,45.7552135,4.8306727,391.19,Rhone-Alpes
+R002,Example Brasserie,Café Mercière,restaurant_food,45.7620801,4.8329576,391.8,Rhone-Alpes
+R002,Example Brasserie,La Banque Postale,offices_business,45.7613057,4.8284443,391.81,Rhone-Alpes
+R002,Example Brasserie,Vid's coffee,cafes_bars,45.7551897,4.830791,391.89,Rhone-Alpes
+R002,Example Brasserie,La Poste Lyon Saint Jean,offices_business,45.7612644,4.8283552,393.01,Rhone-Alpes
+R002,Example Brasserie,Esperanto,restaurant_food,45.7619534,4.8336171,393.85,Rhone-Alpes
+R002,Example Brasserie,Vanessa Bruno,retail,45.7617521,4.8342425,394.43,Rhone-Alpes
+R002,Example Brasserie,Bouygues Telecom,retail,45.7606125,4.8359978,394.47,Rhone-Alpes
+R002,Example Brasserie,Make my Lemonade,retail,45.7618558,4.8339649,394.71,Rhone-Alpes
+R002,Example Brasserie,Puzzle Café,cafes_bars,45.7611223,4.8281023,395.42,Rhone-Alpes
+R002,Example Brasserie,Les Infidèles,restaurant_food,45.7621166,4.8329466,395.54,Rhone-Alpes
+R002,Example Brasserie,Hello Brooklyn,restaurant_food,45.7603015,4.8362801,395.82,Rhone-Alpes
+R002,Example Brasserie,Cinq Mains,restaurant_food,45.758934,4.8266858,396.13,Rhone-Alpes
+R002,Example Brasserie,Libertie,retail,45.7619581,4.8336933,396.53,Rhone-Alpes
+R002,Example Brasserie,grass,parks_green,45.7571031,4.836374,397.36,Rhone-Alpes
+R002,Example Brasserie,Square Charles Marie Widor,leisure,45.755074,4.8315846,397.59,Rhone-Alpes
+R002,Example Brasserie,Le Théodore,cafes_bars,45.7585277,4.8368818,397.9,Rhone-Alpes
+R002,Example Brasserie,ART Restaurant Lyon,restaurant_food,45.756741,4.8274274,398.47,Rhone-Alpes
+R002,Example Brasserie,park,parks_green,45.7560843,4.8353569,399.03,Rhone-Alpes
+R002,Example Brasserie,park,parks_green,45.7560843,4.8353569,399.03,Rhone-Alpes
+R002,Example Brasserie,Perroudon,retail,45.7597987,4.8268966,399.35,Rhone-Alpes
+R002,Example Brasserie,tourist_info,tourism,45.7578138,4.8367629,399.42,Rhone-Alpes
+R002,Example Brasserie,InterContinental Lyon - Hotel Dieu,tourism,45.7588583,4.8369033,399.99,Rhone-Alpes
+R002,Example Brasserie,grass,parks_green,45.7567619,4.8361464,400.0,Rhone-Alpes
+R002,Example Brasserie,Cokot',restaurant_food,45.7602928,4.8363602,400.91,Rhone-Alpes
+R002,Example Brasserie,Meïji Era,restaurant_food,45.7617479,4.8344194,400.92,Rhone-Alpes
+R002,Example Brasserie,grass,parks_green,45.7622712,4.8319766,402.25,Rhone-Alpes
+R002,Example Brasserie,tourist_info,tourism,45.7595045,4.8368035,402.86,Rhone-Alpes
+R002,Example Brasserie,Cordoan,retail,45.7551189,4.8305863,402.93,Rhone-Alpes
+R002,Example Brasserie,Obiit,tourism,45.7595007,4.8368167,403.75,Rhone-Alpes
+R002,Example Brasserie,Sandro,retail,45.7619503,4.8339586,403.99,Rhone-Alpes
+R002,Example Brasserie,Caravane,retail,45.7550324,4.8311736,404.59,Rhone-Alpes
+R002,Example Brasserie,grass,parks_green,45.759995,4.8269272,404.62,Rhone-Alpes
+R002,Example Brasserie,Bellecour - A. Poncet,transport,45.7558218,4.8350488,404.85,Rhone-Alpes
+R002,Example Brasserie,Art restaurant,restaurant_food,45.7567293,4.8273316,405.47,Rhone-Alpes
+R002,Example Brasserie,Vieux Lyon,transport,45.7600758,4.8269604,405.63,Rhone-Alpes
+R002,Example Brasserie,Cimetière protestant,tourism,45.759494,4.8368441,405.65,Rhone-Alpes
+R002,Example Brasserie,Pop Corn Seconde Main,retail,45.761748,4.8345538,406.4,Rhone-Alpes
+R002,Example Brasserie,Saint-James Lyon,retail,45.7621634,4.833246,406.56,Rhone-Alpes
+R002,Example Brasserie,Ikks,retail,45.7621191,4.8334491,406.64,Rhone-Alpes
+R002,Example Brasserie,Cimetière Juif,tourism,45.75949,4.8368612,406.85,Rhone-Alpes
+R002,Example Brasserie,Valege,retail,45.7551224,4.8303413,407.31,Rhone-Alpes
+R002,Example Brasserie,Jardin archéologique Girard Desargues,parks_green,45.7610251,4.8277665,407.56,Rhone-Alpes
+R002,Example Brasserie,Jardin archéologique Girard Desargues,parks_green,45.7610251,4.8277665,407.56,Rhone-Alpes
+R002,Example Brasserie,Jardin archéologique Girard Desargues,tourism,45.7610251,4.8277665,407.56,Rhone-Alpes
+R002,Example Brasserie,Dentego,healthcare,45.7605848,4.8362261,407.75,Rhone-Alpes
+R002,Example Brasserie,Bisous Trattoria,restaurant_food,45.7622602,4.8327569,408.03,Rhone-Alpes
+R002,Example Brasserie,Cimetière hospitalier,tourism,45.7594856,4.8368793,408.1,Rhone-Alpes
+R002,Example Brasserie,El Chapeau,cafes_bars,45.7617695,4.8345576,408.58,Rhone-Alpes
+R002,Example Brasserie,Optical Center,retail,45.7600551,4.8366283,408.81,Rhone-Alpes
+R002,Example Brasserie,Mikael K Designer,retail,45.7598303,4.8267809,409.0,Rhone-Alpes
+R002,Example Brasserie,My Fluffy,cafes_bars,45.7550631,4.8305569,409.48,Rhone-Alpes
+R002,Example Brasserie,Court Bouillon,restaurant_food,45.7590053,4.826521,409.59,Rhone-Alpes
+R002,Example Brasserie,grass,parks_green,45.7563831,4.8359207,409.62,Rhone-Alpes
+R002,Example Brasserie,Epona,restaurant_food,45.7588228,4.8370316,409.75,Rhone-Alpes
+R002,Example Brasserie,Bombay Palace,restaurant_food,45.7591421,4.8265385,409.97,Rhone-Alpes
+R002,Example Brasserie,Église Sainte-Croix de Lyon,tourism,45.7611054,4.8278145,410.57,Rhone-Alpes
+R002,Example Brasserie,Le Biniou,cafes_bars,45.7622666,4.8329367,411.59,Rhone-Alpes
+R002,Example Brasserie,grass,parks_green,45.7609115,4.8359732,412.2,Rhone-Alpes
+R002,Example Brasserie,Église Saint-Étienne,tourism,45.7609666,4.827618,412.34,Rhone-Alpes
+R002,Example Brasserie,Maison Standards,retail,45.7621288,4.8336554,413.09,Rhone-Alpes
+R002,Example Brasserie,Anne & Valentin,retail,45.7621834,4.8334405,413.2,Rhone-Alpes
+R002,Example Brasserie,New Delhi,restaurant_food,45.759478,4.8265793,413.47,Rhone-Alpes
+R002,Example Brasserie,Les Lunettes de Marius,retail,45.7593901,4.8265503,413.63,Rhone-Alpes
+R002,Example Brasserie,Beyasit,restaurant_food,45.7595321,4.8265941,413.73,Rhone-Alpes
+R002,Example Brasserie,Casino Shop,retail,45.7595921,4.8266153,413.76,Rhone-Alpes
+R002,Example Brasserie,viewpoint,tourism,45.7594614,4.8369653,414.03,Rhone-Alpes
+R002,Example Brasserie,Maxilivres,retail,45.7550199,4.8305283,414.66,Rhone-Alpes
+R002,Example Brasserie,CocciMarket,retail,45.7597455,4.8266652,414.67,Rhone-Alpes
+R002,Example Brasserie,La Mère Maquerelle,restaurant_food,45.762324,4.8327438,414.8,Rhone-Alpes
+R002,Example Brasserie,Maison Célestin,retail,45.7598504,4.8267,415.67,Rhone-Alpes
+R002,Example Brasserie,Crédit Agricole,offices_business,45.7601911,4.8268904,415.75,Rhone-Alpes
+R002,Example Brasserie,Histoire d'Or,retail,45.7550468,4.8303062,416.13,Rhone-Alpes
+R002,Example Brasserie,The Whisky Lodge,retail,45.7621325,4.8337532,416.23,Rhone-Alpes
+R002,Example Brasserie,Crédit Agricole,offices_business,45.7602147,4.8268891,416.92,Rhone-Alpes
+R002,Example Brasserie,Geox,retail,45.7619894,4.8342485,417.85,Rhone-Alpes
+R002,Example Brasserie,Bellecour Charité,transport,45.7549569,4.8327908,418.01,Rhone-Alpes
+R002,Example Brasserie,École primaire publique Michelet,education,45.7548959,4.8321571,418.22,Rhone-Alpes
+R002,Example Brasserie,grass,parks_green,45.7609799,4.8359999,418.5,Rhone-Alpes
+R002,Example Brasserie,Grace & Mila,retail,45.7621278,4.8338564,418.8,Rhone-Alpes
+R002,Example Brasserie,La Cabane,restaurant_food,45.7623418,4.8328845,418.88,Rhone-Alpes
+R002,Example Brasserie,Grive,restaurant_food,45.7586645,4.8263735,419.17,Rhone-Alpes
+R002,Example Brasserie,Faguo,retail,45.7622413,4.8334441,419.39,Rhone-Alpes
+R002,Example Brasserie,Aux Origines du Christianisme,tourism,45.7610287,4.8275456,421.05,Rhone-Alpes
+R002,Example Brasserie,Karamanli,restaurant_food,45.7617632,4.834879,421.81,Rhone-Alpes
+R002,Example Brasserie,Winch Café,restaurant_food,45.762391,4.8327266,421.88,Rhone-Alpes
+R002,Example Brasserie,B&B Italia,retail,45.7548804,4.8310816,422.2,Rhone-Alpes
+R002,Example Brasserie,Koi Sushi,restaurant_food,45.7549517,4.8304939,422.65,Rhone-Alpes
+R002,Example Brasserie,Lili sur les Pavés,retail,45.7548422,4.8317023,423.11,Rhone-Alpes
+R002,Example Brasserie,playground,leisure,45.7613251,4.8278861,423.17,Rhone-Alpes
+R002,Example Brasserie,grass,parks_green,45.761037,4.8360211,423.73,Rhone-Alpes
+R002,Example Brasserie,Square des Estrées,parks_green,45.761344,4.827901,423.83,Rhone-Alpes
+R002,Example Brasserie,Square des Estrées,parks_green,45.761344,4.827901,423.83,Rhone-Alpes
+R002,Example Brasserie,Bistrot des 4 Chapeaux,restaurant_food,45.7619444,4.8345301,424.08,Rhone-Alpes
+R002,Example Brasserie,Eleven Paris,retail,45.7622905,4.8334328,424.32,Rhone-Alpes
+R002,Example Brasserie,Gertrude + Gaston,retail,45.7623347,4.8332255,424.41,Rhone-Alpes
+R002,Example Brasserie,Antonio & Marco,restaurant_food,45.761766,4.834937,424.66,Rhone-Alpes
+R002,Example Brasserie,Krys,retail,45.7621482,4.8339884,424.95,Rhone-Alpes
+R002,Example Brasserie,Les Culottes Longues,cafes_bars,45.7548238,4.8317745,425.13,Rhone-Alpes
+R002,Example Brasserie,grass,parks_green,45.7624797,4.8320416,425.61,Rhone-Alpes
+R002,Example Brasserie,La Stella d'Oro,restaurant_food,45.7607304,4.8363672,425.66,Rhone-Alpes
+R002,Example Brasserie,Pasta !,restaurant_food,45.7624092,4.8328667,425.92,Rhone-Alpes
+R002,Example Brasserie,grass,parks_green,45.7600666,4.8266664,426.39,Rhone-Alpes
+R002,Example Brasserie,Les enfants terribles,restaurant_food,45.7624408,4.8327177,427.2,Rhone-Alpes
+R002,Example Brasserie,Rose and roses,restaurant_food,45.7617693,4.835006,428.1,Rhone-Alpes
+R002,Example Brasserie,Xingcha,cafes_bars,45.7549015,4.8304645,428.61,Rhone-Alpes
+R002,Example Brasserie,Baroco,retail,45.7625073,4.8321518,429.18,Rhone-Alpes
+R002,Example Brasserie,Pharmacie du Vieux-Lyon,healthcare,45.7594761,4.8263701,429.3,Rhone-Alpes
+R002,Example Brasserie,La Shisha des Gones,cafes_bars,45.7589921,4.8262476,430.62,Rhone-Alpes
+R002,Example Brasserie,The White Frog,restaurant_food,45.7619557,4.834685,431.37,Rhone-Alpes
+R002,Example Brasserie,Traboule 27 quai Saint Antoine - 58 rue Mercière,tourism,45.7625023,4.8325477,431.87,Rhone-Alpes
+R002,Example Brasserie,Le Comptoir de l’Atelier,restaurant_food,45.7624683,4.8328515,432.12,Rhone-Alpes
+R002,Example Brasserie,Les Papas Sucrés,restaurant_food,45.7547604,4.831888,432.27,Rhone-Alpes
+R002,Example Brasserie,Comptoir des Cotonniers,retail,45.7623668,4.8334278,432.28,Rhone-Alpes
+R002,Example Brasserie,AC17,retail,45.7547659,4.831233,433.54,Rhone-Alpes
+R002,Example Brasserie,United vintage,retail,45.7617892,4.8350883,433.66,Rhone-Alpes
+R002,Example Brasserie,Agnès B.,retail,45.7547761,4.8310275,434.23,Rhone-Alpes
+R002,Example Brasserie,Sebago,retail,45.7624276,4.8332232,434.31,Rhone-Alpes
+R002,Example Brasserie,Maje,retail,45.7622408,4.8339871,434.33,Rhone-Alpes
+R002,Example Brasserie,La Mère Cottivet,restaurant_food,45.7625088,4.8327023,434.44,Rhone-Alpes
+R002,Example Brasserie,tourist_info,tourism,45.7568434,4.8268079,434.6,Rhone-Alpes
+R002,Example Brasserie,playground,leisure,45.7581982,4.826205,435.2,Rhone-Alpes
+R002,Example Brasserie,Caroll,retail,45.7621678,4.8342596,435.9,Rhone-Alpes
+R002,Example Brasserie,Alice dans les Villes,leisure,45.7583993,4.8261691,435.97,Rhone-Alpes
+R002,Example Brasserie,Krys,retail,45.7548697,4.830193,437.46,Rhone-Alpes
+R002,Example Brasserie,Du côté de chez Xane,restaurant_food,45.7625672,4.8323947,437.52,Rhone-Alpes
+R002,Example Brasserie,Pimprenelle,restaurant_food,45.7620197,4.8346943,437.81,Rhone-Alpes
+R002,Example Brasserie,tourist_info,tourism,45.7601249,4.8265384,438.03,Rhone-Alpes
+R002,Example Brasserie,Jour,restaurant_food,45.7617943,4.8351819,438.49,Rhone-Alpes
+R002,Example Brasserie,Les Garçons,restaurant_food,45.7625417,4.8328323,439.83,Rhone-Alpes
+R002,Example Brasserie,Levi's,retail,45.7613935,4.8358614,440.48,Rhone-Alpes
+R002,Example Brasserie,Mémoire de Lyon La Palais Saint-Jean,tourism,45.7618331,4.8283775,440.65,Rhone-Alpes
+R002,Example Brasserie,Gustave Bistro-Apero,cafes_bars,45.7547033,4.8311956,440.74,Rhone-Alpes
+R002,Example Brasserie,Forno Nobile,restaurant_food,45.760426,4.8368415,440.98,Rhone-Alpes
+R002,Example Brasserie,Sambahia,restaurant_food,45.7588726,4.8261007,441.06,Rhone-Alpes
+R002,Example Brasserie,grass,parks_green,45.7559522,4.8359302,441.22,Rhone-Alpes
+R002,Example Brasserie,Jules,retail,45.7547824,4.8303679,443.25,Rhone-Alpes
+R002,Example Brasserie,Superdry,retail,45.7624719,4.8334341,443.58,Rhone-Alpes
+R002,Example Brasserie,Joyeux,cafes_bars,45.7621624,4.8344972,443.89,Rhone-Alpes
+R002,Example Brasserie,Bubble Stop,cafes_bars,45.7548123,4.8301676,444.14,Rhone-Alpes
+R002,Example Brasserie,Le Mercière,restaurant_food,45.7626036,4.8326655,444.36,Rhone-Alpes
+R002,Example Brasserie,Maison Pozzoli Presqu’île,retail,45.7620689,4.834741,444.36,Rhone-Alpes
+R002,Example Brasserie,Balibaris,retail,45.7622547,4.8342607,444.6,Rhone-Alpes
+R002,Example Brasserie,Jalysco,retail,45.7549751,4.8295032,444.6,Rhone-Alpes
+R002,Example Brasserie,Strip Club,cafes_bars,45.7587665,4.8260433,445.02,Rhone-Alpes
+R002,Example Brasserie,entre[vues],retail,45.7546631,4.8311729,445.36,Rhone-Alpes
+R002,Example Brasserie,Place de la République,transport,45.7611937,4.8361982,445.38,Rhone-Alpes
+R002,Example Brasserie,Façade Café,cafes_bars,45.7625967,4.8328151,445.59,Rhone-Alpes
+R002,Example Brasserie,Brasserie le Five,restaurant_food,45.7598351,4.8262868,445.71,Rhone-Alpes
+R002,Example Brasserie,memorial,tourism,45.7551335,4.828993,446.25,Rhone-Alpes
+R002,Example Brasserie,Le Café du Marché,restaurant_food,45.7626646,4.8321519,446.61,Rhone-Alpes
+R002,Example Brasserie,Pyrenex,retail,45.7625456,4.8332249,447.01,Rhone-Alpes
+R002,Example Brasserie,Musée des soieries Brochier,tourism,45.7597657,4.8372966,447.34,Rhone-Alpes
+R002,Example Brasserie,Sala,transport,45.7567066,4.8267184,447.91,Rhone-Alpes
+R002,Example Brasserie,Tata Mona,cafes_bars,45.7589336,4.8260156,448.08,Rhone-Alpes
+R002,Example Brasserie,tourist_info,tourism,45.7580908,4.8260574,448.1,Rhone-Alpes
+R002,Example Brasserie,Maison Terrasson,retail,45.7548774,4.8297205,448.32,Rhone-Alpes
+R002,Example Brasserie,Terra d'Italia,restaurant_food,45.7618699,4.8352532,448.52,Rhone-Alpes
+R002,Example Brasserie,L'Atelier d'Amaya,retail,45.761493,4.8358693,448.63,Rhone-Alpes
+R002,Example Brasserie,Comptoir de la Ficelle,cafes_bars,45.7601812,4.8264198,448.93,Rhone-Alpes
+R002,Example Brasserie,Agnès B. homme,retail,45.7546476,4.8309714,448.96,Rhone-Alpes
+R002,Example Brasserie,Café de la Cathédrale,cafes_bars,45.7611181,4.8271752,449.82,Rhone-Alpes
+R002,Example Brasserie,Crazy Salmon,restaurant_food,45.7626599,4.8326549,450.41,Rhone-Alpes
+R002,Example Brasserie,Little Italy,restaurant_food,45.7558941,4.8274795,452.58,Rhone-Alpes
+R002,Example Brasserie,La Piazzetta,restaurant_food,45.7582362,4.8259692,452.96,Rhone-Alpes
+R002,Example Brasserie,Carlton Lyon - MGallery,tourism,45.7610252,4.8365097,453.23,Rhone-Alpes
+R002,Example Brasserie,bonny,retail,45.7545945,4.8311361,453.24,Rhone-Alpes
+R002,Example Brasserie,Pluie d'étoiles bijoux,retail,45.76227,4.8344683,453.38,Rhone-Alpes
+R002,Example Brasserie,Primatiale Saint-Jean-Baptiste Cathédrale de Lyon,tourism,45.7609048,4.8269002,453.48,Rhone-Alpes
+R002,Example Brasserie,Sarah Pacini,retail,45.7626108,4.8332117,453.76,Rhone-Alpes
+R002,Example Brasserie,Courir,retail,45.7618035,4.8354868,454.02,Rhone-Alpes
+R002,Example Brasserie,Kanopee,retail,45.7547287,4.8301137,454.22,Rhone-Alpes
+R002,Example Brasserie,Mercure Lyon Centre Plaza République,tourism,45.7607241,4.8368045,454.24,Rhone-Alpes
+R002,Example Brasserie,Contrast,cafes_bars,45.7619344,4.8352569,454.42,Rhone-Alpes
+R002,Example Brasserie,Burgundy by Matthieu,restaurant_food,45.7627409,4.8321615,455.12,Rhone-Alpes
+R002,Example Brasserie,Betty’s Bar,cafes_bars,45.7598043,4.8261387,455.75,Rhone-Alpes
+R002,Example Brasserie,Junk,restaurant_food,45.7620754,4.8350054,456.0,Rhone-Alpes
+R002,Example Brasserie,memorial,tourism,45.75505,4.8289417,456.29,Rhone-Alpes
+R002,Example Brasserie,Le Tergui,cafes_bars,45.7585496,4.8258967,456.38,Rhone-Alpes
+R002,Example Brasserie,Monop',retail,45.7546684,4.8303181,456.48,Rhone-Alpes
+R002,Example Brasserie,Plaque comémorative Georges Trévoux,tourism,45.7551119,4.8287789,456.58,Rhone-Alpes
+R002,Example Brasserie,Le Layon,restaurant_food,45.7627216,4.8326501,457.13,Rhone-Alpes
+R002,Example Brasserie,Pont Guillotière - Rive Droite,transport,45.7596617,4.8374707,457.39,Rhone-Alpes
+R002,Example Brasserie,Café Luna,cafes_bars,45.7587057,4.8258718,458.21,Rhone-Alpes
+R002,Example Brasserie,Tommy Hilfiger,retail,45.7626618,4.8332027,459.08,Rhone-Alpes
+R002,Example Brasserie,Souvenirs de Lyon I love Lyon,retail,45.7612011,4.827116,459.11,Rhone-Alpes
+R002,Example Brasserie,Tezenis,retail,45.7616383,4.835865,459.89,Rhone-Alpes
+R002,Example Brasserie,Caffe Nobile,cafes_bars,45.7545281,4.8323151,459.95,Rhone-Alpes
+R002,Example Brasserie,Zadig & Voltaire,retail,45.7624072,4.8342714,460.25,Rhone-Alpes
+R002,Example Brasserie,Le roi falafel,restaurant_food,45.761994,4.835269,460.3,Rhone-Alpes
+R002,Example Brasserie,Cuisiné,restaurant_food,45.7620799,4.8351053,460.74,Rhone-Alpes
+R002,Example Brasserie,Croq' Saint-Jean,restaurant_food,45.7612435,4.8271345,460.9,Rhone-Alpes
+R002,Example Brasserie,Katimavik,restaurant_food,45.7597904,4.8260458,462.26,Rhone-Alpes
+R002,Example Brasserie,Mes Demoiselles,retail,45.7622913,4.8346543,462.32,Rhone-Alpes
+R002,Example Brasserie,Smoké & Fries,restaurant_food,45.7621727,4.8349478,462.63,Rhone-Alpes
+R002,Example Brasserie,Toasty Poké,restaurant_food,45.7620318,4.8352495,462.81,Rhone-Alpes
+R002,Example Brasserie,Peshawar,restaurant_food,45.7586109,4.8258078,463.17,Rhone-Alpes
+R002,Example Brasserie,Léon de Bruxelles,restaurant_food,45.7627589,4.8328124,463.27,Rhone-Alpes
+R002,Example Brasserie,Palais de Justice Historique de Lyon,offices_business,45.7618946,4.8280102,463.57,Rhone-Alpes
+R002,Example Brasserie,Brasserie Gabriel,restaurant_food,45.7611609,4.8269901,464.16,Rhone-Alpes
+R002,Example Brasserie,Cyrillus,retail,45.762529,4.8339991,464.22,Rhone-Alpes
+R002,Example Brasserie,Garden Bistro,restaurant_food,45.7627933,4.8326358,464.84,Rhone-Alpes
+R002,Example Brasserie,La Route des Indes,retail,45.7613421,4.8271826,464.94,Rhone-Alpes
+R002,Example Brasserie,Pub Danois,cafes_bars,45.7622544,4.8286874,466.16,Rhone-Alpes
+R002,Example Brasserie,cafe Lisboa,restaurant_food,45.7623361,4.834651,466.55,Rhone-Alpes
+R002,Example Brasserie,Pont Guillotière - Rive Droite,transport,45.7590972,4.8377414,467.1,Rhone-Alpes
+R002,Example Brasserie,Siam Thaï food,restaurant_food,45.7597841,4.8259779,467.15,Rhone-Alpes
+R002,Example Brasserie,Kaïa,restaurant_food,45.7609652,4.8367925,467.6,Rhone-Alpes
+R002,Example Brasserie,Maison Antoine,retail,45.7544731,4.8325116,467.68,Rhone-Alpes
+R002,Example Brasserie,On Air,leisure,45.761433,4.8362867,467.82,Rhone-Alpes
+R002,Example Brasserie,Stile Italiano,restaurant_food,45.7545122,4.8306397,467.99,Rhone-Alpes
+R002,Example Brasserie,Auberge Le Rabelais,restaurant_food,45.761411,4.8272141,468.04,Rhone-Alpes
+R002,Example Brasserie,Uniqlo,retail,45.7612361,4.8365335,468.7,Rhone-Alpes
+R002,Example Brasserie,Durden Café,cafes_bars,45.7558539,4.8272418,469.29,Rhone-Alpes
+R002,Example Brasserie,Nataly's café,cafes_bars,45.7612806,4.8270358,469.47,Rhone-Alpes
+R002,Example Brasserie,LCL,offices_business,45.7546018,4.8300052,470.14,Rhone-Alpes
+R002,Example Brasserie,Tupin,transport,45.7627681,4.8332424,471.28,Rhone-Alpes
+R002,Example Brasserie,Le Boui-Boui,cafes_bars,45.7597083,4.8258814,472.22,Rhone-Alpes
+R002,Example Brasserie,Hôtel d'Estaing,tourism,45.7615067,4.8272594,472.45,Rhone-Alpes
+R002,Example Brasserie,Mogu,retail,45.7544112,4.832252,472.46,Rhone-Alpes
+R002,Example Brasserie,Place Paul Duquaire,transport,45.7623816,4.8288234,473.14,Rhone-Alpes
+R002,Example Brasserie,Aigle,retail,45.7626225,4.8340058,474.05,Rhone-Alpes
+R002,Example Brasserie,Kaffee Berlin Cordeliers,restaurant_food,45.7628138,4.833125,474.09,Rhone-Alpes
+R002,Example Brasserie,Look Bar,cafes_bars,45.7622831,4.8285561,474.19,Rhone-Alpes
+R002,Example Brasserie,memorial,tourism,45.7544093,4.8310012,474.89,Rhone-Alpes
+R002,Example Brasserie,Pandora,retail,45.7618,4.8359019,474.94,Rhone-Alpes
+R002,Example Brasserie,Nosch Le Comptoir,cafes_bars,45.7621882,4.835204,475.0,Rhone-Alpes
+R002,Example Brasserie,Science Expériences,tourism,45.7616492,4.8361288,475.17,Rhone-Alpes
+R002,Example Brasserie,James Joyce,cafes_bars,45.7614241,4.8271081,475.24,Rhone-Alpes
+R002,Example Brasserie,L'Auberge des Canuts,restaurant_food,45.7611743,4.8268265,475.26,Rhone-Alpes
+R002,Example Brasserie,Lycée professionnel privé Saint-Marc,education,45.755064,4.8284174,475.94,Rhone-Alpes
+R002,Example Brasserie,grass,parks_green,45.7550378,4.8350588,476.03,Rhone-Alpes
+R002,Example Brasserie,La stazione,restaurant_food,45.7592855,4.8257074,476.17,Rhone-Alpes
+R002,Example Brasserie,Les Écoles Peyrefitte,education,45.7559087,4.8270381,477.37,Rhone-Alpes
+R002,Example Brasserie,The Nook,cafes_bars,45.7596931,4.8258061,477.48,Rhone-Alpes
+R002,Example Brasserie,Baobab collection,retail,45.762464,4.8346228,478.03,Rhone-Alpes
+R002,Example Brasserie,Crêperie bretonne,restaurant_food,45.75976,4.8258208,478.23,Rhone-Alpes
+R002,Example Brasserie,Souvenirs de Saint-Jean,retail,45.7611738,4.8267751,478.46,Rhone-Alpes
+R002,Example Brasserie,Angelo,restaurant_food,45.7607301,4.8371591,478.53,Rhone-Alpes
+R002,Example Brasserie,My Little Warung,restaurant_food,45.7629204,4.8326107,478.54,Rhone-Alpes
+R002,Example Brasserie,Le Corner,restaurant_food,45.7543756,4.8310001,478.62,Rhone-Alpes
+R002,Example Brasserie,Le Corner,restaurant_food,45.7543718,4.8310447,478.62,Rhone-Alpes
+R002,Example Brasserie,Princesse tam.tam,retail,45.7628096,4.8333911,478.67,Rhone-Alpes
+R002,Example Brasserie,As de pizz,restaurant_food,45.762412,4.8287412,479.2,Rhone-Alpes
+R002,Example Brasserie,Saint-Georges,transport,45.7575395,4.8258092,479.24,Rhone-Alpes
+R002,Example Brasserie,Dr. Martens,retail,45.7615307,4.8363595,479.25,Rhone-Alpes
+R002,Example Brasserie,Le Petit Marché Sainte-Hélène,retail,45.7544306,4.8304809,479.32,Rhone-Alpes
+R002,Example Brasserie,Boscolo Grand Hôtel,tourism,45.7607688,4.8371563,480.43,Rhone-Alpes
+R002,Example Brasserie,U Express,retail,45.7602741,4.8374963,480.47,Rhone-Alpes
+R002,Example Brasserie,Du Pareil au Même,retail,45.7545096,4.8299547,481.08,Rhone-Alpes
+R002,Example Brasserie,Vieux Lyon - Cathédrale Saint-Jean,transport,45.7601722,4.8259644,481.53,Rhone-Alpes
+R002,Example Brasserie,Nosch Le Restaurant,restaurant_food,45.7622582,4.8352069,481.57,Rhone-Alpes
+R002,Example Brasserie,Vieux Lyon - Cathédrale Saint-Jean,transport,45.7599858,4.8258676,481.83,Rhone-Alpes
+R002,Example Brasserie,Totem,retail,45.7543365,4.8324308,482.02,Rhone-Alpes
+R002,Example Brasserie,Jonak,retail,45.7627048,4.8340192,482.94,Rhone-Alpes
+R002,Example Brasserie,MOS Mercière,cafes_bars,45.7629433,4.8327947,483.21,Rhone-Alpes
+R002,Example Brasserie,NONO Sandwicherie,restaurant_food,45.7543109,4.832234,483.45,Rhone-Alpes
+R002,Example Brasserie,Zelys,retail,45.7617678,4.8361223,484.13,Rhone-Alpes
+R002,Example Brasserie,Fiston,restaurant_food,45.7629764,4.8326084,484.67,Rhone-Alpes
+R002,Example Brasserie,Plein Sud,cafes_bars,45.7629309,4.8329968,484.71,Rhone-Alpes
+R002,Example Brasserie,Jacadi,retail,45.7626439,4.8342956,484.95,Rhone-Alpes
+R002,Example Brasserie,La Linotte,cafes_bars,45.754348,4.83071,484.96,Rhone-Alpes
+R002,Example Brasserie,Crêperie de Guignol,restaurant_food,45.7592477,4.8255806,485.33,Rhone-Alpes
+R002,Example Brasserie,Les Évadés,restaurant_food,45.7623232,4.8283698,485.69,Rhone-Alpes
+R002,Example Brasserie,La Palmeraie,restaurant_food,45.7544208,4.8301599,486.18,Rhone-Alpes
+R002,Example Brasserie,Restaurant Nouyeah,restaurant_food,45.7629343,4.8330772,486.35,Rhone-Alpes
+R002,Example Brasserie,Flam's Lyon,restaurant_food,45.7628507,4.8335475,486.4,Rhone-Alpes
+R002,Example Brasserie,Le Souk de Saint-Georges,retail,45.7579883,4.8255723,487.06,Rhone-Alpes
+R002,Example Brasserie,Lullli,retail,45.7625565,4.8346207,487.08,Rhone-Alpes
+R002,Example Brasserie,Les Petites Cantines Vieux Lyon,restaurant_food,45.7587386,4.8254972,487.38,Rhone-Alpes
+R002,Example Brasserie,Soierie Saint-Georges,retail,45.7596489,4.8256597,487.39,Rhone-Alpes
+R002,Example Brasserie,Les 3 dômes,restaurant_food,45.7545515,4.8340085,487.59,Rhone-Alpes
+R002,Example Brasserie,Princesse Ficelle,retail,45.7630408,4.8321627,488.35,Rhone-Alpes
+R002,Example Brasserie,Italy design,retail,45.7542647,4.8321997,488.38,Rhone-Alpes
+R002,Example Brasserie,Chez Carlo,restaurant_food,45.7623423,4.8351927,488.76,Rhone-Alpes
+R002,Example Brasserie,Guy & Sons,restaurant_food,45.7628559,4.8336325,488.87,Rhone-Alpes
+R002,Example Brasserie,Passerelle Saint Georges,tourism,45.7573515,4.8257572,488.9,Rhone-Alpes
+R002,Example Brasserie,Nihon Sushi,restaurant_food,45.761775,4.8362112,489.56,Rhone-Alpes
+R002,Example Brasserie,cafe,cafes_bars,45.7594881,4.8255764,490.01,Rhone-Alpes
+R002,Example Brasserie,newsagent,retail,45.7594881,4.8255764,490.01,Rhone-Alpes
+R002,Example Brasserie,Du Pareil au Même,retail,45.76164,4.8364069,490.14,Rhone-Alpes
+R002,Example Brasserie,La Galacia,cafes_bars,45.7630275,4.8326011,490.22,Rhone-Alpes
+R002,Example Brasserie,Brontie,retail,45.7551896,4.8278528,490.28,Rhone-Alpes
+R002,Example Brasserie,Pâtisserie Corret,retail,45.7581338,4.8254965,490.73,Rhone-Alpes
+R002,Example Brasserie,Oaï Resto Bar,cafes_bars,45.7595307,4.8255715,491.3,Rhone-Alpes
+R002,Example Brasserie,Collège privé Aux Lazaristes,education,45.7607725,4.8262171,491.42,Rhone-Alpes
+R002,Example Brasserie,Lounge & Loge,cafes_bars,45.7589742,4.82546,491.48,Rhone-Alpes
+R002,Example Brasserie,Les petits joueurs,cafes_bars,45.7590777,4.8254627,492.24,Rhone-Alpes
+R002,Example Brasserie,Le Quai 19,cafes_bars,45.763077,4.8321849,492.48,Rhone-Alpes
+R002,Example Brasserie,Pimkie,retail,45.7622187,4.8355349,492.65,Rhone-Alpes
+R002,Example Brasserie,Cécile Crepellière,retail,45.7597829,4.8256329,493.0,Rhone-Alpes
+R002,Example Brasserie,Suncoo Paris,retail,45.762977,4.8332001,493.06,Rhone-Alpes
+R002,Example Brasserie,Crèche Collective Municipale Grolée,education,45.7604892,4.8375408,493.07,Rhone-Alpes
+R002,Example Brasserie,Les Filles en ville,retail,45.7544058,4.8298934,493.5,Rhone-Alpes
+R002,Example Brasserie,Tiara Milo,retail,45.7542614,4.8307789,493.58,Rhone-Alpes
+R002,Example Brasserie,Stella Forest,retail,45.7629534,4.8333943,494.16,Rhone-Alpes
+R002,Example Brasserie,Librairie Cadence,retail,45.761811,4.8272846,494.38,Rhone-Alpes
+R002,Example Brasserie,Le Qu4Tre,cafes_bars,45.7627084,4.8343952,494.66,Rhone-Alpes
+R002,Example Brasserie,Arsëne,restaurant_food,45.7555596,4.8271824,494.86,Rhone-Alpes
+R002,Example Brasserie,Chez Carlo,restaurant_food,45.7624125,4.8351883,495.14,Rhone-Alpes
+R002,Example Brasserie,Figlia,restaurant_food,45.763073,4.8325943,495.16,Rhone-Alpes
+R002,Example Brasserie,L'alchimiste,restaurant_food,45.759326,4.8254589,495.94,Rhone-Alpes
+R002,Example Brasserie,Gérard Desargues,tourism,45.762395,4.8282749,496.4,Rhone-Alpes
+R002,Example Brasserie,Rue Tres Monnoyes,tourism,45.7623572,4.8281899,496.56,Rhone-Alpes
+R002,Example Brasserie,La Cuisinerie,restaurant_food,45.758701,4.8253723,497.03,Rhone-Alpes
+R002,Example Brasserie,Antic Wine,retail,45.7623552,4.8281721,497.15,Rhone-Alpes
+R002,Example Brasserie,Monsieur Kim,restaurant_food,45.7596354,4.8255225,497.45,Rhone-Alpes
+R002,Example Brasserie,Antoine Vollon,transport,45.7554498,4.8272896,497.53,Rhone-Alpes
+R002,Example Brasserie,Spode,retail,45.7629533,4.8335605,497.61,Rhone-Alpes
+R002,Example Brasserie,Blush,retail,45.7626784,4.8345883,498.05,Rhone-Alpes
+R002,Example Brasserie,Seek & Find(e),retail,45.7595867,4.8254984,498.13,Rhone-Alpes
+R002,Example Brasserie,Pralus La Boulangerie,retail,45.7631305,4.8321716,498.34,Rhone-Alpes
+R002,Example Brasserie,Café restaurant du Soleil,cafes_bars,45.7593754,4.825438,498.4,Rhone-Alpes
+R002,Example Brasserie,Café Thomassin,cafes_bars,45.7617876,4.8363583,498.67,Rhone-Alpes
+R002,Example Brasserie,Musée Cinéma & Miniature,tourism,45.7618753,4.8272985,498.72,Rhone-Alpes
+R002,Example Brasserie,Addenda Espace Image,retail,45.7616441,4.8269781,498.91,Rhone-Alpes
+R002,Example Brasserie,Sofitel,tourism,45.7544834,4.8341639,499.05,Rhone-Alpes
+R002,Example Brasserie,Imohtep Bar,cafes_bars,45.7585864,4.8253433,499.31,Rhone-Alpes
+R002,Example Brasserie,Lycée général privé Saint-Marc,education,45.7546629,4.828798,499.48,Rhone-Alpes
+R002,Example Brasserie,Bijouterie fine,retail,45.7583559,4.8253524,499.63,Rhone-Alpes
+R002,Example Brasserie,RougeGorge,retail,45.7543509,4.8298668,499.94,Rhone-Alpes
+R002,Example Brasserie,Chez Fyfy Mercière,restaurant_food,45.7631052,4.8327689,500.64,Rhone-Alpes
+R002,Example Brasserie,playground,leisure,45.7578289,4.8254325,500.73,Rhone-Alpes
+R002,Example Brasserie,NV Gallery,retail,45.7611576,4.8371291,501.21,Rhone-Alpes
+R002,Example Brasserie,Bijou Brigitte,retail,45.7623087,4.835552,501.5,Rhone-Alpes
+R002,Example Brasserie,U Express,retail,45.7541542,4.8323559,501.59,Rhone-Alpes
+R002,Example Brasserie,O-Berny,restaurant_food,45.7541341,4.8316922,501.75,Rhone-Alpes
+R002,Example Brasserie,École primaire privée Saint-Jean,education,45.7608015,4.826085,501.98,Rhone-Alpes
+R002,Example Brasserie,Cabinet d'orthodontie Chantal Malins,healthcare,45.7629622,4.8337161,502.08,Rhone-Alpes
+R002,Example Brasserie,Kabaya,retail,45.7629635,4.8337347,502.66,Rhone-Alpes
+R002,Example Brasserie,Hero Seven,retail,45.7630387,4.8333811,503.06,Rhone-Alpes
+R002,Example Brasserie,Polo Ralph Lauren,retail,45.7630858,4.8331713,504.35,Rhone-Alpes
+R002,Example Brasserie,Gabor,retail,45.762847,4.8343019,505.84,Rhone-Alpes
+R002,Example Brasserie,Les Petits Siamois,restaurant_food,45.7625352,4.8351683,505.87,Rhone-Alpes
+R002,Example Brasserie,Au Vieux Marin,retail,45.7541015,4.8320912,505.97,Rhone-Alpes
+R002,Example Brasserie,La Maison de Guignol,leisure,45.7594275,4.8253441,506.56,Rhone-Alpes
+R002,Example Brasserie,Pere & Fish,restaurant_food,45.7631613,4.8327516,506.59,Rhone-Alpes

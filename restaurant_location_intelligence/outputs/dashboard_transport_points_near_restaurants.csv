@@ -1,0 +1,287 @@
+restaurant_id,restaurant_name,stop_id,stop_name,latitude,longitude,distance_m,source_name
+R001,Example Bistro,IDFM:28265,Opéra - 4 Septembre,48.8696742,2.3325695,129.03,idfm_gtfs
+R001,Example Bistro,IDFM:29437,Opéra - 4 Septembre,48.8698643,2.3327852,154.47,idfm_gtfs
+R001,Example Bistro,IDFM:25413,Opéra - Rue de la Paix,48.8704425,2.3316463,165.67,idfm_gtfs
+R001,Example Bistro,IDFM:22381,Opéra,48.870303,2.3324388,174.03,idfm_gtfs
+R001,Example Bistro,IDFM:463245,Opéra,48.8703263,2.3325721,181.64,idfm_gtfs
+R001,Example Bistro,IDFM:23470,Capucines - Caumartin,48.8702685,2.3294809,187.71,idfm_gtfs
+R001,Example Bistro,IDFM:22195,Opéra,48.8705981,2.3321351,192.97,idfm_gtfs
+R001,Example Bistro,IDFM:36556,Petits Champs - Danielle Casanova,48.8682045,2.3335017,193.32,idfm_gtfs
+R001,Example Bistro,IDFM:23460,Capucines - Caumartin,48.8699869,2.3289801,194.04,idfm_gtfs
+R001,Example Bistro,IDFM:27316,Opéra - 4 Septembre,48.8701721,2.3331494,197.02,idfm_gtfs
+R001,Example Bistro,IDFM:463244,Opéra,48.8706653,2.3320941,198.85,idfm_gtfs
+R001,Example Bistro,IDFM:20100,Opéra,48.8712146,2.3314046,248.18,idfm_gtfs
+R001,Example Bistro,IDFM:25390,Opéra,48.8708824,2.333113,255.07,idfm_gtfs
+R001,Example Bistro,IDFM:28558,Opéra,48.8713568,2.3311029,263.31,idfm_gtfs
+R001,Example Bistro,IDFM:22030,Opéra,48.8714374,2.3310473,272.36,idfm_gtfs
+R001,Example Bistro,IDFM:37355,Opéra,48.8714481,2.3313471,273.82,idfm_gtfs
+R001,Example Bistro,IDFM:463246,Opéra,48.8715098,2.331129,280.31,idfm_gtfs
+R001,Example Bistro,IDFM:480944,Opéra,48.8713921,2.3325884,287.29,idfm_gtfs
+R001,Example Bistro,IDFM:40819,Pyramides,48.8669574,2.3340357,309.59,idfm_gtfs
+R001,Example Bistro,IDFM:27070,Pyramides,48.8668126,2.333874,313.84,idfm_gtfs
+R001,Example Bistro,IDFM:30010,Opéra,48.8716714,2.3326803,318.69,idfm_gtfs
+R001,Example Bistro,IDFM:34165,Opéra - Rue Halevy,48.8717977,2.3327468,333.56,idfm_gtfs
+R001,Example Bistro,IDFM:22194,Madeleine,48.8695656,2.3260272,381.22,idfm_gtfs
+R001,Example Bistro,IDFM:37115,Auber,48.8723028,2.3297955,381.64,idfm_gtfs
+R001,Example Bistro,IDFM:22024,Quatre Septembre,48.8695959,2.3362786,382.22,idfm_gtfs
+R001,Example Bistro,IDFM:462989,Quatre Septembre,48.8696591,2.3363187,386.41,idfm_gtfs
+R001,Example Bistro,IDFM:463063,Madeleine,48.8696462,2.3259703,386.93,idfm_gtfs
+R001,Example Bistro,IDFM:9118,Auber,48.8723009,2.3294547,388.7,idfm_gtfs
+R001,Example Bistro,IDFM:monomodalStopPlace:45873,Auber,48.8723488,2.3296591,389.28,idfm_gtfs
+R001,Example Bistro,IDFM:26771,Madeleine,48.8694472,2.3257561,398.94,idfm_gtfs
+R001,Example Bistro,IDFM:474138,Choiseul,48.8711118,2.335564,400.7,idfm_gtfs
+R001,Example Bistro,IDFM:39325,Opéra - Scribe,48.8725875,2.3308553,400.73,idfm_gtfs
+R001,Example Bistro,IDFM:28266,Pyramides,48.8660243,2.334443,408.69,idfm_gtfs
+R001,Example Bistro,IDFM:28672,Sainte-Anne - Petits Champs,48.8671391,2.3359828,409.88,idfm_gtfs
+R001,Example Bistro,IDFM:463283,Pyramides,48.8658301,2.3342921,420.13,idfm_gtfs
+R001,Example Bistro,IDFM:22375,Pyramides,48.8658803,2.3344175,420.65,idfm_gtfs
+R001,Example Bistro,IDFM:463064,Madeleine,48.8706305,2.3258757,427.79,idfm_gtfs
+R001,Example Bistro,IDFM:21961,Madeleine,48.8705447,2.32581,428.21,idfm_gtfs
+R001,Example Bistro,IDFM:30130,Gluck - Haussmann,48.8728449,2.3318472,431.8,idfm_gtfs
+R001,Example Bistro,IDFM:8413,Madeleine,48.8701288,2.3254201,439.01,idfm_gtfs
+R001,Example Bistro,IDFM:21960,Pyramides,48.8657555,2.3346236,440.69,idfm_gtfs
+R001,Example Bistro,IDFM:463284,Pyramides,48.8658056,2.3347388,441.15,idfm_gtfs
+R001,Example Bistro,IDFM:463081,Madeleine,48.8700329,2.3251699,453.77,idfm_gtfs
+R001,Example Bistro,IDFM:27317,Choiseul,48.8714302,2.3362144,460.1,idfm_gtfs
+R001,Example Bistro,IDFM:21965,Madeleine,48.8700547,2.3250393,463.65,idfm_gtfs
+R001,Example Bistro,IDFM:463144,Chaussée d'Antin - La Fayette,48.8728072,2.3339705,472.3,idfm_gtfs
+R001,Example Bistro,IDFM:40517,Chaussée d'Antin,48.872954,2.3336864,478.55,idfm_gtfs
+R001,Example Bistro,IDFM:21932,Chaussée d'Antin - La Fayette,48.8728839,2.3340008,480.94,idfm_gtfs
+R001,Example Bistro,IDFM:8315,Castiglione,48.8654704,2.3270617,492.98,idfm_gtfs
+R001,Example Bistro,IDFM:22075,Tuileries,48.8647354,2.3291023,496.26,idfm_gtfs
+R001,Example Bistro,IDFM:23481,Chaussée d'Antin,48.8731342,2.3337386,498.51,idfm_gtfs
+R001,Example Bistro,IDFM:22388,Chaussée d'Antin - La Fayette,48.8731342,2.3337386,498.51,idfm_gtfs
+R001,Example Bistro,IDFM:474144,Auber,48.8734461,2.329999,502.75,idfm_gtfs
+R001,Example Bistro,IDFM:463145,Chaussée d'Antin - La Fayette,48.8732013,2.3336696,503.53,idfm_gtfs
+R001,Example Bistro,IDFM:27320,Richelieu - 4 Septembre,48.869201,2.3380423,506.14,idfm_gtfs
+R001,Example Bistro,IDFM:463041,Tuileries,48.8646452,2.3290489,507.01,idfm_gtfs
+R001,Example Bistro,IDFM:28674,Bibliothèque Nationale,48.8677878,2.3378285,507.8,idfm_gtfs
+R001,Example Bistro,IDFM:22994,Pyramides - Saint-Honoré,48.8643593,2.3326104,525.83,idfm_gtfs
+R001,Example Bistro,IDFM:22749,Havre - Haussmann,48.8732093,2.3278615,527.65,idfm_gtfs
+R001,Example Bistro,IDFM:28407,Havre - Haussmann,48.8732979,2.3276286,544.33,idfm_gtfs
+R001,Example Bistro,IDFM:37524,Havre - Haussmann,48.8734338,2.3278041,551.83,idfm_gtfs
+R001,Example Bistro,IDFM:29431,Bibliothèque Nationale,48.8665915,2.3377892,555.23,idfm_gtfs
+R001,Example Bistro,IDFM:24703,Pyramides - Tuileries,48.863994,2.3316063,556.43,idfm_gtfs
+R001,Example Bistro,IDFM:36740,Madeleine,48.8702359,2.3236873,564.71,idfm_gtfs
+R001,Example Bistro,IDFM:21906,Havre-Caumartin,48.8734678,2.3274628,566.73,idfm_gtfs
+R001,Example Bistro,IDFM:22721,Havre - Haussmann,48.8732943,2.3269879,567.8,idfm_gtfs
+R001,Example Bistro,IDFM:18715,Madeleine,48.869569,2.3234369,569.46,idfm_gtfs
+R001,Example Bistro,IDFM:40818,Haussmann - Mogador,48.8741103,2.3313674,569.69,idfm_gtfs
+R001,Example Bistro,IDFM:463189,Havre-Caumartin,48.8735493,2.3275585,571.44,idfm_gtfs
+R001,Example Bistro,IDFM:463150,Concorde,48.866167,2.3245853,574.79,idfm_gtfs
+R001,Example Bistro,IDFM:28560,Havre - Caumartin,48.8737315,2.3279775,576.42,idfm_gtfs
+R001,Example Bistro,IDFM:21926,Havre-Caumartin,48.8736668,2.3276511,580.02,idfm_gtfs
+R001,Example Bistro,IDFM:22085,Concorde,48.8661127,2.3245315,581.4,idfm_gtfs
+R001,Example Bistro,IDFM:22719,Havre - Haussmann,48.8733737,2.3267142,586.17,idfm_gtfs
+R001,Example Bistro,IDFM:463188,Havre-Caumartin,48.8737568,2.3276772,588.19,idfm_gtfs
+R001,Example Bistro,IDFM:26766,Richelieu - 4 Septembre,48.8700879,2.3390398,591.52,idfm_gtfs
+R001,Example Bistro,IDFM:36739,Palais Royal - Comédie Française,48.8642746,2.3351605,601.14,idfm_gtfs
+R001,Example Bistro,IDFM:27071,Palais Royal - Comédie Française,48.8640936,2.3349584,611.86,idfm_gtfs
+R001,Example Bistro,IDFM:463037,Richelieu - Drouot,48.8716405,2.3384604,611.96,idfm_gtfs
+R001,Example Bistro,IDFM:22196,Richelieu - Drouot,48.8717392,2.338419,614.69,idfm_gtfs
+R001,Example Bistro,IDFM:491486,Chaussée d'Antin,48.8744677,2.3325626,617.96,idfm_gtfs
+R001,Example Bistro,IDFM:491712,Le Peletier - Haussmann,48.8723933,2.3379744,627.61,idfm_gtfs
+R001,Example Bistro,IDFM:42045,Richelieu - Drouot,48.871858,2.3387583,642.85,idfm_gtfs
+R001,Example Bistro,IDFM:21921,Richelieu - Drouot,48.8721359,2.3385912,648.37,idfm_gtfs
+R001,Example Bistro,IDFM:28540,Rome - Haussmann,48.8739382,2.3263387,653.77,idfm_gtfs
+R001,Example Bistro,IDFM:463036,Richelieu - Drouot,48.8722394,2.3386164,656.2,idfm_gtfs
+R001,Example Bistro,IDFM:8316,Concorde - Royale,48.8672438,2.3225811,657.87,idfm_gtfs
+R001,Example Bistro,IDFM:22057,Concorde,48.86615,2.3231814,664.35,idfm_gtfs
+R001,Example Bistro,IDFM:463164,Concorde,48.8661808,2.3230584,670.71,idfm_gtfs
+R001,Example Bistro,IDFM:22755,Palais Royal - Comédie Française,48.863702,2.3356994,676.02,idfm_gtfs
+R001,Example Bistro,IDFM:10298,Concorde - Royale,48.8672871,2.3222806,677.6,idfm_gtfs
+R001,Example Bistro,IDFM:23454,Saint-Georges - Provence,48.873888,2.3366739,678.92,idfm_gtfs
+R001,Example Bistro,IDFM:22737,Gare Saint-Lazare - Havre,48.8743993,2.3267827,681.59,idfm_gtfs
+R001,Example Bistro,IDFM:474139,Richelieu - Drouot,48.8717811,2.3394819,685.51,idfm_gtfs
+R001,Example Bistro,IDFM:monomodalStopPlace:58718,Haussmann Saint-Lazare,48.8749989,2.3286462,693.05,idfm_gtfs
+R001,Example Bistro,IDFM:26770,Richelieu - Drouot,48.8715667,2.3397573,693.4,idfm_gtfs
+R001,Example Bistro,IDFM:463090,Bourse,48.8687387,2.340652,697.59,idfm_gtfs
+R001,Example Bistro,IDFM:22033,Bourse,48.8687928,2.3406785,699.32,idfm_gtfs
+R001,Example Bistro,IDFM:28399,Bourse,48.8686948,2.3408434,711.82,idfm_gtfs
+R001,Example Bistro,IDFM:29430,Mairie du 2ème,48.8667851,2.3402814,713.28,idfm_gtfs
+R001,Example Bistro,IDFM:492769,Anjou - Chauveau Lagarde,48.8716756,2.3222235,719.73,idfm_gtfs
+R001,Example Bistro,IDFM:39766,Pasquier - Anjou,48.874111,2.3250958,722.22,idfm_gtfs
+R001,Example Bistro,IDFM:22096,Concorde,48.8665213,2.3220315,723.01,idfm_gtfs
+R001,Example Bistro,IDFM:492768,Anjou - Chauveau Lagarde,48.8715755,2.3220203,728.85,idfm_gtfs
+R001,Example Bistro,IDFM:463151,Concorde,48.8665611,2.3219152,729.26,idfm_gtfs
+R001,Example Bistro,IDFM:464015,Concorde,48.8668873,2.3215633,741.07,idfm_gtfs
+R001,Example Bistro,IDFM:27117,Richelieu - Drouot - Mairie du 9e,48.8722158,2.3400353,744.01,idfm_gtfs
+R001,Example Bistro,IDFM:22739,Gare Saint-Lazare - Havre,48.875001,2.326625,746.38,idfm_gtfs
+R001,Example Bistro,IDFM:463227,Palais Royal - Musée du Louvre,48.8627465,2.3353027,758.05,idfm_gtfs
+R001,Example Bistro,IDFM:22079,Palais Royal - Musée du Louvre,48.8626924,2.3352761,762.79,idfm_gtfs
+R001,Example Bistro,IDFM:493348,Concorde,48.8670288,2.3211389,766.06,idfm_gtfs
+R001,Example Bistro,IDFM:29438,Victoires,48.8659501,2.3405237,766.18,idfm_gtfs
+R001,Example Bistro,IDFM:37512,Gare Saint-Lazare,48.874669,2.3251704,768.96,idfm_gtfs
+R001,Example Bistro,IDFM:10299,Concorde,48.8670731,2.3210156,773.36,idfm_gtfs
+R001,Example Bistro,IDFM:26652,Palais Royal - Musée du Louvre,48.8626411,2.3357539,782.5,idfm_gtfs
+R001,Example Bistro,IDFM:462969,Saint-Lazare,48.8755948,2.3274702,782.57,idfm_gtfs
+R001,Example Bistro,IDFM:491487,Trinité,48.8760916,2.3318737,791.57,idfm_gtfs
+R001,Example Bistro,IDFM:21964,Saint-Lazare,48.8756891,2.3274478,792.98,idfm_gtfs
+R001,Example Bistro,IDFM:35849,Trinité,48.8761258,2.3315461,794.12,idfm_gtfs
+R001,Example Bistro,IDFM:28631,Gare Saint-Lazare - Budapest,48.8756976,2.3273522,796.29,idfm_gtfs
+R001,Example Bistro,IDFM:28984,Gare Saint-Lazare,48.8754113,2.3260197,807.22,idfm_gtfs
+R001,Example Bistro,IDFM:478882,Le Peletier,48.874393,2.3385489,809.72,idfm_gtfs
+R001,Example Bistro,IDFM:420863,Musée du Louvre,48.8620788,2.3349159,816.54,idfm_gtfs
+R001,Example Bistro,IDFM:478615,Pasquier - Anjou,48.8745265,2.3238225,817.34,idfm_gtfs
+R001,Example Bistro,IDFM:463249,Palais Royal - Musée du Louvre,48.8627654,2.3370873,817.7,idfm_gtfs
+R001,Example Bistro,IDFM:28406,Gare Saint-Lazare,48.8753364,2.325489,818.89,idfm_gtfs
+R001,Example Bistro,IDFM:22046,Trinité - d'Estienne d'Orves,48.876251,2.3330306,819.2,idfm_gtfs
+R001,Example Bistro,IDFM:30011,Gare Saint-Lazare,48.8751171,2.3248919,821.62,idfm_gtfs
+R001,Example Bistro,IDFM:22376,Palais Royal - Musée du Louvre,48.862684,2.3370074,822.3,idfm_gtfs
+R001,Example Bistro,IDFM:20002,Trinité,48.8763625,2.3320612,822.63,idfm_gtfs
+R001,Example Bistro,IDFM:462971,Saint-Lazare,48.8749665,2.3244925,824.79,idfm_gtfs
+R001,Example Bistro,IDFM:21963,Saint-Lazare,48.8750256,2.3246068,825.19,idfm_gtfs
+R001,Example Bistro,IDFM:463317,Trinité - d'Estienne d'Orves,48.8763365,2.3330492,828.81,idfm_gtfs
+R001,Example Bistro,IDFM:420302,Gare Saint-Lazare,48.8751616,2.3248095,829.11,idfm_gtfs
+R001,Example Bistro,IDFM:monomodalStopPlace:473237,Gare Saint-Lazare,48.8756493,2.3259553,832.87,idfm_gtfs
+R001,Example Bistro,IDFM:22718,Gare Saint-Lazare,48.8751331,2.3245236,838.46,idfm_gtfs
+R001,Example Bistro,IDFM:22218,Saint-Lazare,48.8752596,2.324631,845.48,idfm_gtfs
+R001,Example Bistro,IDFM:488302,Gare Saint-Lazare,48.8759621,2.3264216,849.42,idfm_gtfs
+R001,Example Bistro,IDFM:470840,Gare Saint-Lazare,48.8759069,2.3261906,850.93,idfm_gtfs
+R001,Example Bistro,IDFM:462970,Saint-Lazare,48.8753495,2.3246298,853.79,idfm_gtfs
+R001,Example Bistro,IDFM:27341,Passerelle L.S. Senghor,48.8622419,2.3254949,857.31,idfm_gtfs
+R001,Example Bistro,IDFM:472755,Gare Saint-Lazare,48.8755032,2.3247778,862.07,idfm_gtfs
+R001,Example Bistro,IDFM:480764,Gare Saint-Lazare,48.8755026,2.3246688,866.38,idfm_gtfs
+R001,Example Bistro,IDFM:24817,Palais Royal - Musée du Louvre,48.8624545,2.3377872,874.67,idfm_gtfs
+R001,Example Bistro,IDFM:29441,Victoires,48.8655167,2.3418514,874.86,idfm_gtfs
+R001,Example Bistro,IDFM:39807,Saint-Georges - Châteaudun,48.8761953,2.3359628,875.63,idfm_gtfs
+R001,Example Bistro,IDFM:28541,Grands Boulevards,48.8706755,2.3428633,879.45,idfm_gtfs
+R001,Example Bistro,IDFM:26763,Saint-Georges - Châteaudun,48.876002,2.3367833,882.53,idfm_gtfs
+R001,Example Bistro,IDFM:27333,Concorde - Cours la Reine,48.865638,2.3201073,891.67,idfm_gtfs
+R001,Example Bistro,IDFM:28522,Trinité,48.8770477,2.3307571,896.56,idfm_gtfs
+R001,Example Bistro,IDFM:21962,Saint-Lazare,48.8756074,2.324122,898.54,idfm_gtfs
+R001,Example Bistro,IDFM:492987,Palais Royal - Musée du Louvre,48.8621026,2.3375736,899.13,idfm_gtfs
+R001,Example Bistro,IDFM:22197,Grands Boulevards,48.8714668,2.3428396,900.67,idfm_gtfs
+R001,Example Bistro,IDFM:28564,Réaumur - Montmartre,48.8686732,2.3434611,903.78,idfm_gtfs
+R001,Example Bistro,IDFM:462972,Saint-Lazare,48.8756609,2.3240259,907.45,idfm_gtfs
+R001,Example Bistro,IDFM:463058,Grands Boulevards,48.871602,2.3428925,909.05,idfm_gtfs
+R001,Example Bistro,IDFM:23450,Concorde - Cours la Reine,48.8661382,2.319501,911.45,idfm_gtfs
+R001,Example Bistro,IDFM:39477,Gare Saint-Lazare,48.8755054,2.323578,912.99,idfm_gtfs
+R001,Example Bistro,IDFM:22713,Musée du Louvre,48.8609293,2.3335948,913.98,idfm_gtfs
+R001,Example Bistro,IDFM:26956,Saint-Honoré - Valois,48.8623147,2.3385251,918.44,idfm_gtfs
+R001,Example Bistro,IDFM:21909,Grands Boulevards,48.8714146,2.3431675,921.88,idfm_gtfs
+R001,Example Bistro,IDFM:22050,Notre-Dame-de-Lorette,48.876035,2.3378736,925.8,idfm_gtfs
+R001,Example Bistro,IDFM:27116,Provence - Drouot,48.8744051,2.3407438,926.25,idfm_gtfs
+R001,Example Bistro,IDFM:463062,Notre-Dame-de-Lorette,48.8760442,2.3379008,927.72,idfm_gtfs
+R001,Example Bistro,IDFM:464009,Carrefour de Châteaudun,48.8752707,2.3395194,929.94,idfm_gtfs
+R001,Example Bistro,IDFM:463049,Grands Boulevards,48.8715588,2.3432202,930.37,idfm_gtfs
+R001,Example Bistro,IDFM:26180,Musée du Louvre,48.8608325,2.3339777,930.39,idfm_gtfs
+R001,Example Bistro,IDFM:28264,Musée du Louvre,48.8607669,2.3335015,930.4,idfm_gtfs
+R001,Example Bistro,IDFM:463206,Le Peletier,48.8748518,2.3402065,930.76,idfm_gtfs
+R001,Example Bistro,IDFM:491495,Gare Saint-Lazare - Budapest,48.8768637,2.326819,931.49,idfm_gtfs
+R001,Example Bistro,IDFM:37510,Gare Saint-Lazare - Rome,48.8758027,2.3236559,936.06,idfm_gtfs
+R001,Example Bistro,IDFM:22382,Le Peletier,48.8749594,2.3401506,936.28,idfm_gtfs
+R001,Example Bistro,IDFM:25763,Saint-Georges - Châteaudun,48.8764711,2.33705,937.82,idfm_gtfs
+R001,Example Bistro,IDFM:26751,Réaumur - Montmartre,48.8675689,2.3438022,941.47,idfm_gtfs
+R001,Example Bistro,IDFM:27340,Pont Royal,48.8605103,2.331024,942.85,idfm_gtfs
+R001,Example Bistro,IDFM:26765,Grands Boulevards,48.871515,2.3434253,943.24,idfm_gtfs
+R001,Example Bistro,IDFM:28523,Saint-Augustin,48.8746116,2.3213809,951.0,idfm_gtfs
+R001,Example Bistro,IDFM:27339,Concorde - Quai des Tuileries,48.8638422,2.3206215,961.29,idfm_gtfs
+R001,Example Bistro,IDFM:21911,Saint-Augustin,48.8745466,2.3210136,966.82,idfm_gtfs
+R001,Example Bistro,IDFM:24873,Louvre - Etienne Marcel,48.8647478,2.342679,968.36,idfm_gtfs
+R001,Example Bistro,IDFM:22803,Louvre - Etienne Marcel,48.8656059,2.3433498,970.81,idfm_gtfs
+R001,Example Bistro,IDFM:463300,Saint-Augustin,48.8746322,2.3210316,971.92,idfm_gtfs
+R001,Example Bistro,IDFM:34172,Carrefour de Châteaudun,48.8758456,2.3393894,972.91,idfm_gtfs
+R001,Example Bistro,IDFM:482801,Saint-Augustin,48.8749347,2.321254,981.85,idfm_gtfs
+R001,Example Bistro,IDFM:26761,Carrefour de Châteaudun,48.8759803,2.3393605,983.4,idfm_gtfs
+R001,Example Bistro,IDFM:36546,Saint-Augustin,48.8749063,2.3210089,993.12,idfm_gtfs
+R002,Example Brasserie,sytral_48376,Bellecour St Exupéry,45.758354,4.83065,92.85,sytral_tcl_json
+R002,Example Brasserie,sytral_10684,Simon Maupin,45.7583728,4.8331775,114.01,sytral_tcl_json
+R002,Example Brasserie,sytral_30103,Bellecour,45.7576273,4.8330193,149.8,sytral_tcl_json
+R002,Example Brasserie,sytral_48375,Bellecour St Exupéry,45.757745,4.830286,152.91,sytral_tcl_json
+R002,Example Brasserie,sytral_46051,Bellecour,45.757552,4.833256,168.34,sytral_tcl_json
+R002,Example Brasserie,sytral_10683,Simon Maupin,45.7589227,4.8339483,172.28,sytral_tcl_json
+R002,Example Brasserie,sytral_2450,Pont Bonaparte,45.7597556,4.8300896,178.89,sytral_tcl_json
+R002,Example Brasserie,sytral_50210,Bellecour A. Poncet,45.7575919,4.8338879,202.64,sytral_tcl_json
+R002,Example Brasserie,sytral_50211,Bellecour St Exupéry,45.757017,4.830285,214.99,sytral_tcl_json
+R002,Example Brasserie,sytral_50209,Bellecour A. Poncet,45.7572519,4.8337953,221.49,sytral_tcl_json
+R002,Example Brasserie,sytral_30202,Bellecour,45.7567159,4.8338328,268.4,sytral_tcl_json
+R002,Example Brasserie,sytral_10685,Jacobins,45.7605048,4.8340458,271.55,sytral_tcl_json
+R002,Example Brasserie,sytral_2234,Passerelle Pal. Justice,45.7611077,4.8312183,276.01,sytral_tcl_json
+R002,Example Brasserie,sytral_30201,Bellecour,45.7565757,4.8337602,277.84,sytral_tcl_json
+R002,Example Brasserie,sytral_48,Quai Tilsitt,45.7580859,4.8282651,279.3,sytral_tcl_json
+R002,Example Brasserie,sytral_50207,Bellecour A. Poncet,45.7561486,4.833218,300.04,sytral_tcl_json
+R002,Example Brasserie,sytral_50204,Bellecour A. Poncet,45.7560831,4.8333307,310.13,sytral_tcl_json
+R002,Example Brasserie,sytral_10686,Jacobins,45.761319,4.833385,321.8,sytral_tcl_json
+R002,Example Brasserie,sytral_50205,Bellecour A. Poncet,45.7559053,4.8332327,325.64,sytral_tcl_json
+R002,Example Brasserie,sytral_10386,Vieux Lyon Cat. St-Jean,45.7594754,4.8277107,328.22,sytral_tcl_json
+R002,Example Brasserie,sytral_33685,Bellecour A. Poncet,45.7561115,4.8340778,334.5,sytral_tcl_json
+R002,Example Brasserie,sytral_50206,Bellecour A. Poncet,45.7557271,4.8331474,342.1,sytral_tcl_json
+R002,Example Brasserie,sytral_11518,Bellecour A. Poncet,45.7559446,4.8347003,377.39,sytral_tcl_json
+R002,Example Brasserie,sytral_50423,Vieux Lyon Cat. St-Jean,45.759877,4.8270369,391.96,sytral_tcl_json
+R002,Example Brasserie,sytral_17393,Terrasses Presqu'Île,45.762188,4.831127,395.8,sytral_tcl_json
+R002,Example Brasserie,sytral_44598,Bellecour A. Poncet,45.7558481,4.8349917,399.79,sytral_tcl_json
+R002,Example Brasserie,sytral_50208,Bellecour A. Poncet,45.7549253,4.8327767,421.25,sytral_tcl_json
+R002,Example Brasserie,sytral_30211,Vieux Lyon Cat. St-Jean,45.7599005,4.8264273,437.53,sytral_tcl_json
+R002,Example Brasserie,sytral_33264,Vieux Lyon Cat. St-Jean,45.760133,4.8265363,438.52,sytral_tcl_json
+R002,Example Brasserie,sytral_33265,Vieux Lyon Cat. St-Jean,45.7600594,4.8264884,439.0,sytral_tcl_json
+R002,Example Brasserie,sytral_2666,Sala,45.7567069,4.8267238,447.53,sytral_tcl_json
+R002,Example Brasserie,sytral_30041,Pont Guillotière RD,45.759695,4.8375261,462.48,sytral_tcl_json
+R002,Example Brasserie,sytral_2486,Pont Guillotière RD,45.759073,4.83773,465.95,sytral_tcl_json
+R002,Example Brasserie,sytral_2808,St-Georges,45.7575744,4.8257601,481.95,sytral_tcl_json
+R002,Example Brasserie,sytral_10688,Tupin,45.762878,4.833272,483.68,sytral_tcl_json
+R002,Example Brasserie,sytral_10678,Antoine Vollon,45.7554616,4.8272718,497.57,sytral_tcl_json
+R002,Example Brasserie,sytral_2480,Pont de l'Université,45.7541943,4.8336693,516.67,sytral_tcl_json
+R002,Example Brasserie,sytral_50201,Terrasses Presqu'île,45.763291,4.832316,516.93,sytral_tcl_json
+R002,Example Brasserie,sytral_10888,Pont Wilson,45.7606398,4.83809,538.86,sytral_tcl_json
+R002,Example Brasserie,sytral_10687,Tupin,45.7631923,4.8342193,539.06,sytral_tcl_json
+R002,Example Brasserie,sytral_50200,Terrasses Presqu'île,45.763527,4.8319639,541.59,sytral_tcl_json
+R002,Example Brasserie,sytral_10680,Ste Hélène,45.7537363,4.8320027,546.2,sytral_tcl_json
+R002,Example Brasserie,sytral_2549,Pont Wilson,45.7610946,4.8378792,547.15,sytral_tcl_json
+R002,Example Brasserie,sytral_10008,Pont de l'Université,45.7539759,4.8345852,563.64,sytral_tcl_json
+R002,Example Brasserie,sytral_11078,Romain Rolland,45.763426,4.829148,567.87,sytral_tcl_json
+R002,Example Brasserie,sytral_2479,Pont de l'Université,45.753611,4.833934,584.63,sytral_tcl_json
+R002,Example Brasserie,sytral_33243,Cordeliers,45.76252,4.836882,585.36,sytral_tcl_json
+R002,Example Brasserie,sytral_43225,Cordeliers,45.762836,4.836746,604.75,sytral_tcl_json
+R002,Example Brasserie,sytral_46050,Cordeliers,45.7634286,4.8357347,613.63,sytral_tcl_json
+R002,Example Brasserie,sytral_43224,Cordeliers,45.763064,4.8366471,619.68,sytral_tcl_json
+R002,Example Brasserie,sytral_42744,Cordeliers,45.7634695,4.8358909,623.71,sytral_tcl_json
+R002,Example Brasserie,sytral_42745,Ampère - Victor Hugo,45.7531056,4.8292538,646.15,sytral_tcl_json
+R002,Example Brasserie,sytral_46049,Ampère - Victor Hugo,45.7531241,4.8291719,646.15,sytral_tcl_json
+R002,Example Brasserie,sytral_599,Cordeliers,45.7627996,4.838111,674.83,sytral_tcl_json
+R002,Example Brasserie,sytral_43226,Cordeliers,45.762996,4.838098,689.17,sytral_tcl_json
+R002,Example Brasserie,sytral_48353,Cordeliers,45.763613,4.837326,700.21,sytral_tcl_json
+R002,Example Brasserie,sytral_10689,St Nizier,45.7647213,4.8342759,701.66,sytral_tcl_json
+R002,Example Brasserie,sytral_47425,Fosse aux Ours,45.756888,4.8406341,716.64,sytral_tcl_json
+R002,Example Brasserie,sytral_10698,Ampère - Victor Hugo,45.7524702,4.8290265,718.76,sytral_tcl_json
+R002,Example Brasserie,sytral_48352,Cordeliers,45.76361,4.837765,721.51,sytral_tcl_json
+R002,Example Brasserie,sytral_42114,Augagneur Servient,45.7597391,4.8409425,723.44,sytral_tcl_json
+R002,Example Brasserie,sytral_48351,Cordeliers,45.763581,4.8378749,724.63,sytral_tcl_json
+R002,Example Brasserie,sytral_10676,Ainay,45.7535298,4.8258985,729.11,sytral_tcl_json
+R002,Example Brasserie,sytral_47321,Ctre Nautique T.Bertrand,45.754111,4.838656,735.64,sytral_tcl_json
+R002,Example Brasserie,sytral_10679,Franklin,45.752024,4.83111,737.81,sytral_tcl_json
+R002,Example Brasserie,sytral_10677,Ainay,45.7533319,4.8258896,746.8,sytral_tcl_json
+R002,Example Brasserie,sytral_31866,Franklin - Joffre,45.7536823,4.8251082,756.6,sytral_tcl_json
+R002,Example Brasserie,sytral_10945,Cordeliers,45.764,4.838479,790.56,sytral_tcl_json
+R002,Example Brasserie,sytral_30213,Minimes Théatres Romains,45.7585664,4.8214645,800.81,sytral_tcl_json
+R002,Example Brasserie,sytral_30212,Minimes Théatres Romains,45.7586118,4.8214359,803.0,sytral_tcl_json
+R002,Example Brasserie,sytral_2558,Quarantaine,45.7540666,4.8236083,813.29,sytral_tcl_json
+R002,Example Brasserie,sytral_32113,Liberté,45.7588585,4.8423852,825.77,sytral_tcl_json
+R002,Example Brasserie,sytral_1377,La Feuillée,45.766119,4.830668,833.59,sytral_tcl_json
+R002,Example Brasserie,sytral_32112,Liberté,45.7588656,4.8424858,833.61,sytral_tcl_json
+R002,Example Brasserie,sytral_3297,Liberté,45.7587748,4.8426089,842.95,sytral_tcl_json
+R002,Example Brasserie,sytral_50213,La Feuillée,45.766031,4.82891,848.98,sytral_tcl_json
+R002,Example Brasserie,sytral_10697,Guillotière Gabriel Péri,45.7556997,4.8420573,864.57,sytral_tcl_json
+R002,Example Brasserie,sytral_2506,Pont Gallieni RD,45.7508464,4.8320259,867.06,sytral_tcl_json
+R002,Example Brasserie,sytral_3305,Gare Saint-Paul,45.7660507,4.8279185,874.36,sytral_tcl_json
+R002,Example Brasserie,sytral_30377,Rue de l'Université,45.7514565,4.8365667,881.92,sytral_tcl_json
+R002,Example Brasserie,sytral_50281,Cordeliers,45.765273,4.8380829,884.14,sytral_tcl_json
+R002,Example Brasserie,sytral_30215,Fourvière,45.7621088,4.821387,893.43,sytral_tcl_json
+R002,Example Brasserie,sytral_30000,Gare Saint-Paul,45.7661351,4.8273564,898.92,sytral_tcl_json
+R002,Example Brasserie,sytral_30383,Square Jussieu,45.7633033,4.8413619,907.27,sytral_tcl_json
+R002,Example Brasserie,sytral_30200,Guillotière Gabriel Péri,45.7554109,4.8425319,911.0,sytral_tcl_json
+R002,Example Brasserie,sytral_30199,Guillotière Gabriel Péri,45.7554731,4.8425742,911.32,sytral_tcl_json
+R002,Example Brasserie,sytral_10675,Gensoul,45.7520416,4.8248154,911.5,sytral_tcl_json
+R002,Example Brasserie,sytral_2507,Pont Gallieni RD,45.750439,4.831968,912.19,sytral_tcl_json
+R002,Example Brasserie,sytral_46289,Terreaux La Feuillée,45.766903,4.8315239,916.47,sytral_tcl_json
+R002,Example Brasserie,sytral_2515,Pont Kitchener R.G.,45.7522148,4.824309,920.36,sytral_tcl_json
+R002,Example Brasserie,sytral_33545,Guillotière Gabriel Péri,45.75593,4.842961,921.24,sytral_tcl_json
+R002,Example Brasserie,sytral_32111,Guillotière Gabriel Péri,45.7549392,4.8424376,926.37,sytral_tcl_json
+R002,Example Brasserie,sytral_50212,La Feuillée,45.7666463,4.8282541,928.79,sytral_tcl_json
+R002,Example Brasserie,sytral_32110,Guillotière Gabriel Péri,45.7549024,4.8425465,935.77,sytral_tcl_json
+R002,Example Brasserie,sytral_32109,Saint-André,45.7529141,4.8410013,959.91,sytral_tcl_json
+R002,Example Brasserie,sytral_46788,La Feuillée,45.767164,4.829461,962.09,sytral_tcl_json
+R002,Example Brasserie,sytral_46307,Terreaux La Feuillée,45.767322,4.831202,963.81,sytral_tcl_json
+R002,Example Brasserie,sytral_32108,Saint-André,45.7528859,4.841082,966.68,sytral_tcl_json
+R002,Example Brasserie,sytral_3503,Hôtel de Ville L. Pradel,45.767184,4.834425,969.77,sytral_tcl_json
+R002,Example Brasserie,sytral_10696,Guillotière Gabriel Péri,45.7550552,4.8435067,996.24,sytral_tcl_json
