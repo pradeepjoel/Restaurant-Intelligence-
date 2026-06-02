@@ -13,6 +13,25 @@ Open this file first:
 
 `rennes_pedestrian_forecasting/outputs/shareable_outputs/README_FINAL_OUTPUTS.md`
 
+## Executive Dashboard
+
+To open a dashboard view of the project:
+
+```bash
+pip install -r requirements.txt
+streamlit run executive_dashboard.py
+```
+
+The dashboard explains:
+
+- what was built,
+- point-in-time / vintage methodology,
+- model scores,
+- actual vs predicted examples,
+- selected features,
+- restaurant geospatial context,
+- which files to share first.
+
 ## Key Results
 
 - Final readable modeling dataset: 43,559 rows and 24 columns.
